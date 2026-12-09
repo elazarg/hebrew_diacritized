@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "original_corpus_revision": "1211c8f3edafd601922d4be473f678ff79c5a12c",
+  "action": "quarantine intact documents, no content edits",
+  "files": [
+    {
+      "source": "shortstoryproject_Dicta/רוב דויל - ג'ון-פול פיניגן, ריאליסט בזוי.txt",
+      "destination": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/רוב דויל - ג'ון-פול פיניגן, ריאליסט בזוי.txt",
+      "sha256": "1027d3c1ebec79e010b43747566960eb679b7b2ff366ff64ae1218af34e1276a",
+      "bytes": 38147,
+      "hebrew_letters": 16570,
+      "hebrew_letters_in_completely_unmarked_lines": 16570,
+      "reason": "Entirely or substantially missing niqqud; absent annotations must not become supervised no-mark labels."
+    },
+    {
+      "source": "shortstoryproject_Dicta/תא לורנס - לפוצץ רכבת.txt",
+      "destination": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/תא לורנס - לפוצץ רכבת.txt",
+      "sha256": "3cff84c438d31a3824ad287f8373b5e329cd8fdee8cf5afd16981c1051a8e72a",
+      "bytes": 42813,
+      "hebrew_letters": 14205,
+      "hebrew_letters_in_completely_unmarked_lines": 7662,
+      "reason": "Entirely or substantially missing niqqud; absent annotations must not become supervised no-mark labels."
+    },
+    {
+      "source": "shortstoryproject_Dicta/תדאוש קונביצקי - רב טוראי קוז'יולק ואני.txt",
+      "destination": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/תדאוש קונביצקי - רב טוראי קוז'יולק ואני.txt",
+      "sha256": "c575e853d9e8500e2f730c6437d4fd5ea815f8d1b4ec741a5ff96bd80fbf704c",
+      "bytes": 58624,
+      "hebrew_letters": 21251,
+      "hebrew_letters_in_completely_unmarked_lines": 15325,
+      "reason": "Entirely or substantially missing niqqud; absent annotations must not become supervised no-mark labels."
+    },
+    {
+      "source": "shortstoryproject_Dicta/תומאס סנצ'ס בלוקיו - תקלה בשירות.txt",
+      "destination": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/תומאס סנצ'ס בלוקיו - תקלה בשירות.txt",
+      "sha256": "d3370c84708486cda24f5bab2fcab84bc6257571d6aa7e770ac10d23063558e1",
+      "bytes": 20265,
+      "hebrew_letters": 8308,
+      "hebrew_letters_in_completely_unmarked_lines": 7681,
+      "reason": "Entirely or substantially missing niqqud; absent annotations must not become supervised no-mark labels."
+    }
+  ],
+  "policy": "Preserved for future reviewed annotation; excluded from both v1 Full and current v2 corpus groups."
+}

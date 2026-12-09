@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "counts": {
+    "documents_checked": 2033,
+    "unchanged_documents": 1864,
+    "corrected_documents": 165,
+    "quarantined_documents": 4,
+    "unchanged_validation_and_test_documents": 150,
+    "reviewed_spans": 490,
+    "legacy_v2_span_parity": 490,
+    "encoded_corrected_documents": 165
+  },
+  "original_corpus_revision": "1211c8f3edafd601922d4be473f678ff79c5a12c",
+  "manifest_sha256": "59f29ce474951ac37f193434613f1753722672e93f7c568e6e4c92524d303cb3",
+  "inventory_sha256": "24350176c7234bd1e585c3871dfb527e884cf0c38dcce4bc2c5d29140ecc08bd",
+  "hash_scope": "SHA256 of original UTF-8 working-file bytes, including CRLF exactly as audited; no normalization and not Git blob hashes.",
+  "guarantees": [
+    "Every original TXT path is accounted for, including intact quarantined files.",
+    "Reversing approved patches recovers each original raw working-file SHA256.",
+    "Letters, punctuation, whitespace, and line endings are unchanged by corrections.",
+    "All validation and test files retain their original raw hashes and locations.",
+    "Every corrected span has identical legacy/v2 parsed labels.",
+    "Every corrected document passes the actual v2 reader and inventory encoder.",
+    "Quarantined files are excluded from current training groups."
+  ]
+}
