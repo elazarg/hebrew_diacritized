@@ -1,0 +1,65 @@
+{
+  "baseline_revision": "28b8d99f3cd0ed245140dd487af3bb1f7ad6fc92",
+  "documents": 2033,
+  "prior_issues": 881,
+  "remaining_issues": 717,
+  "counts_by_category": {
+    "vowel_on_final_letter_review_only": 78,
+    "conflicting_vowels": 632,
+    "mark_on_non_hebrew_base": 6,
+    "unmarked_long_line_review_only": 1
+  },
+  "counts_by_role": {
+    "unused_by_current_training": {
+      "documents": 78,
+      "hebrew_letters": 2542870,
+      "task_marks": 2123341,
+      "vowel_on_final_letter_review_only": 42,
+      "conflicting_vowels": 632,
+      "mark_on_non_hebrew_base": 6
+    },
+    "training_modern": {
+      "documents": 453,
+      "hebrew_letters": 1351259,
+      "task_marks": 1091479,
+      "vowel_on_final_letter_review_only": 1
+    },
+    "training_premodern": {
+      "documents": 809,
+      "hebrew_letters": 7262778,
+      "task_marks": 6003345,
+      "vowel_on_final_letter_review_only": 19
+    },
+    "training_automatic": {
+      "documents": 543,
+      "hebrew_letters": 5305431,
+      "task_marks": 4288430,
+      "vowel_on_final_letter_review_only": 16,
+      "unmarked_long_line_review_only": 1
+    },
+    "corpus_test_modern": {
+      "documents": 110,
+      "hebrew_letters": 92719,
+      "task_marks": 74899
+    },
+    "validation": {
+      "documents": 40,
+      "hebrew_letters": 125577,
+      "task_marks": 101399
+    }
+  },
+  "baseline_audit_file_hash_mismatches": 0,
+  "remaining_issues_not_matched_to_original_positions": 0,
+  "position_check": "All 717 remaining flags match the baseline category, text and source offset after accounting for accepted patch length deltas; none overlap an accepted patch.",
+  "issues_uncompressed_sha256": "dd1ff3d21f3a6103838038655b42c9ade81fcfd57ef963686a805d7abbdebeb2",
+  "dispositions": [
+    "632 conflicting-vowel flags are the retained Biblical Jerusalem notation.",
+    "78 final-letter vowel flags are retained source conventions or source-letter defects; 42 are Biblical final-nun qamats.",
+    "6 marks on non-Hebrew bases are retained source whitespace or missing-letter defects in unused sources.",
+    "1 bare long line is a hashtag metadata line in an automatic-source document."
+  ],
+  "limitations": [
+    "Structural flags are not a count of linguistic errors.",
+    "This scan does not certify annotation correctness."
+  ]
+}

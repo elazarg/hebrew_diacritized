@@ -1,0 +1,4035 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-09T22:20:59.732715+00:00",
+  "status": "applied",
+  "patch_count": 15275,
+  "file_count": 671,
+  "files": [
+    {
+      "path": "biblical/birkat_hamazon.txt",
+      "original_sha256": "354147d54dd5888b78d53a5566213464f736140504316745901e3d75dfcb84ca",
+      "corrected_sha256": "8d558016b7cafd42fd606fd8a7d0922c85f31545d97eb02948e239d02d04cc56",
+      "status": "applied"
+    },
+    {
+      "path": "biblical/zevi_scharfstein/9296.txt",
+      "original_sha256": "622df6763441e99abcdef3a8d2587b198820ae09883c33fda108708e86df5cb9",
+      "corrected_sha256": "5d2c4932a4fa9dfedcedcc6787d5a00088018e24ccfed37c5a2ed56ffd93dfd7",
+      "status": "applied"
+    },
+    {
+      "path": "biblical/zevi_scharfstein/9297.txt",
+      "original_sha256": "676f08c73d23028ee4936f2d15c359fea34295077897e611a97cbdc0eeb9892e",
+      "corrected_sha256": "655ec1cc943e1aa75003c84d0614fa984b3cd22fd7c43f7ecb9e6b34787a481c",
+      "status": "applied"
+    },
+    {
+      "path": "biblical/zevi_scharfstein/9298.txt",
+      "original_sha256": "e33e5c09ad9284383377f15e4b03cecbee2180a4357a9312b5bad1fa9898f091",
+      "corrected_sha256": "8f67c4c45e6245c7ef1e3e6c7b5bbe8d4b41b8b38127ce6d8512c5e62ce0808d",
+      "status": "applied"
+    },
+    {
+      "path": "biblical/zevi_scharfstein/9299.txt",
+      "original_sha256": "edeb4ec277d25bb1469f3ce6d514df395a53b8bc8bb879340126873904dbdf54",
+      "corrected_sha256": "d09f3b14c529f06134de855084d52dbeb5e733554f26b4e537d477b67b74b733",
+      "status": "applied"
+    },
+    {
+      "path": "biblical/zevi_scharfstein/9300.txt",
+      "original_sha256": "754181fc0279420dee9f5a0bfb53c9a6e440c0d0b443d919f2cb51e46e680f9c",
+      "corrected_sha256": "facf47d4b656e7e45f231726d7e500c6986e443cb4644bc17c9b223c1ba23cce",
+      "status": "applied"
+    },
+    {
+      "path": "biblical/zevi_scharfstein/9302.txt",
+      "original_sha256": "e25b50ccea660a424d83479d87a7ff98a3ad8c3307ee3a45db2c143d4a09da93",
+      "corrected_sha256": "51a44a4b405c4fae7e65029fc2327e2f21a268c3129213eb3543d0b79ddfbf58",
+      "status": "applied"
+    },
+    {
+      "path": "biblical/zevi_scharfstein/9303.txt",
+      "original_sha256": "1a742bdb1e66a55fd0d6cde3369b2b974a24d76f0b8c0f492357f95d28d80b98",
+      "corrected_sha256": "486f81d7a40f739e0f8317f015e1552433a1356da91b2ac34c5227a59bead36c",
+      "status": "applied"
+    },
+    {
+      "path": "garbage/breslev.txt",
+      "original_sha256": "ce056268deb125543f7188f5c2f187d970c2fabef37eb720c149380ce534e164",
+      "corrected_sha256": "1184d86260c67ca7633066587d8e062a3aacfa0746d72589b79bcffd00db236c",
+      "status": "applied"
+    },
+    {
+      "path": "garbage/elef_layla.txt",
+      "original_sha256": "7466ca7af8ef97aa0eb9e364010d834a21d4ba009a0494ac24c4d2fd221c1779",
+      "corrected_sha256": "45fdc5f2e45a7db607d5ee766d8cdf3c719bdefacf3481d39c60d8a2aabd0fca",
+      "status": "applied"
+    },
+    {
+      "path": "garbage/kuzari.txt",
+      "original_sha256": "d158d32c4a4ebd2f658b60754526f3f53abfea469b12311c04a984f609076dc2",
+      "corrected_sha256": "19f67ab9da0ca78f4c124f00254c746faa5b7efe2c59c18083171b7f10eb0765",
+      "status": "applied"
+    },
+    {
+      "path": "law/5.txt",
+      "original_sha256": "4a86dca193ed100da55fb3200d682a231b3e6682b9ca1e6530c61f4d1e174c10",
+      "corrected_sha256": "c593201f43ac090c85ac2360460d80d74300d6c5c5a1d4dadfc04d33e115b5c7",
+      "status": "applied"
+    },
+    {
+      "path": "law/7.txt",
+      "original_sha256": "3b508078e5a3b56e64016df04509f29b99b8385161e470cd21310f04d983c2bd",
+      "corrected_sha256": "bf70d048c7f1f289ac24f35578760e3f3f2d8519e3bf8cb2cf3ba6a38419c714",
+      "status": "applied"
+    },
+    {
+      "path": "modern/blogs/35.txt",
+      "original_sha256": "3bf009adc0f1a765137067e8c37efa2502708c13b95dc93a8935fb2e3ac8bbfb",
+      "corrected_sha256": "575fc9d2a448fa30210cb5773114aacee0f0580b17d5740b33d44a31899af74a",
+      "status": "applied"
+    },
+    {
+      "path": "modern/blogs/NakdanResults70059545.txt",
+      "original_sha256": "dd05d5ccf4659f47da90af74ab69c89e9031b770b61869ab4dc9d653f02551f7",
+      "corrected_sha256": "13399cda8ec870a14f9867873f0d863599f4dd7ffdb5d6490cdc18924ea1c9e1",
+      "status": "applied"
+    },
+    {
+      "path": "modern/blogs/NakdanResults7996526.txt",
+      "original_sha256": "ca02dda61e0c27e5c6b563fd77e1579763586802e43745fdb037371d10663bc0",
+      "corrected_sha256": "ba79657b2d1a49f085f2ce9212b1aae14f41a392eb7592bbcce75c71cfe7e1d5",
+      "status": "applied"
+    },
+    {
+      "path": "modern/books/contact.txt",
+      "original_sha256": "cd7cc840fca3a27c3aed31e485ca054a4b492031a4dbbc300934d5ca3d129956",
+      "corrected_sha256": "b288b9bdb5a6adb9a06a817f4534c6b06890c8f56cadd3d8a9d0912751867ca7",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults31696941.txt",
+      "original_sha256": "9c21fd6554dc5f50b4d6106c8ad80b54d6b04c45c3295b662a4da5bf4e3ad50f",
+      "corrected_sha256": "8a98eed66f538c565e5fbe7502d32b693b57d687e07d4fd6436d3c77a265c3ff",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults32863849.txt",
+      "original_sha256": "91def6cdfcc8c5d7231823f03030d12bf7760a4b0f00ec8449571e6e0c071ded",
+      "corrected_sha256": "a1b03d25d576b0d066ba8270c0beaee2719244e1d7d3832a3bfd44928ad77f75",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults48093881.txt",
+      "original_sha256": "262281055f115b3e5cb9a1d3214a0de0942108421387ae951b5d474339bbc63c",
+      "corrected_sha256": "f0ee6442bc1cde573298c21d35db8b0c25ccbfd81c7c02ed3187387a874541fa",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults50316799.txt",
+      "original_sha256": "9ec84e4b9499b3e39e57cf418f972ba9d383e6d8f40cc8bf0bf9495fd6486d24",
+      "corrected_sha256": "865f71d2a861944c6e10be38e300e6ca74d007229e1c8f0b1191b9703dfcfe2b",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults51230096.txt",
+      "original_sha256": "19866aa36f011a07195bf1486d6bb00ffabf6d582b3adf79fa1e31483aeac08e",
+      "corrected_sha256": "e2117c896caed9feec88f352617fd51d83a116a133df3ee1797d2297f7ccb9e8",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults63087413.txt",
+      "original_sha256": "9b949caff94dc394ad248059af332a753e073a768dbfb09e2116c7bc6595ff42",
+      "corrected_sha256": "ed99aedfbbd6f98f2c37e5d9e379556af236edce68bc3f776c113cd9c25ea579",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults70860257.txt",
+      "original_sha256": "80c3afdaac698b8f64d043df1ac606cc66cd24bb8490f161170c2b30390416cf",
+      "corrected_sha256": "f9870d0bcb631a16926464f3ac34bfb13ade67e3cf89f6b2050b2c8530159bf7",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults88721350.txt",
+      "original_sha256": "88171d0f38bb22915aa76510857da3fbcfe55fe0db572c214e5a0362469148ee",
+      "corrected_sha256": "a921957139902e84219ece84f4bab6073030c4f1fde4f7a532ec8005478b55a4",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults96193178.txt",
+      "original_sha256": "18d7cde5dbde9398cc26ae53f59ae753b967ba44a0685463b80705d4c92af7da",
+      "corrected_sha256": "9aabd19adc82c2604ec9ea2595099f515a394d9b74b2d14699132c22af5578fb",
+      "status": "applied"
+    },
+    {
+      "path": "modern/dont_panic/NakdanResults98935302.txt",
+      "original_sha256": "3ede06d56605930f68e8c076ab70b762a90bf5f978272ee2e3dbfb6371850d09",
+      "corrected_sha256": "1ae55370940df5967eff88159a30b943a5c8099d79ea14cdf21b1fbfef7d2e49",
+      "status": "applied"
+    },
+    {
+      "path": "modern/forums/4.txt",
+      "original_sha256": "82fa8badf309fbc738ec4ed87982f536ec8c9b93fc5f9ff6fa48be68f9d1a6b3",
+      "corrected_sha256": "970202438bc14d5611313adb6c62e4deec09d4196d870918983483d79d2308e1",
+      "status": "applied"
+    },
+    {
+      "path": "modern/govil/informal.txt",
+      "original_sha256": "b9ad44fa511640d77e374e05fb9a7949ad733cfa0c4f8bd5f43f8f579e9fc877",
+      "corrected_sha256": "451943df6370fe5459d9a2531f0993ef81cbd9b647bffef74c062b395f292cfb",
+      "status": "applied"
+    },
+    {
+      "path": "modern/hadrei-haredim/NakdanResults83348187.txt",
+      "original_sha256": "36fa8af78475822e86b8de2d4a620fc0d46fe016334372674221b5d0e6977054",
+      "corrected_sha256": "29dd5dd29bf3f3ffcbb87c4c1aaa9b8ed14a8eca4edc491d7eff03768e6b9a25",
+      "status": "applied"
+    },
+    {
+      "path": "modern/kol-briut/NakdanResults12341853.txt",
+      "original_sha256": "26bb6cf3a9586840c53a256165f2bde0afd78fcfbfcac133e9e16f7ffea2a73e",
+      "corrected_sha256": "256ebdf5f31ab458870c5d3e4610ecaa6bafbcaa7a1ed23eafa5ab6dc8acd8cb",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/1.txt",
+      "original_sha256": "245064b55263cb4192d6290cc98768e92aad626550528800f5cac4985b181655",
+      "corrected_sha256": "f24529d0faf484b1666b64066637a2f20ff436570e3604c9de900ce3d52f1cfd",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/10.txt",
+      "original_sha256": "b38f6ee788d04e8c1cfbe48f5229754d9def3805a00aec19c0e538034697ff70",
+      "corrected_sha256": "82f67e6d8b4ed469cec3a70b5d68a1385d59d9ab7a0543837fcb7fdd6456566f",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/11.txt",
+      "original_sha256": "efd4c78403fb7803b2a2d6656975f99bfdcce42b0974e7cb16b6041b462f3841",
+      "corrected_sha256": "56870014019c4c6cab8d4f7e9ac2900e8bec341f5c481bbc147d05a5c7111cf1",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/12.txt",
+      "original_sha256": "18b3109fa043c6ceb6b233e59b8503f811975afb12154473ec6978a78b5eedac",
+      "corrected_sha256": "c13e6354dd845d180afae61fa5a6b85a2f0dd3e1cd12286d8eef4be29df0a36d",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/13.txt",
+      "original_sha256": "cf0000a2d1e2028e0626e5054395e52345b9b1a3c9f8ccfbc586eadb3eb2ca80",
+      "corrected_sha256": "a13464fec994f4e2588962755091cd238301e244fc88c6f5ddc377b552f545de",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/16.txt",
+      "original_sha256": "e960666758af2ff303340f78069ac205bec42e311033134f1e910877540e2b75",
+      "corrected_sha256": "ff55b51269c11ee70ed1919dd3d5a58c5040440fc07b5870fd498c27bb1f8f31",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/19.txt",
+      "original_sha256": "2ac76a3c6bdb4569e4185f86d6c17633544593e168dd3eec52db9b1b119d1ccb",
+      "corrected_sha256": "2f116eb847fbaf6797669ea4ef36ffeb6c6c3fdc095469585009d898c2a152e2",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/2.txt",
+      "original_sha256": "2349da95184cdb1ab9fae8409939574c27d75030ff4257dbd4a5cc25b2a4a5f7",
+      "corrected_sha256": "d05ee3e9996be484bc4875b02637d660c1aa6ccef929a77f5199c3a7df2c4753",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/30.txt",
+      "original_sha256": "bb8808787621e0eea5c78348e2e98407b2e8d58eb514e90aaba2e05726693689",
+      "corrected_sha256": "f94d57d9189486c192de1d4da4b59debe6f5fb70832cf8f7ecb3f33b58e36db3",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/31.txt",
+      "original_sha256": "339be0fa81607f4e5b24c11ab353990743e2a757c24679f97d025371d90e9000",
+      "corrected_sha256": "f229921628717e13f32eda7147694c54c43c9183d8e34e1a8d23d975b394f2b2",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/34.txt",
+      "original_sha256": "c7a8b50cea16ce9a7a7a72f03872f638395c21c32665a6846de24ddea274182e",
+      "corrected_sha256": "b695972444f5ef367890803e7ceaccb6de3f192c07d8e692a217a54c214247c4",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/4.txt",
+      "original_sha256": "17be553d6ce1a84cc049ab1ad350095c4bbd93edec795a496b5b729b8d7e80f4",
+      "corrected_sha256": "628922cb3d9bc91466056a9e38256bf451ba2ccf5696b8853cae89e3865df1ee",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/5.txt",
+      "original_sha256": "cc31cbf914cef930e546dedabec59bf5c820d85adf4edef399415b852befc451",
+      "corrected_sha256": "d73fb160bbd9c697ce90c4c9dcbed36b5de068007b81114abb6d33d136cca21a",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/6.txt",
+      "original_sha256": "090ec367da11714d5d241e94b0897f12a7de15925c276992b892dfdd3793a13c",
+      "corrected_sha256": "eb4fe5cce56c8bf71c23f802b667f120980ac75b64e49da0f5fb6ac96a0e35b1",
+      "status": "applied"
+    },
+    {
+      "path": "modern/random_internet/9.txt",
+      "original_sha256": "b7d97190af04f0556ef6e983fb72e1e3d4689642aafa5b3ce2e70a96901eb95e",
+      "corrected_sha256": "104b5648e21da01abdb6f15d6fe204e5b7fa5d91a59bc9c66dc0504f61aa40e7",
+      "status": "applied"
+    },
+    {
+      "path": "modern/wiki/2.txt",
+      "original_sha256": "81c559a9c79d2b52387bd80e8ce81e8a9a32b109265baf62e7868737c0eb2ccb",
+      "corrected_sha256": "a8bef6caa26eb62c43ad6164950e165c005dbb19d24bdcd53edf6f6d9ce5d931",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/10.txt",
+      "original_sha256": "5c62ae5b303c04d7dc52d9d9445189621fd08b95dfd35f0d9e42319957a3bf1f",
+      "corrected_sha256": "7e04b09d83d30228d84b355395e46a1c8309fec9b43709b65543c367fe118df2",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/14.txt",
+      "original_sha256": "7410505d8b6e71d2fa83090f16ea17f8542dff127cf6914d5aac250dd589cb34",
+      "corrected_sha256": "706934f188717d77a0acb12ac48d044274dc1972da08fb6f9ab4154bfb914925",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/17.txt",
+      "original_sha256": "d313e900b225e2b81ea35bb0242b1b5fa81c6b510c24a819defdf6ca83469f0f",
+      "corrected_sha256": "2def1420cc40b4555c71381b82e4483de3ee4b2d9d00867f0b41c63048ba2c97",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/2.txt",
+      "original_sha256": "a28b5fe9a336c38f208a7abff3b5a9cb5f880828ad2528a84b5f0c742c7883dc",
+      "corrected_sha256": "f24e5c07308336235768a2165a706f72ae813a19f177ceb88bd0df3d8e16dcf1",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/21.txt",
+      "original_sha256": "669b7fa24d3b8fa6c53d655bb9b019ab8198920b1a3664a805f19f85cd142a0b",
+      "corrected_sha256": "ac3f9dbb842e4857a0bfae499236f1841d20ddc0aba376a675672c9c9e2aaab8",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/3.txt",
+      "original_sha256": "17e0691309a01cdd07c0b6994ea2162ab0f531fe4627bc2a626e9c95f608d593",
+      "corrected_sha256": "46dd46f4eff985d8380a99e7da4ed0c6292e7d051b34eafe73b06314beeedebe",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/32.txt",
+      "original_sha256": "5a013816e582facb52b2178facbae3b9d1ae68406746e8da32643f164768b055",
+      "corrected_sha256": "460fdca68c3c1d2d25496ff4340080c6aae8626dd385c5ffcf8f5ecab75a795d",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/48.txt",
+      "original_sha256": "9f7fb2dbe9ed73f491e41591b4688f508518172b4e85308381ef082984e1bd67",
+      "corrected_sha256": "7c61e0b94a3e01cd5a28461439f1148b6d42f4b29bc6587d213c5e0ab534cee9",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/53.txt",
+      "original_sha256": "324f8a5989b467c306e82884554d961b1bc13210730cb0e9e50a5ec8ffb5f624",
+      "corrected_sha256": "4a14fb3d2da2b647d5eb8be8414a4449c838d6501515fee2966ff342f37d931c",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/58.txt",
+      "original_sha256": "5b802f508aca3cfa031cc54a643b70b1812a7a5ceeab91f96dda5aa02560236f",
+      "corrected_sha256": "66a464467c3d9af39de8e370819f73bb06b412d85a057e3431c3f20074c55222",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/65.txt",
+      "original_sha256": "3b570036b113ec24dcb09d57d95181653f39a7411fb9ed51656ee8891f1f677a",
+      "corrected_sha256": "4141ca8c2f8ef6e157811abba78831d944a82d956e9ea1c640df71a0c990a3b4",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/75.txt",
+      "original_sha256": "762f219df11be6a47ba22a10929d0c4797327453dc0434d9f5674751fa6a22f6",
+      "corrected_sha256": "3e018ca3b8d488f34f88843871e1695d3174095b57766ca8474fde5f57c39cc4",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/78.txt",
+      "original_sha256": "233fffbb5a9fcd014f8ee2f6c2b02914d04171f06efe8a88f4455967ea8ac5dd",
+      "corrected_sha256": "bffb860a94f37af40cce8cbff82e1165a687e9213e6cdb229c62f596b47b477c",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/8.txt",
+      "original_sha256": "f006542aba3ce1634f30eebb6a53d1007012e8a512c4e10c8c51078781c45d5e",
+      "corrected_sha256": "cc5ab2f43cb611620c6ffd29504342bdade6ecf446633ba4d385f84c3c5c2a48",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/81.txt",
+      "original_sha256": "62d09da400bdf24e4d9c501b538062b09a22ee0e972160d67389a28ddefd8e74",
+      "corrected_sha256": "09dda97ffd045640ee6fef2334e67a650ac9be7b170bc14dc8d05f3a491c47ed",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/90.txt",
+      "original_sha256": "5f188a68fc5ec93003fd6ebf812a55aa9f3070998a05069ee81668219d78a2da",
+      "corrected_sha256": "2056824cd3200644cd239a8b507a17bd10f8bb638a8e0e6a90a712837dfc4018",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yanshuf/91.txt",
+      "original_sha256": "4b1537385d69c510826f51cf8ce2b24a55fc47f6821c2d1f0f14b68b946db324",
+      "corrected_sha256": "d5be0145c4e58fb5b787c0eb0f1a36133109d9a68bd8eb57c92fe1c39a7a464b",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yisrael-hayom/NakdanResults13188600.txt",
+      "original_sha256": "9f8aeb028280836b8726d758e80082e0dba8551959ce948979c1c562ca7c9bd3",
+      "corrected_sha256": "c1101edb486e409eba00c64d2892f82a5e95436e71f7af9d1832c3949fac5676",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yisrael-hayom/NakdanResults2188481.txt",
+      "original_sha256": "53b9f13893087e4825afe69868912863f2be1637db4ac7883cfc5babd2ee82b0",
+      "corrected_sha256": "0fc5899317700913c197611d0a04eabe71bda060ec2a5a1bf2ee4f1612df99e0",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yisrael-hayom/NakdanResults2967122.txt",
+      "original_sha256": "7eaa84783570964e9f6d892efe787c60a6e47d00d47b3f0213b521a1d7fcacdd",
+      "corrected_sha256": "accaa5bd461ed0c5cc2ce4e77d9788f3471f4d2924fdd22d027095cfa9052585",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yisrael-hayom/NakdanResults31197714.txt",
+      "original_sha256": "8d2c18348c9f2f230510d849dfb0110bcc37438cbcacefd917a70167cafeee56",
+      "corrected_sha256": "c898b2b51e08fa95d59973b84b59565c2e8370e2380152cb9c81932382b829af",
+      "status": "applied"
+    },
+    {
+      "path": "modern/yisrael-hayom/NakdanResults44594866.txt",
+      "original_sha256": "7ddd51bc2da362642cd2fc97180eec607f6ec580cf1df3124dc31070e908f484",
+      "corrected_sha256": "232235dc6927640df9bbc324ae717fc148708903dd9529af2161a02c82f26a94",
+      "status": "applied"
+    },
+    {
+      "path": "modern/ynet/NakdanResults11497257.txt",
+      "original_sha256": "1a7a822b38c77ad43e52d850df614506da428a9ee2a42cbf5c318662d1ffee64",
+      "corrected_sha256": "dd55698c1c172f65074ac23ea87aaf4891eaf21c42a844ba0dc121022ffbb6d8",
+      "status": "applied"
+    },
+    {
+      "path": "modern/ynet/NakdanResults39601345.txt",
+      "original_sha256": "b745e8da41b18e17c23c75b944885d6f1cdf85bca43ac0e788d1d0b197376705",
+      "corrected_sha256": "fd271a15378a1e0c487285e1f65f0f906adcfa005fcf7445851883138fba01e3",
+      "status": "applied"
+    },
+    {
+      "path": "modern/ynet/NakdanResults48007534.txt",
+      "original_sha256": "b8a349b2a8b45e594a6aba733577000eeeba3e88e38bd57041a4172dd57524c7",
+      "corrected_sha256": "dc3a5d588dd4fea5899972848e7b2ee4a58322bd06c86386e54126d57faf8a98",
+      "status": "applied"
+    },
+    {
+      "path": "poetry/1.txt",
+      "original_sha256": "57bb66ed671624a583055fe1acac96a74fcd7a3ff9850ed169eaf399b5eeb45a",
+      "corrected_sha256": "db6b01ff50196c0951a29f0a73285f563607416326e8836f5e762b3aba8b2962",
+      "status": "applied"
+    },
+    {
+      "path": "poetry/agada.txt",
+      "original_sha256": "42550ea49f9368e6c04cc52c9461c989bcbee5dad49607a6e9e53caf57b8c63a",
+      "corrected_sha256": "a56dde1f7796f1ad64293c4a2c31e9337e93f41287d5eb35806d47a416377f03",
+      "status": "applied"
+    },
+    {
+      "path": "poetry/i_have_a_dream.txt",
+      "original_sha256": "334f0e1c76ace77f5555b6b549a264cb5c856835ccf49c555e1bec5f14148eae",
+      "corrected_sha256": "1f7ebb64e0ee7dcc208731e83e5d0a6ae0ff45fc2092c255ee0f9b735859f99b",
+      "status": "applied"
+    },
+    {
+      "path": "poetry/ricky.txt",
+      "original_sha256": "b4744054398a5c1acaa5517253617151f9c8f474a5e26e3f80b85c59efeee61e",
+      "corrected_sha256": "cfb727bbb4bbf7d7cd654ac8d23c9492248dd91ebf500683531b1d31bd1cc1f2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/1833.txt",
+      "original_sha256": "91ab29a84922aecf2bc283b06a620dae7527bb5a180fd52dddd678fd2cb6165b",
+      "corrected_sha256": "03e776f4ea6aee6bff7ebec0b43c8739a5efff73487747af64947b988b601fa5",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/1891.txt",
+      "original_sha256": "f013cd52f92c66a795ddb60bf97d8ef62551910621760bc799c7f6beb4d55635",
+      "corrected_sha256": "8134cb345dffe9cf5cc20f73c95fb87408fb1dae22edf35af78b53f36289caaf",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/2155.txt",
+      "original_sha256": "5f88066012734f6bc6943394462fbfb04f8f565a38cc642d262e4f769c1635d0",
+      "corrected_sha256": "9700d3359cc7ad58be743df2427dbbd6753fd2e96df92aeefe543fa0ab7c0aff",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/222.txt",
+      "original_sha256": "c159ce3a43e74d969c8c0a2faec13a9d073766631dc7172b178fc5b11b210403",
+      "corrected_sha256": "31d262e8efde9d5d36cea0d30693569e3effe37d63933ff1ef67583bacdcdfb3",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/3099.txt",
+      "original_sha256": "19c12e2a13d9250a2f178bf4c71c00be66f16618ff203ece91c774ec35eeca7b",
+      "corrected_sha256": "009950781610c0de9d3424f9a29b5c174990fd222807afa98fc21bcd6b18cb66",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/3667.txt",
+      "original_sha256": "fa1d252f2d3d4ea2d84bcd030f5eed959b7b0b858ece35cabff09b1967ca7682",
+      "corrected_sha256": "06302ca35e30b9bf86fb6159a9d6d07ac8c97b0c06fc1dc2d95320ef711a1113",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/4703.txt",
+      "original_sha256": "bbf9f7e7f943355b33336dea6f34783219562c50c2cb5e11f4ed646e1ad6e298",
+      "corrected_sha256": "9c531899ea7d1b0b8bdf5522b26f6faa7356996543ac1c3956a7bc154b81203a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/5395.txt",
+      "original_sha256": "adf90e05849222ede487147faf8b2ebe05a07253fae8fa05fba9c3fb95954818",
+      "corrected_sha256": "dac9708e24bf958e75b2c43e2b0e1b443b21811a5615956ad1676d205ff593d2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/5642.txt",
+      "original_sha256": "fab21b19b706a78e6a3e7c0411e1940ca8c358363e30b1556fc95748ab85b8a7",
+      "corrected_sha256": "2cffe1f208b5906d8fd8fd7d42e0156cf250cde6dce78c9a1b4b8e6849e7cc2b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/6287.txt",
+      "original_sha256": "bb603d8db01fda42f765cf3f08389efbc2872c7684773af11008eda0d40de355",
+      "corrected_sha256": "56bd174d11b56f7d05e2fc64196e2ea1b27ab0fb84a38da489b38c296099f592",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/6552.txt",
+      "original_sha256": "8097a294b42b09ff0a3ff6558a9277b8a5045d6f667d88b3fd8e58bd5c07e442",
+      "corrected_sha256": "554f7ff88a6f10addcc04cf05864496b7a3235197528b2be787748f93460a599",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/687.txt",
+      "original_sha256": "791f64f0e0962f63ddb1a71b20a7dd9ed53de0742dd6f99643f2eb808b27dc82",
+      "corrected_sha256": "700a0d09c5be69ec0f19313c3e81cfde50ba69612a287101e22951ce1ff8813e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/7910.txt",
+      "original_sha256": "f48802ffebc66cc4126bf5a9c4f272cc7813d4285abbd781510d3fbe3bcad029",
+      "corrected_sha256": "57a3118da35b5d7d8f275f2d74780c623878d693332fc23f09431bb10c24a52a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/7915.txt",
+      "original_sha256": "a01b5cc3361f7afb12a740ff5d7ca81fa605090b0107dc76c6844f0444028f75",
+      "corrected_sha256": "efd3881e76ef307019105531ad880946c71d0b7f0568c71fb9ceef449f2a90f0",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/8117.txt",
+      "original_sha256": "59c9436ff52acfb99eebf89c47eb79d32d98f768f29203990425bf271c5574ad",
+      "corrected_sha256": "2b5a6d1f0f91617fe53f9d5db8c38112628393fe61096a19ae0612e0823893e2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/8237.txt",
+      "original_sha256": "3074fa5a9158412e980106b7fd285d4b5ec52cc49910a782963ffcf3a1f4f89a",
+      "corrected_sha256": "26ac22b04c08130972db94a8ae83c0e2d04e241953cd84ad835e8d3a2d8892f8",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/8559.txt",
+      "original_sha256": "203c8ff23d05cc542f23c5fe0c946e16be44debe745d2eab37c0c64c736cec73",
+      "corrected_sha256": "04f53e9427f2943158e224ec6d50b467ace9fc7c088c7cbdb80daf349564d992",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/abraham_regelson/muse.txt",
+      "original_sha256": "a49d88656072c35ee875dee1d3cc8090e0ed0430dc2b02a8b874d8b7555022ac",
+      "corrected_sha256": "2d02ce26f11399c42f3279ca4927162c59d75923f26763ca8cef7ac7c8db0438",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1162.txt",
+      "original_sha256": "125264fc76f7c7f4c7e3efcceb9bdfe09c1cd74c548c015395286561390db629",
+      "corrected_sha256": "58ecc8d5520b2a51e784354781d66bf1064898ac5fb0b2a65f5db62252dda14f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1231.txt",
+      "original_sha256": "06123c06cecbdcb78b8edabdb96ba8e71e3f7338e385ba9a6b3d40de0fd0c6a9",
+      "corrected_sha256": "c16d23347f6db5e7b949fffa9340055b7461c446fa0ec9058df6615d17a279d8",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1598.txt",
+      "original_sha256": "90bdc567a8d09fed478b383fcb487c7e9eb465b3ebe37f54da6b6ea14d8c2b45",
+      "corrected_sha256": "86b3ae7745a5ddd76d348a5fdf00ba084d361a4e953af17c810a3338ce3916a1",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1600.txt",
+      "original_sha256": "ab2319e00755c7cabdfb44b2bf285216fed328021e454d2227a63cf332060df6",
+      "corrected_sha256": "b4c3aed0acc4ceac1db40681e8604e292c5dc2948ef8e11b2dff0a6828ed47fd",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1781.txt",
+      "original_sha256": "e0a0ef7e5c090ad7ea8b87496e72e7062929bc30ffe52b31d29006388a1a57ea",
+      "corrected_sha256": "62a597a7e238acb7c6c659dab59d14eaf02a955371761f39261b3431825274f6",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m181.txt",
+      "original_sha256": "dc3c336365c8dc16b4e5c083efcaf47c4f7a952ef7b3ee32fb14360af51de032",
+      "corrected_sha256": "ad0ee41074c78bb947a59fe11a2363a285e13bc28dbcec7cec364c763efd8e2b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1842.txt",
+      "original_sha256": "9e330c61fc0a8295d79d6974293f4e7c7b237f66d4c4e7e0f5a5d8329b8282c5",
+      "corrected_sha256": "4847a0bc021a5383d2f97e051c0f6f2ea84467f877b21c5d83a0d3bf2ab038c3",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1843.txt",
+      "original_sha256": "c4b921e8d33ad05fc2017a804639c97a1844c9b36158ae97ca6440265d184955",
+      "corrected_sha256": "f4bcab99c7deabd33311bc367fbef7ec5cf7ea53eb85ce5908c6a00f3e801413",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m1970.txt",
+      "original_sha256": "73a175c3be8ee186582d07582a06312ee4c8570c06e79362e567cf5abafbbdda",
+      "corrected_sha256": "167eb58a33eb4d7b7d08977a90fef3f5aaaa3215f0d17b9f43ca261e31525d7f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m2286.txt",
+      "original_sha256": "bfbd6082e630d0066dfbba17f187327407bcf1fc87bc5f853ce2466de6d5f5b9",
+      "corrected_sha256": "083bebfec2307887b115ef0e84c21d968d465a959d4eaa248ff23ebe23d174b6",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m23.txt",
+      "original_sha256": "4838e211fdd488f8fe6677519d96923d62fe36136bb8824d8ee9d7f2f4a84523",
+      "corrected_sha256": "97b95ccc98be9089362a0077213b3d6e7d5f638bddef2d5fe1593b6270c18608",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m2414.txt",
+      "original_sha256": "4dd8a5578349205945c33ee59b516bcf595acb2c38da6a8522a551598194d115",
+      "corrected_sha256": "8a13a21cb3d8b9e61184b35b20b8f98e85fdbb196db25ad97fba7e68389b5355",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m2475.txt",
+      "original_sha256": "740a56f261f7a7b933c051620e039d2baaa41caa58cb972db185468887952505",
+      "corrected_sha256": "e23b07aee2cd4aabf0c91a82c85c52de55b2c40c3e75a388e1e65548bc408e74",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m25.txt",
+      "original_sha256": "d457df6a237dfcb008f4d669d7e92afb9af052929a70c468a5061a29845a09c4",
+      "corrected_sha256": "27a1e9bf4a48968fb563cd5f580132c9a3d078ee8f3d845562fd38253a15482a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m2729.txt",
+      "original_sha256": "c18297fe5987aa8abd92d9d1015940f49b81f206815a34ed69a388c8a0ea7cc6",
+      "corrected_sha256": "0cda10eda9b99bdb04265008804fe650e5770bbad3b81ad8d097bf1d1737bd50",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m2853.txt",
+      "original_sha256": "a1eceaa1d9acf1990ae7ee88dc82ddfdc734801caf45efd993e3b528e7ba21a6",
+      "corrected_sha256": "1d89e82382b65a0396bd8b979ce95afe06e8992cc2bd52ab2e89ef8a973de318",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m2855.txt",
+      "original_sha256": "7360bdb476c450102b2bc60fc6c4475742f847a255ba9e7ac2ab01abdeda1e7d",
+      "corrected_sha256": "64dc6c500dadcbb1b99a3dab6d4ba1b36a41ec3a967868e10f85f406f50469b3",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m2975.txt",
+      "original_sha256": "8485968167edaa72b7d612fca1024996088cf8fbe48eb4cfa4306fa9f8c02f32",
+      "corrected_sha256": "8964b6c253f6f5e73161c28b3a33c09f08c15642da742563b0669b33ce1c92d1",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m3241.txt",
+      "original_sha256": "42a23f815496bf3e1232524f427962c67d86d69e6b726a0f062d6b2b5a76eb0e",
+      "corrected_sha256": "bf2c40d98935fc7f3c36d959e88da04a2378a49175da6a27464b13d7c4238f65",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m3415.txt",
+      "original_sha256": "831968993a776c8ca7a285c76f4b118fe3570bd9e0f305868aa6c221c3e66229",
+      "corrected_sha256": "f74c5a2f1fb7eed76caa2b4fd1336ef569db83438bf45973a38db7795f9b4dc2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m3611.txt",
+      "original_sha256": "5266670ce164c7ad1b0f455ed5436ed07e6dbd2e130e07a8d71f23fe6bbdb3f6",
+      "corrected_sha256": "e0fac8a897041f8f3fba5df28b20d9aea4353daedd9783812cb84c2648980236",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m3991.txt",
+      "original_sha256": "66ea6e9bcc89323477620f6627e9e736882aced41ef3273289b282499d0fe418",
+      "corrected_sha256": "e9912ec192c5691ac1a742945a1c001516341509e51752fae5fee11550ec3829",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4173.txt",
+      "original_sha256": "6236e3aebae68fd940dda03127e081f0110dbf97c738a0c83e431fa10035dd1c",
+      "corrected_sha256": "59a9665899b2f847207471366e773ca09e500f3580eef23296988b3d57f55c14",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4192.txt",
+      "original_sha256": "5d16170b22bc269ae9673e424c06f34f5c1110f8ae47fedccf14dad531bb5f86",
+      "corrected_sha256": "7ad1bf75e0148263ddb1ae6a606e3309b368eed7ec0d1fd8be8f6b9d2bdde194",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4502.txt",
+      "original_sha256": "b660e1c13353c97eabb1a95a3cbd243bcb1fc84be4f9b3f42c46ef9f1e1d6cf5",
+      "corrected_sha256": "97a65c3dce8c683892892021f7e3d5c3e870eee5207a0f228e6addce0dda14e2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4650.txt",
+      "original_sha256": "69826111c411b36afcf1c63eda584811333489eacec7fecbeacb609cc6e88ed2",
+      "corrected_sha256": "5b8630cc33e97dbc9959556645ba6f0a0610bbe533de0430a17d8c63469ed69a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4713.txt",
+      "original_sha256": "955bc32cd5add9d2d08e52d843ccd07cf300ccb9247f8cef69f540f1229d510e",
+      "corrected_sha256": "ad9c206b3f8820585bf3072eb38c0c5563740c6c7fcd1ea633275598e4a6ff6a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4850.txt",
+      "original_sha256": "f3b435ee17d3f3e4432829e4b64486e381a9e73f03ed0afca930d83288999a9f",
+      "corrected_sha256": "a4367323ea0ddeb6591244252de5ef93d94261c475d43516bfd16bf390690a2b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4854.txt",
+      "original_sha256": "42e8a2c3a3244d8641c4faf1a51e0e6546edd43498ee8ef3ab41708131eb0b2c",
+      "corrected_sha256": "04dc03d129dba1606e5dbd0f6ecf27724273f52e0a8f158e58e25db4e713d889",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m4953.txt",
+      "original_sha256": "3037097ace6062d91ab77ba30ade503bcf39ded590677da9a3dd5e3b3c166e5e",
+      "corrected_sha256": "b41c7dacbc413e2868c810fef64995737ce9e2b17515f8527f73efb3c13c27df",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5019.txt",
+      "original_sha256": "171fdaeea41d2d34905cf583a933fd003070e67eefa565d69d128b2ac5929656",
+      "corrected_sha256": "eac072ccddd3fa37c13d4a834680291b047bbe2d8c0c00c44da47b8b87daf11e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5067.txt",
+      "original_sha256": "a88c6ba8003826d3c60cd14f2135c9e27fbe3ed82c423c099d3b38bdab1306a0",
+      "corrected_sha256": "93afba64fb30a1f52fa0df2d93421fa006a8d98854ccce6664deedd26e3ff423",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5089.txt",
+      "original_sha256": "19fa4ca305ad9b035a1b240440fbac01f3b1ec581b67e62da76fe4ca48e03249",
+      "corrected_sha256": "ca3a6a6bada617eba5f21a68bb7c478203bef064cac5ef98ac41220b8d104615",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5150.txt",
+      "original_sha256": "564d5e0be2b04ce122d650aefe7ae3cf404c524bc62a431990bd6b9334d190af",
+      "corrected_sha256": "d5463e765fac3a10e9d73d1c4a667722a1474975acae6316a2537443a605a87c",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5277.txt",
+      "original_sha256": "e265fef7b06e2505c0f5928da49c457906580060428ab3787994e01a98e7295c",
+      "corrected_sha256": "a2c5c4b44be98a98e11bbb732be4a5e0f01a9e0f0694360cc80edbbbeb7a083e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5405.txt",
+      "original_sha256": "8d7dc43930955acd97651c5dd780cb03fed26e3ccf7355e39c214cef609ad9aa",
+      "corrected_sha256": "182719d158070aecca8574118d6c89f33b2842f8542ab4a61f7987957820d1cd",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5418.txt",
+      "original_sha256": "ee9b704b7d328be6f5c28ad4665cbd8fb193f6bab4070ec0a8a802fd8110819a",
+      "corrected_sha256": "e515a07c52bc47b477552c1c5db4908df408bf70ba319c2f506b285526e609b8",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5457.txt",
+      "original_sha256": "a2a34a8db38e21d5e8bdd38984314e58dca4f1a1436c8c7964dc3023c9d127de",
+      "corrected_sha256": "1d634f84452460c9db341c768fc1cd9985bd78a33e993bda70596adaaf5eb9dc",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5530.txt",
+      "original_sha256": "daad1719ae7af7c2c566bd513e8b99abbbb73479ffb9737477bbfe9801b7a34b",
+      "corrected_sha256": "2f6c2fed538ff5cbd16d5dc8b14e7e2de9f4a21cf70e38c135250bd95aaa228f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5594.txt",
+      "original_sha256": "ba5bac040d0c98cb4735020a6d8cd3a7a9776f7b5445ee8c312bbd2a898877ab",
+      "corrected_sha256": "3157c15d34b462cd22dc47715347341b298ab841a0d890c1ff0ac2a570f9d1a4",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5656.txt",
+      "original_sha256": "8d579846f17236b257109ebb362110a4746af516b9d4c9399c39e25d1ef896f8",
+      "corrected_sha256": "4a222d35d5e8edd5aff0b80f3ed92c3182a8f0d58e58b04ae6e0aa31abdf18c7",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5662.txt",
+      "original_sha256": "62103fd6969bf1671e6a42dc612948bd1834c0b0a7683254092859b38e6ec871",
+      "corrected_sha256": "d96633ecbc35079b8b0b2dc63d7a3255f3d185901580275e7e5a8eba2c5e76a0",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5989.txt",
+      "original_sha256": "e8824ac95ed5beb90c933a5c9b9a7a51c8b5543d1bb10753b6c7b2e45e66a326",
+      "corrected_sha256": "890899df983876e7ef149d5497074bcea440e2218f9a9bb9548de60861674c1f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m5991.txt",
+      "original_sha256": "71563ba15938e9129c2b86cc874491e9af91768ac3c13994dda819d04a6a36f6",
+      "corrected_sha256": "c36097b11fbd43fad42dd758c9639785e901e4bfeae5a24a8d2a9c845c673bd9",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m6113.txt",
+      "original_sha256": "564f8642e61af98297cb6c5ca42eb8780423a4edacb0cdc762194f4fbe2e4d23",
+      "corrected_sha256": "35aa55dc87171d8bac82167c7ff9f7b34b0bd6b139bed4aaefdde262060d1cda",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m6309.txt",
+      "original_sha256": "bb08d79f718512b712383f7caa91c29cf50c6de7fb98bdbeaf3ea7749511f366",
+      "corrected_sha256": "d2b719d4d9c26113f374408dca95990051ba2d2276aacb2520313d59d0954167",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m6503.txt",
+      "original_sha256": "6cee8594f88b799e3a20a51ebf07e7ae6f27101e482d4022eb64e10e7679388c",
+      "corrected_sha256": "c54107d0f18445c43693bdb8d885c55a509eb1f4e78e4e494d21c85537a6520d",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m6506.txt",
+      "original_sha256": "0582b72dc9d6a965901c868695dd66eb2b98f637e99adf5dd6b7f15a62ccd7b7",
+      "corrected_sha256": "b4ac84c9686eeb7b0246a54a456b142f3502e1f56c9e0fc33c3a41e1a3957134",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m6633.txt",
+      "original_sha256": "7291698f35d935dc492286a867bbc4023e607ad5fa3003f7d622bbf5c8244163",
+      "corrected_sha256": "e3a14e94745f58003428edaa894881117e650ad01fd8d94c19c73a30bfc67cc6",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m7030.txt",
+      "original_sha256": "ba9df5e54d3eda2faf9f1c5b1583fbe4b84f6523d65a7ca7c9129f69eaa4b974",
+      "corrected_sha256": "ba7151ee8edda41524df617ea6cf2a9a916495294ecacda78c5be858735a8f8f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m7162.txt",
+      "original_sha256": "caf9b43a4091ce1b0f8affde804fb1c3d96d07d0d752f79957bb014f40e5e6fb",
+      "corrected_sha256": "14e1b8e76bfd4ff216b738dd2c59a62f6f8c7bf24e9f2713da3bba9818be780a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m7427.txt",
+      "original_sha256": "62b461e4fc603a46f7a402ce22c00d107f5e758a588a5c24693be500d7f5546e",
+      "corrected_sha256": "d689ea98450dfabf7de5174970ade7a466a448db2b0a2adbf8df39a0f55d3657",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m7491.txt",
+      "original_sha256": "0ed82b77d89fb6c60b6c07cd0cbb971090341452ace571da876c50329a070dbf",
+      "corrected_sha256": "27879e0020803dc569886c8a114bf5daa2d79ca560ba85be39357991d66f8361",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m7493.txt",
+      "original_sha256": "184366beb3d4643c33102a1d120e217d793bc4a5681470896c2340fae72f7823",
+      "corrected_sha256": "695a40909ceb859f0722099967b00d2b01e6812b01cf17fef8db8faa189ba525",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m7676.txt",
+      "original_sha256": "42d2666b86aef3bcaa449a9a261ded123a487a5abf349b84e00fab30e3218f33",
+      "corrected_sha256": "f51e1d82f4c3b0aa00a841cce44836892b4e6d921314ee9a68df7b7ac250b4d7",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m778.txt",
+      "original_sha256": "2cebfab83e5e442d087dadebf7e519fc9c07f08990bd2b503704806ff3887bae",
+      "corrected_sha256": "87582988e3846321141280b429f749c5c688f35d2c6a901c44ccb1ea6b855998",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m8061.txt",
+      "original_sha256": "ef19abf60a3cec123476e9e0301d583a21454b8f14642f8e401b6fd465de005d",
+      "corrected_sha256": "c4fc1743b215e6af103d6e54f6e61b3891453c1e4c159a12a337a80686cc2c56",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m8190.txt",
+      "original_sha256": "ad536be81766684e2209b87f79a62c717dc2575b8b4ec7d8e916ccc44b6099e1",
+      "corrected_sha256": "620084d50a7d151d2a517016c3947722c5a6b661edf113c34e36fdeb35cba05b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m8193.txt",
+      "original_sha256": "19d1822e9fc03782d872e1d436666ad12b3ae1fab3bfd5157bd24fadd1adcb03",
+      "corrected_sha256": "0a63ce1ce151e0f4139be01caad81e845056b3fe79e3bc365cd3aefecf300b1e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m8194.txt",
+      "original_sha256": "1e97d7ebb40fafac8d028dcbe91a9db2995d0d1ad6294ad220d1f39fc4f73f25",
+      "corrected_sha256": "4736f2f0d9fc4756b91a6e8a0144a0626272dbf9b98d7763d02b62ed47f1b6e2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m8259.txt",
+      "original_sha256": "ab4f258b5436aae4fdd3e3e75897e3f8db40bcee717c4e7836220df06f1455b2",
+      "corrected_sha256": "8a340e563df2a57ff2cc4e7a9eb0547f53a60a3b04049b9f42c804181af15679",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m8322.txt",
+      "original_sha256": "5bfb65e75b2b0bbbdfe9f6ff882139fdb8763db335953b54173997be411efc45",
+      "corrected_sha256": "e77b6e1ff1486d772addde2b7a5a7b5f9d146d2fa179341a382ebbc910c70914",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m8388.txt",
+      "original_sha256": "19f0908629a347951e2ef77c0781413f247ca614dc6b6ebb2a5b8d513deb8744",
+      "corrected_sha256": "2bf620a6891161747dc9effecc449de87a1cb3a144edae3b947a398a15f5a1bf",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m9015.txt",
+      "original_sha256": "4a2e38c0afe1dffc5e70fc1c76c0228ce542b5a572b4a2fd078b160a043d7cbe",
+      "corrected_sha256": "6e8e782928b62215e7ec337ae96947031583ea44401b7d6ee443ea36a3bcf34f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m9016.txt",
+      "original_sha256": "73ec8d586575e0dd9aaad13d5c8dc18bfd1d47b25d6ba30ee0c95c996af7db2c",
+      "corrected_sha256": "0d392014cf2424a3c47bd4653b1e39ca2162b133f1678c0bc16d34696596998b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/bialik/m9418.txt",
+      "original_sha256": "f0c75a645e74532a2ffd654654e3764979eb97281b0ff8c4f82885cdd8fe9c50",
+      "corrected_sha256": "3aaa9ae3a99af3ea70b81f5421e09fc5c8fa7f544a3fbc90ceeec433effaecbc",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/elisha_porat/or.txt",
+      "original_sha256": "544eb3335d994a9e67a92a5da1cbb9339c59a8a4edd19845050791630ff37b2e",
+      "corrected_sha256": "f4be7e727fb628006cd6e3f05bf8fb8310ade467ce0bbf0990ff2b638f7263c5",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/itzhak_berkman/13946.txt",
+      "original_sha256": "6325e6717ddf1f27f55094d9380f23f5dac0332e81667d6ddb0c64f900ef7647",
+      "corrected_sha256": "d234213eab111674f66648e50ca670b8dcdd5edd79f445aa98ed4d652fc611fe",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/itzhak_berkman/13948.txt",
+      "original_sha256": "747eaf33c4c89bda215784de4de66910bfc5fa382ccd0e3af3d5ca162c98809b",
+      "corrected_sha256": "5eb8998ce9c1c33f75b7d5709970a5fc91b22db37fb96b7aa3e6989aa46a326f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/pesah_kaplan/1285.txt",
+      "original_sha256": "9ef501f373ae5c1f76c7c92c67ca6cb5eae92d563f4a2a50e691201a429e50f7",
+      "corrected_sha256": "6e8268152baac3af792162f5af87dc20eafdfca4d8cac0ca1cfc72b316a118ab",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/pesah_kaplan/3371.txt",
+      "original_sha256": "29d44b5259fb3d1fce4cb1f47e218b28b6ddeb9d2788067c4b92273db281abce",
+      "corrected_sha256": "ebe98d52fd1ac695153f19168d88a25d93cb182af331fbd94da45596b0c6cddc",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/pesah_kaplan/779.txt",
+      "original_sha256": "ee8647801d9848dd87d47d2fef3f1a9325b3bbc60f9bc05c14da8f36ad1ba07c",
+      "corrected_sha256": "17a08a1c23513da3ab030a0410939db5ff5f4061eb01cbd0a198876bab0a2cc2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m11135.txt",
+      "original_sha256": "4c6779ecf0cae18bd40a11c721c6fc9aedc6320629a3323dd394d48c4c666152",
+      "corrected_sha256": "39b961ec4301f8adf112bedde77cec70d94ca9e284c0086caeaae9ee416e93b0",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m11138.txt",
+      "original_sha256": "e961adb4f763b4542b0911cdfebd4972fecedc562a4b8a11f1d85463dd660b03",
+      "corrected_sha256": "865ba40ea5decc88da230bc4acca5b1199acae9b4ebc67ad95caa79d907e578f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m11140.txt",
+      "original_sha256": "60c22e184b6c0c159b71c91699ea92cf1c39296186a9f167e11d2039f16ca8dd",
+      "corrected_sha256": "4403c35425617030c31badf49f8aaeefd6be8383ac4875844f029e6dc3db6a58",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m11150.txt",
+      "original_sha256": "89c8e1f9ed6674255c8a8af6b87d81d843966939a2dc3fc858e2e150105f41b3",
+      "corrected_sha256": "290c0b21b0bb0e3136284c96240a39520cff7e9e3cbbcf9d9f458719043fff77",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m11153.txt",
+      "original_sha256": "f9a5b4c321c1f0c2c4222704da16018ba417c0cb1c85e749980c69488e3ce2d3",
+      "corrected_sha256": "f1a94a1df976a25780b0644271f8f884bca5e7f5b21e1b4beceaaaef042a07f9",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m11156.txt",
+      "original_sha256": "5e750baf9b87b96b9e33aa26ebca3a45a422757a30e4341d570438947b651093",
+      "corrected_sha256": "f199e5e9303cd9fe91ebcdc34c50b3bf55f00ed3602b442a7e6e381ff49e6308",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m11163.txt",
+      "original_sha256": "a4c808619201be794503d55a78d8c9aee7037eb007aa873ebff04ab166150503",
+      "corrected_sha256": "d4149750b3b7de2203539681b7f814482d78a2eb5017c0c26f1a34af6d5d5361",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1152.txt",
+      "original_sha256": "f54a9f4d570b12ec9a29df8ff08f8c58d9369a5c9b5ae83e4ca98556ed4b2b0f",
+      "corrected_sha256": "8ba849ea0b6d5e52bdd401e7c7ef81f123b7048f000ee59a0b427e6471756a60",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1154.txt",
+      "original_sha256": "a58f503cab710a2026ea97707f13a92f485f1a1c8edc74806386efb7fd02cf32",
+      "corrected_sha256": "874d26d56dec157635282d481ab285351cafb49a3694ab37de81ea3ab07aac4c",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1342.txt",
+      "original_sha256": "aaebda53b6ddccbaafeced590484e3e14c014312d188b98788a75adc244876ab",
+      "corrected_sha256": "3975fbea384d8db6e8585c72652ebbccb6ec476904fdecdda8585dc0d3ff5358",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m13606.txt",
+      "original_sha256": "2eddf309e9a49cd874aed9bba5b87af7fe0924626981056bf3881608a4747a28",
+      "corrected_sha256": "04e1e4c203381772bb78d3583a3328c09ea6f87a5fd9cfd30636723b22ab1733",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m13608.txt",
+      "original_sha256": "4ef8c69823a57625bc760f2c04603895a7ea4f7f5ae1013fa90a25aef62faf3b",
+      "corrected_sha256": "ea965a2bc03bfc2bbc0d485e9f46c466791067a0408ed029fe0ddc25534c3a79",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m13609.txt",
+      "original_sha256": "8c5dbaceea9c16f67ef87d4b855272d5c49a72910660aad1f3463b2e9125290a",
+      "corrected_sha256": "7b9ff8ed3bcb9c4226ca1c34722c2ce8b694dfc29ada13bb3420d657c07a7d1d",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m13616.txt",
+      "original_sha256": "2ebaf3d28c1c968155430b590e109548c343addcd120841db08fd782980da8c5",
+      "corrected_sha256": "eb30b359f27252ef80dc93a8960a56367739f84c1b49b8f1abf0bb63b38fdb25",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m13618.txt",
+      "original_sha256": "41a780c900020a83b1c3205603ba088dbe743156683d1113e3cadc976dcdae51",
+      "corrected_sha256": "a59d93564cdd3b2a2241e2b1b64c6931f8eb867b3a57e30ad3fb1308d7d8f64b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m13630.txt",
+      "original_sha256": "bc5598f1fa920c0dbd59662821a7bba1f46110bc1a192b1d186a4b36dd9609b7",
+      "corrected_sha256": "dd9bd167f1a6d1bbce12a3e83314dc04a65f6146f5dd62a24c4f90476d30f60e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1418.txt",
+      "original_sha256": "c5559b6d61371b276a13527e9890223ca692280168a68dcb0a84191a56a60bf4",
+      "corrected_sha256": "a106ef615fa1d5fc03815ac869af304d34f75d255a07e95a84dd15e41431ca48",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1601.txt",
+      "original_sha256": "6fcc25ab283d614d70255932efc25bcf81e21355151f1a760beb98907a7a8cc7",
+      "corrected_sha256": "390fdbe73ce52031f24dcb5af52e772778d888f32ccb5db978ca32903fe823a9",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m175.txt",
+      "original_sha256": "a7e497d221858a0f7ad2e5b88762e767ffad3fcf752054e1c115ddc8414de586",
+      "corrected_sha256": "b5d4c915deec67439b0f0b417db045d7766bd5056562bb61dba833c820a08b80",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1898.txt",
+      "original_sha256": "4aed2cd3fa2f15eceb869fd199a15c9ddc1939318a39127b455b7c0dc15f4112",
+      "corrected_sha256": "1419c8eddf23dea70baa656e23f021c0fa54910431e877aaf60b61dc5eb6f393",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1900.txt",
+      "original_sha256": "29730fbcb4310cc86fb4c6c5571a052ec61d0db1252ba190a9637ba4f979edba",
+      "corrected_sha256": "5e914a199f4078864c6c8c035f702e50e30e229cec0836a88c619726b9112c4a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m1906.txt",
+      "original_sha256": "1cf2a66edc17c53a14380ef056a7b2f815b1244006bb25cb28aa652b5cbc94ae",
+      "corrected_sha256": "fe603849fa659a313a0fe667d1fd3f8fa5c9dea8d344a73d0945ad6e8840f08d",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m2162.txt",
+      "original_sha256": "948cdb73103107aeeacf5cc74d43e43ceeb6bc3f3bc4834d8126bb42936a8d21",
+      "corrected_sha256": "6389a95dd38b1d499b9e227d861d4879757ab8c4b19e3677f4e2e870ed0fce0e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m2407.txt",
+      "original_sha256": "04b5df018efb32483d7a324fc92ca2a2c1743a3abb4f4d83b4d073e9a4211331",
+      "corrected_sha256": "4b32a29ad535b19a0e873bc697695f71ce2eaae20b6de24dd802292477b25276",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m2409.txt",
+      "original_sha256": "dbb9c599f0616bf4b9ec6b46a7cb45fabfd5baaa562c6e7e36b18393c413ac7e",
+      "corrected_sha256": "fdea9677e18efe6123da24ef633dda43259fc4704d22660fbaff035323dca208",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m2470.txt",
+      "original_sha256": "d20d8e047ee396076cc90c70969e348825bc87e6907473b5fb1db71b83391f61",
+      "corrected_sha256": "3cac3d52d653daa9741618c01c3367f58ea515eaed5470d589ddb0a057cf2e59",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m2846.txt",
+      "original_sha256": "ad04676c93680d305ffa6d8088aae831e7f5ab67eb3732b6f8b8e7659853fa9b",
+      "corrected_sha256": "239b12d9efb07b6c07719a88f53ef16820f63b205c6a8361280f68cd3b7cfe0f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m3092.txt",
+      "original_sha256": "a6663f223396c978cf55a9acef4b868137cbe5359eefe88214b2e6216f68a922",
+      "corrected_sha256": "40377a4e4160d3ca6c8e807b9a695f731d42010a53eccdeaf2a29cd8b40e5976",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m3360.txt",
+      "original_sha256": "7e3af731f3e08ac4004338335ae845be36e0bd950a74d73612cc852daad62ec0",
+      "corrected_sha256": "195f9617848cb71a31b2b2702eb06b90724764e4c234e331fca97a0ce7ea7df3",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m3487.txt",
+      "original_sha256": "ecd84898e7447520bf550dda393aec69a41999da88ef740ed899a4296a381e68",
+      "corrected_sha256": "50d9d928b70a91b5a4155cb3329eb007328a88e976ba513abd10df024597151b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m3803.txt",
+      "original_sha256": "4688ad74567e74860a0c3af1e2cb0b4cfce758ea901ffb6bd314fa14d26e34e6",
+      "corrected_sha256": "f743ae1a9c344190f04f54625167a5d6976d542eeeee73cd75ef43d50c3a58e0",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m4242.txt",
+      "original_sha256": "ca0b167210999906ce2393168227bdf74b4f549167614e1e7e9a939dbfeeb966",
+      "corrected_sha256": "7462161d64671a3eadcf59ec0d956907b9fc077658009e898a89bd6394ae70fb",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m450.txt",
+      "original_sha256": "5ae42a5f599415cf24d8430bbd03a736d25fe363446105030eabd4cf66aa2ad3",
+      "corrected_sha256": "e7e329e5cbf004bbcb1c0662db6048872d9483c06e1b00bcddc81a2054e0d2a5",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m4512.txt",
+      "original_sha256": "544e52d9116df1ae0b05f910808731c138ee880505fe1905001a75d280a9cba5",
+      "corrected_sha256": "e518f46504aba5759cb828fb74d62b43bed4a43cdd307bf32e37771a62109e80",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m4716.txt",
+      "original_sha256": "8e6d2650b9c5773e2cbb9287705bbcf888cabb593b26924049338e5d601ebe1c",
+      "corrected_sha256": "cd8de43b5523290052f136373fab695f6e62524667faac67106529ca37883e26",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m4777.txt",
+      "original_sha256": "866c98461dc53633b1fa528c3f427d0939cde7a25ea26a44f914df307c79299e",
+      "corrected_sha256": "758773795cb85a5ebc2222b7dd618337c5ff10e2d2a288b7d0377d16ecb35708",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m5012.txt",
+      "original_sha256": "22f133848fab696c86cd6a28e311371077f9f2f67ea7f31863033eec89bb63ce",
+      "corrected_sha256": "248c4f4d2b54f68eaac3277b0d8d36764f2a89c56e6e81af1014d05235ea0e4e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m5212.txt",
+      "original_sha256": "729d93576bbe014b248d2957627a18831a3effef5e35beef3b48538cff5e6128",
+      "corrected_sha256": "93d7ef8be99a65ed09637e1d771cb2bf10192fbe7baee256c25894a4fa8d41c2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m5451.txt",
+      "original_sha256": "16646295f2c33c430cc95243e6a0ffeb6de3c51bba6294b950fb316b27aa7f7d",
+      "corrected_sha256": "4848d4c66aa183dffb86e44a8dfd1e55170e1958a9816d70d213750452ea4e9c",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m5526.txt",
+      "original_sha256": "9cee8955ae08e819b54e1e71692dee3f3c6b1b93c8e58be604fc2fb1b3c459e8",
+      "corrected_sha256": "c806c770dd2733498742814a1de4c01937b5742351111b383ba778c5a435dc8c",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m5528.txt",
+      "original_sha256": "9c67d313c768ca8b0cb924d0f07406d9b914b9cf459251cae96bec8ebb75d223",
+      "corrected_sha256": "801ba27af3c55372e924ae7bd7eb7af3af1195dce81848af66dedacd64885903",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m5590.txt",
+      "original_sha256": "78c1fe81d03ccbb0386f0e269f3933b89a4a0d782c15d6e51551274c16b1f823",
+      "corrected_sha256": "1283def8ac8287fd98e5e99f6e79afbf167db690ccebd9e69031bcd2e6316411",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m5592.txt",
+      "original_sha256": "811c3e9141596bed288db8647578967f2509904a0a8184e017116be4566d3369",
+      "corrected_sha256": "c1a11047d5d1e480a9a46062ea229490a21c8424dec7c9349a09edc45740ee2b",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6047.txt",
+      "original_sha256": "92f9c1543164f14e02a0a30ad2b20786c98d8d92170b71be7cf939dd30a90b5f",
+      "corrected_sha256": "8004e5c5c07a202cdb765bb8d7477a77c3ce47b31ee10d649b216988629e43dc",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6236.txt",
+      "original_sha256": "a3c62bbdcc9aa41cb0d77d65a072e120b7ff795fc1aa220900f25bb0f3d0e5bd",
+      "corrected_sha256": "5eb999bbfed84280448de796d20cedbb5f39c2ffe3b41e1b114daf9867463962",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6433.txt",
+      "original_sha256": "b27bc910f7ee98c9141d2e644960c2eee47ea594ffeff4b519f16536509e50d1",
+      "corrected_sha256": "aeef0d28593078a656fa2d24233fd4698f885a69fe90b9265b4649c60b866da3",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6499.txt",
+      "original_sha256": "7b8513c53e56ddfbb28bf47a794707ddd95d85338ce9f044f6e7a2a7b771e1ba",
+      "corrected_sha256": "bb6c6463d3028839342ba87fc1eb955992d5310c5349c0308d291691d9a01f16",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6559.txt",
+      "original_sha256": "5da0abc18492034f2b819a830a18134346bbac1d722314e8e05fe9ba584ff2f6",
+      "corrected_sha256": "b1d9161e3bedb9eca443addd2efa345b0836e743b7b646f49dfcb38eaeaa86d0",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6829.txt",
+      "original_sha256": "b03a18b87c16ff624c18b1c1d44d2010f19fde5595f2391248c5214947a45cc2",
+      "corrected_sha256": "d178800ab2d0e43ac8a8b5af6e20bbc64664298ab5dee74e55a8a69cb2509297",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6896.txt",
+      "original_sha256": "596c7554f9e5008522e0407d2cbf5d70bd4a0da5ba3af55115e43e12d315c7c8",
+      "corrected_sha256": "555ce1d57cacf155b09acdc09fcd9980908cf2c746dee607517da056510d908d",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m693.txt",
+      "original_sha256": "29dd42a76cc9cdad74bf2ff1906cbb1e6bc858a04afc2cd7e5256dfc3e7a5121",
+      "corrected_sha256": "26b5789186b189e9a09bfe300b4acc541eecaea754468a5e6f7ddfedbca54f0e",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6958.txt",
+      "original_sha256": "f53e3e20a227c2def89e7d5ff2f5f3ebce54683ff512e0b8c413e537607f70ce",
+      "corrected_sha256": "6c10bf52c3974ba3d2b450a009da8826ee4e090ffa6207e3a03a9bc31460329f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m6960.txt",
+      "original_sha256": "781578140c4991e1932d2e08ed74fb6350291871b0e0c3b7a4c2f04220322176",
+      "corrected_sha256": "6e9fc789e304fe76a90e1ae453ff12d082df8cf30105d3857581a4d04383793a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m7284.txt",
+      "original_sha256": "7cc30d1d0f60aea602613e56001f4acfc1dcd6cc52c0185587b68ac6ee723658",
+      "corrected_sha256": "76aa60d2bf87179a1571b0392598192bba1912acc6d12acc3333d72d8c9441eb",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m7351.txt",
+      "original_sha256": "28e59333e9a7cac4189ffed6b3c4de5c2ba39c6f3595654e2e60b2f09e1db018",
+      "corrected_sha256": "ebb7118f1daed755e3be31690813644eefccb395b42f43ddae9c5038f4bc383f",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m7805.txt",
+      "original_sha256": "ba79b2860b71022a6cf8d6cbb9058f969665e9c4eb6fbeb81222a09217a18693",
+      "corrected_sha256": "7285e7190f5a2714393305181a38607c7a913a6a7c430aba9f2f559c0f6ff689",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m7869.txt",
+      "original_sha256": "f11ff466919a7de086cd8626de615440b291f0660883a01645de11da1c4eca37",
+      "corrected_sha256": "e490f3ba6a7f69d309db55f056ae715d52d3de162aab5011501e1d150c3b25b2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m8062.txt",
+      "original_sha256": "49860ed19078743793794bcbc6fe17aa9fb0515a100a8561daa2eeb37cb2a26b",
+      "corrected_sha256": "d73e7bb99479c28e666d190c920e42e1c154049ec5d792ea3a70f99850e484c3",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m8188.txt",
+      "original_sha256": "c024de159a21f48bd94f711b8300a2299028498d3411b6c0e015b660c68eb7bc",
+      "corrected_sha256": "776f8e294fb742f4bb2763a00049e40b89033b07f60c5118d25944e82fc0a789",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m8250.txt",
+      "original_sha256": "f7207e18d988d73b0e4fa5be5732792e55cff994e47b0affe32825b9017ad183",
+      "corrected_sha256": "6b91a14d02a430903ff4af70dcc3eb058f388e834e58166d1a20969bc8a7591c",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m8252.txt",
+      "original_sha256": "b8693a3fc5be1849266c629cbbaaa7167ab51c53fdfab6cd12e3fb615db588f7",
+      "corrected_sha256": "0fc4137d6a867f07e13facc9a69669911373360b3d38a1f9f868a6cdfeaa4dab",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m8641.txt",
+      "original_sha256": "7ff9510be66fe988f8ef5575187eadcea8bfea6e7ee8a86a5277194a6015cffb",
+      "corrected_sha256": "9c0270fbfb582df272ffb9e750de9ade1c37848cf7d92a7fea794091fefbdee4",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m884.txt",
+      "original_sha256": "7ac7bdf00e5b2f98240ea4a877d9de13ea35b858b28745ee7535f17e8f659daf",
+      "corrected_sha256": "6144bc93213047976614483ff11bbc3781bbac9fa87e8be823016bb5afcb896d",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/shaul_tchernichovsky/m959.txt",
+      "original_sha256": "88b60fb1f3b0ca7140d5d9c220fee5f64f4c1e8795791436c9ea4cd879ddef7f",
+      "corrected_sha256": "6833414881d81b18bfdf7f3a849244422fcaaf128a6a36c13d79c51acd6f562c",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/uriel_ofek/12629.txt",
+      "original_sha256": "42e1fe4f00113a8af2386b06024eaa47a630cb932bff569823423e5f128e822e",
+      "corrected_sha256": "5fae3f7774da855a4efde9b7d6f385d1b4bbc269ae43ad72334b59761ab61a88",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/uriel_ofek/12630.txt",
+      "original_sha256": "0c7090fe977617fc48d8218c0873f672db3bfb30c69b11a6b2719047ddc1f5d4",
+      "corrected_sha256": "f7fad3cc71d39fd61f9b63a984cc22d3c6e129afb9eaf4eb78733fe6cfb0471a",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/yisrael_dushman/m11440.txt",
+      "original_sha256": "71dfdec271ee2155694d419979b3f06925e80a4f63af62fbdd2ba9d69920a9a2",
+      "corrected_sha256": "db7b2960501628bf5519c1f061b788016b8302485c7978896681cb1b6d33b6f2",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/yisrael_dushman/m11470.txt",
+      "original_sha256": "39121c50be91bb4708483a502433ec44fb91364a644ac755ae51c55650e06be8",
+      "corrected_sha256": "4416ff356e746359bd6942e3c2692474f3877583996a5c0059123114969dc789",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/yisrael_dushman/m11471.txt",
+      "original_sha256": "fc0ba79e0c3473ba7a7f8e3a1efb93646df0e878fbbd15d66fe48fe7883d9504",
+      "corrected_sha256": "9bbbab1f959416be3e1d77d439f9f77cab9c77ef8a905987e9e8406d1f5612fe",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/zvi_zviri/m11765.txt",
+      "original_sha256": "2ad033dfbb5faaa6478e251c18c3cc8b5009f73070a17ae10f761aab08f048b5",
+      "corrected_sha256": "072963819a8981a31bae5e66a50d6df949f9b139fca100c1f1eaf1472b509e79",
+      "status": "applied"
+    },
+    {
+      "path": "pre_modern/zvi_zviri/m11768.txt",
+      "original_sha256": "61375d5a11113dcfc84a9fc15f9dda1a99aba484ddd02d6d2bec8edd65f913ff",
+      "corrected_sha256": "a2c0a4564a514f6046c124570f862b92aeda18c66e809c5cacb423c5563d89ca",
+      "status": "applied"
+    },
+    {
+      "path": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/רוב דויל - ג'ון-פול פיניגן, ריאליסט בזוי.txt",
+      "original_sha256": "1027d3c1ebec79e010b43747566960eb679b7b2ff366ff64ae1218af34e1276a",
+      "corrected_sha256": "aa3f28061ffa73e214bc4b2eec6ac7e0ae22b065751eea3f6e84bfe92003f331",
+      "status": "applied"
+    },
+    {
+      "path": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/תא לורנס - לפוצץ רכבת.txt",
+      "original_sha256": "3cff84c438d31a3824ad287f8373b5e329cd8fdee8cf5afd16981c1051a8e72a",
+      "corrected_sha256": "cf312ca6afbdd1f1f598547803cc0cc84878910fa312b5ce08f458bb0e57d4bf",
+      "status": "applied"
+    },
+    {
+      "path": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/תדאוש קונביצקי - רב טוראי קוז'יולק ואני.txt",
+      "original_sha256": "c575e853d9e8500e2f730c6437d4fd5ea815f8d1b4ec741a5ff96bd80fbf704c",
+      "corrected_sha256": "a71543b8e5afce27c9d87e64e048f792efcc4043eb31bda7be2d3c319ddc64fd",
+      "status": "applied"
+    },
+    {
+      "path": "quarantine/incomplete_niqqud/shortstoryproject_Dicta/תומאס סנצ'ס בלוקיו - תקלה בשירות.txt",
+      "original_sha256": "d3370c84708486cda24f5bab2fcab84bc6257571d6aa7e770ac10d23063558e1",
+      "corrected_sha256": "2f41a848cfb9ba1773f08f40938493a58014bf1fe2dcfc699ed9d364bc5e0ff0",
+      "status": "applied"
+    },
+    {
+      "path": "rabanit/orhot_hayim.txt",
+      "original_sha256": "7cc7b45c63fa1b5b829c5d70058362230830f81cce53efed5fd669a09278bcb9",
+      "corrected_sha256": "2c5346125042ddb07367511891e554d9a9f680b5d26595eec322f4ecdfadd7fd",
+      "status": "applied"
+    },
+    {
+      "path": "rabanit/rambam_mamre.txt",
+      "original_sha256": "03c7307963cb59b15d666ed4f4263fbc2de7b6685ecd0444b3667fb4a15c744f",
+      "corrected_sha256": "fa7c9fb72bfa26b123630b42545c381748fce7aa51e437619d125c79e9b7d948",
+      "status": "applied"
+    },
+    {
+      "path": "rabanit/short_table.txt",
+      "original_sha256": "ce30506cb244691dd88c5f57466bc833f0e7e03ff115cb2e1caf0c718cc9a8e6",
+      "corrected_sha256": "693301b5b86d5db1f35b2fc42183c67169d07677cf4c6f9595c19d22396210f6",
+      "status": "applied"
+    },
+    {
+      "path": "religious/atar_hashabat.txt",
+      "original_sha256": "82fbb4fc9876306fe7f73b854a87a96ab2ad0c6ea3b1eb2b4bae8ced964b6e60",
+      "corrected_sha256": "143a226323bc4b3ff823fb0460fbfbf07cd1955ce0fe82c2ad47cebf7bd9aaa6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדגר אלן פו - הבור והמטוטלת.txt",
+      "original_sha256": "ab3259555c2e438c178d395c4e1b12f998e02ca33acac972457b251a41a511df",
+      "corrected_sha256": "7875f10a9e735d42a6de773294c425e6307a342d3aad89c80af01319b11262d0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדגר אלן פו - הלב המדובב.txt",
+      "original_sha256": "b14b05f16f0dca65d0ea28f704ed9ea2aa09eb8e2d12ff1f93ce8a217c93821e",
+      "corrected_sha256": "6ccca5b7c7db12f1ff261d5e558058718a1d0938b0002affb231c6bc7724d18f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדגר אלן פו - נפילת בית אשר.txt",
+      "original_sha256": "2d4003b81278dd793be4bf9869be2bfa236bfab0b5f007fd2d6fae4ee595b94f",
+      "corrected_sha256": "b4e6f1a870a834185f7b5d5032c00d66226ee799694b50f005a07e06998ba05d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדוארדו ברטי - יומנה של קוראת עיתונים.txt",
+      "original_sha256": "647586bc71edfea09c2657c69bb1699f1d17a0bde3e9e44cb4c621b5eb89a4fd",
+      "corrected_sha256": "dd6250dec285ed01194a9880dd8c4d1b970c35d257ac9475b028c10cb7fc34ca",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדוארדו חלפון - המתאגרף הפולני.txt",
+      "original_sha256": "8fd3bc4c1f38b685bad81f25bf4d495f0cb3f97ffbc764a10af69a8036fbeb97",
+      "corrected_sha256": "0c405e9888f6acf77c3681fe3ab4b5a79e6461bda5beeb91b24bf456917213e5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדם מארק - טמגוצ׳י.txt",
+      "original_sha256": "1e254e59cef69cef3b02563752f3929167076837a67bf88909d9ae877a4d73f8",
+      "corrected_sha256": "9baa591f59d34c45c9d53f71fe544f57f7f7da33608782d4938eeb46e91ed0fa",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדם מקומבר - הגן האוטומטי.txt",
+      "original_sha256": "ee41e8350b78be4a72cf785eff909e47602fde7f828591f33e8e16ba77cadd11",
+      "corrected_sha256": "3618c45fef721ad97dd7c9db8b10da52df4d7dcd96546d4b09ff9857e1fee88f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אדמונדו פאס סולדן - פוקנר.txt",
+      "original_sha256": "c7cb31c1272675efc190d2721ff587fdbc0cd1bfa64825290e5c90dab8efd753",
+      "corrected_sha256": "bd54152e679a49aedfe230aeb3c2e44281ad99f59620b087667035303e45c0de",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/או. הנרי - כופר נפשו של הצ'יף האדום.txt",
+      "original_sha256": "dbc4fd7e7cbdca70c1cecda1e7cb036b3a25c504bd232b8224f8fa00a88dbc19",
+      "corrected_sha256": "5791c31aea7490d2ea67ad647228ff45726f170daae5f4b1fb88a752c79a997c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/או. הנרי - מתנת חכמי-הקדם.txt",
+      "original_sha256": "c0d12350e7439db3ba9d4e4e59964df3b7dccf4b23dd060f35cfb894ce1b04fb",
+      "corrected_sha256": "2b312084c024decc429c3eab68927fec7055d12afd6a78d0b6afd5464f1a1fd4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אוגוסטין קופסה - התקררות.txt",
+      "original_sha256": "cf205bc182e62aa0a0d090d92d10b47fe4fa5ce4fc92dbe11bb849ade35b2ac3",
+      "corrected_sha256": "089e934a0b7da7b1f9c443eed40bd364732fb6e1b686b9a1db2382c884a08919",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אווה מנסה - עצלות.txt",
+      "original_sha256": "1d5586d5f8f1ab919f7133f4d2a450ed5a049f6d408cbd7d08a1afa0545e81db",
+      "corrected_sha256": "b02c83b810a67bec5cb07c0ae0aea8010661e8813ef224619feed23a7c296005",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אונורה דה בלזק - אל ורדוגו.txt",
+      "original_sha256": "d1ea8e07c12487ff2d99c2bdfde29c12586d3646fd6dad1bab7c5b9133fde1f4",
+      "corrected_sha256": "179a18cae698f19a4b165c88f4b502f9b266e3d3de8422161e63190460f4580c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אוסקר וויילד - הדייג ונשמתו.txt",
+      "original_sha256": "4b9e845675e63748d1aeb3928bdae94dc8aa9edb082b6ee8065f76af92a1cd1e",
+      "corrected_sha256": "0af9ff42ec5529e5519a1bfc69cfe2cd2aff9b4d17a59624f636bdda592ec4d2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אופיר עוז - למה אנחנו לא עושים את זה.txt",
+      "original_sha256": "ded4bcbc615b68573e87c45282144f870d19572c215e0272db162e61fd6dd38e",
+      "corrected_sha256": "0346cf5623c497912652b8d868750647a785eea17e02d46b3f7f8e9b38e2077c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אופק קהילה - המסתורי שיש ביניהם.txt",
+      "original_sha256": "6f32fcbfbb434f86feeefda571acbda164f3df663150fe5424678b0b8d932b8c",
+      "corrected_sha256": "990ff3c4bf7a729d8656746b6b44b98339d21bc9eb4040bde71c2f200a1979e6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אורי אורלב - הסינים.txt",
+      "original_sha256": "a92c1a652fb8342c337dabb1d0326903ddcf8877b6e267d0bfb80f6599380620",
+      "corrected_sha256": "573cce9a63d2698f24bccc7c1c1af9cdfad8860964c3324f85986cf5d1f4bcd6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אורי ניסן גנסין - קטטה.txt",
+      "original_sha256": "18a724c49096c1c594b023ebdaaf6f9992f1bc6014f21840fdf72ca0823d1ed2",
+      "corrected_sha256": "71103e6b8e3c508515a5d67e61f4ad237a7f898465c42fb3d8ac40d02aa45aba",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אורית וולפיילר - שווייצריה זה כאן  .txt",
+      "original_sha256": "0225595a9b6e781be73ae2ad53a5dc40fcd23f8d5812d3b99dcc2e5b51128d09",
+      "corrected_sha256": "b602e799d8fc1cd252bc0af5b0d97a963479678823db3a84df17384a7868d4f1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אורנה פילץ - גיבורות גדולות.txt",
+      "original_sha256": "9337e696feb55ba2c43e16408fcba59aa874252688900cd0e556ee48b5fe2886",
+      "corrected_sha256": "b745f2357bf1f76ab24b2896175afa43f6c259ba5bb686a994f789252c660675",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אחמד עומר - נהר הדבש ואגם החלב.txt",
+      "original_sha256": "f3698244840b774cb79a8a537b73cf036ded26ba5a73d569ae23f191259a57af",
+      "corrected_sha256": "18a62e33d771df01a2b1eebabf5fcbaff365764072860728d403b9693a72a6ab",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/איאד ברגותי - הסרט הכתום.txt",
+      "original_sha256": "1f49b5b11e4cd5a053538fe3317137d5128710095fe9bbfa92d6f437e3fb338b",
+      "corrected_sha256": "59d9c5a6c3262d9172547a21fc2acf2c52c01424faaeecc53e16f7387e9076b5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/איגנאסיו פדיה - גידול סיאמי.txt",
+      "original_sha256": "07469426cbed3e4f11ecfd9eed01a5fadcdc9faeb40112514998e191a30bb240",
+      "corrected_sha256": "e523189f148f015cb9448be19c01c54e6d986c89cf400deb2adc2684b3f54756",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/איימי גאסטין - גולדענע מדינה.txt",
+      "original_sha256": "8c5ecc80f2f64821d26f623150d9790102cdaff5a52a78bd7afcf6928f430244",
+      "corrected_sha256": "951f16cbc9c5b1f2f911fbecf5ee71e1f741958e403f758de9488f00c3678768",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/איימי המפל - בשערי ממלכת החיות.txt",
+      "original_sha256": "09369321d5d7607c76ab8c70244197555a0b5c58c46fa363b1ac6f3abf1c65df",
+      "corrected_sha256": "99b1c1df5d134c3b31aa27cd43a9091b49481ec90099b60d99f9d0235d99a602",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אייפר טונץ' - הנוסעת בשלג.txt",
+      "original_sha256": "4338ee9b5e469bc7fb9dba0c920ce60865498183ece95ae95ff63103f87ba7fb",
+      "corrected_sha256": "e79a9f322a3c67dabdad8006dbbbdb671ffa253ddb8cba27119f4ed735ea5615",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אילנה המרמן - לראות אותם רואים את הים.txt",
+      "original_sha256": "225163756a4aef8eb4990ea8fe5d02c6e9baa2596448cfd0bb930abbb7bb550e",
+      "corrected_sha256": "8f84ad3fe7d40382137d8e9f58634ba9067942013958e8d83e0b665a7edeade4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אילנה רודשבסקי - קפה.txt",
+      "original_sha256": "6acbd0f32a4c6a2ffa1c014c74e661e3bbc75fd7f828378b9a4e7dc3607f8d1a",
+      "corrected_sha256": "49872bda45b8751cf94a0873645bfc51cd60cf27a6f068684611c965fce22869",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אילקה פפ-זקור - קוויאר.txt",
+      "original_sha256": "4bb4ec5fa462a7847c1585c17399ce1c7da2b98bb8f6bafac49b28c37687b5bd",
+      "corrected_sha256": "7d8fed753bcd98f66c25e06817f0b6c46d2a87a3f0005f7153ee45b0681529de",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/איסאק באבל - האווז הראשון שלי.txt",
+      "original_sha256": "7b56a8a9035e27e0914b91c6e2917410018e5ce31e0a1def5e3772e3b2035aa4",
+      "corrected_sha256": "f6b83dc930f1466ab744c68d801fd7556746b170e39f6b4da91fc1a128a5ddaa",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אירן נמירובסקי - יום א'.txt",
+      "original_sha256": "935845144cca9024393a6fe2d0f2bf2a87e2c5e7590dc01c8559334d72087df2",
+      "corrected_sha256": "8dd453cc31f98383e54f96d96437a5c899bda75f51228a8e78b5595dc9c2c95a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אישה דה לה קרוס - Famous Blue Raincoat.txt",
+      "original_sha256": "98a05777d43ad7e04e2f0891c09746d9103b689c6caf9257bdd6e1d5e671c497",
+      "corrected_sha256": "80c76e3b658274368dc540449209fa969f4b1dc8cbea1429f8f49d2ba0bab47a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/איתמר אורלב - בית אבות לגיבורי מלחמה, ורשה.txt",
+      "original_sha256": "205d1f11d36be77874aec2d2fb21e3a1160f71151a34d9d07ce7f33beed6ca86",
+      "corrected_sha256": "b788d7118381c7a676e097e5502cbb554be248be3f2645b393532cbebcceeda6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/איתמר אורלב - מלחמה אין.txt",
+      "original_sha256": "158f46d5faa308f3ad04966cc07f8dd359e65b2512f0d8ac0e49e6662863d7c1",
+      "corrected_sha256": "bc199ae9d73308224c837d9b0e2e48cb3ff4d95f4e473ba20766804b7bd7e755",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלוורו אנריגה - חרפה.txt",
+      "original_sha256": "47681b335b4a7ca3bc7fe2f725e95721037bbd7b7a0181fca8ebccc843341790",
+      "corrected_sha256": "7746ab32c2db00fd1d4811d9181ccf600f824c217a3815697504c9202b6ba59f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלוי טיסון - בעניין החתונה.txt",
+      "original_sha256": "680ca6e6e2ed4cada4940a9725a2e15caa46afc31abb2ffba6ac7575bd196c64",
+      "corrected_sha256": "26efde9f709bde040ce93450ce6f86b16274989ced2ba01492e7b58800a6a783",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלזה מורנטה - המשחק הסודי.txt",
+      "original_sha256": "80a9a5f9a85c53a803436fb7ed88ea0da13417a3082655472c9e2e00a2cdc171",
+      "corrected_sha256": "f70270d50ce13151b6d3601d9ed06079d393620bde8155e61e58e0480f52d316",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלחנדרה לאורנסיץ' - הסוד.txt",
+      "original_sha256": "cc98b31c75fc78b732db0f5e28f0b5138ef38ae07d6e342ec75cb21a8bb4f9a6",
+      "corrected_sha256": "08912c40d9c98f26187c145283f910df4bb87c1a0ce4dda72c43d2c90d6ef53b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלחנדרה קוסטמגנה - גורילות בקונגו.txt",
+      "original_sha256": "d7ef74918c0c4c6d0f69f84be6f69e24735d221934f0aa60f555f50c6593c73c",
+      "corrected_sha256": "f4ceb9a497e3142386306628d89b51efe9f1dd8940f40113d2fb70ee89c63fa4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אליס ביאלסקי - זויה.txt",
+      "original_sha256": "5bde2c53b55f2df0ec77271fb4b9274d543e25a8a4280cfc3fb3bc6380d28794",
+      "corrected_sha256": "0540ce0d7504829c412fbb9a165ce5e8d32b9828fc565e4802a779cf6fcb803d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אליס ביאלסקי - ריקוד הברבורים.txt",
+      "original_sha256": "92eeb3b4ebd917bdea27fbf31feb060e4e0e151d8f8f08704ad6be19ad3fe1aa",
+      "corrected_sha256": "bdb25336e519d21e0cea4c16d24a996f03cbb554b292307f80397b03d63b4969",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אליעזר בלום - האור הגדול.txt",
+      "original_sha256": "9ec0fda495c97b33db762d2a2649a1a458a4cb7db263fd2d68e9d3c7f72c5b3d",
+      "corrected_sha256": "b57d234a56279b6d1786079d2d6f7e64d0656b69f7b1b2aefd2a01eaf066723c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אליף באטומן - קיץ בסמרקנד.txt",
+      "original_sha256": "34d0ef9ce9b8ffab7df7fa4de52e076c8b30d6bc4b77ea85ed95f9a29cda7e1c",
+      "corrected_sha256": "a87fd81b91e7f23170c42a8635d6b1f56b8e6140f4d310f3bc599e350ab6fb78",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלכס פז-גולדמן - משלוש יוצא אחד.txt",
+      "original_sha256": "25e274801cf45c2027707f26f899bcbccb2dda6a47129d7e15ac15667aa84282",
+      "corrected_sha256": "1980128fd7b81145eb4125c9bc419bccdc32f9315d55e0b9cb825d0ac88d5bf3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלכסנדר גרין - ההתרחשות ברחוב הכלב.txt",
+      "original_sha256": "c14306085cfe5813a4e3ec6a93afa4ec21ecef32569b76cf15caf421c4e2fe74",
+      "corrected_sha256": "4fc0b8a0258cd7435a70a199d417806d946f731f5f349e60e81cedc0224e9647",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אלכסנדר סרגייביץ' פושקין - מלכת פיק.txt",
+      "original_sha256": "529f4dec8c81a4bef65696fb02ef84198d921e4edf36a59a2c5ef0784a273010",
+      "corrected_sha256": "81f5e152a81ecf45d7835005dd1ae4f2e9eb02f1f7f8a7535f7a4dab684dc0e0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אמברוז בירס - התרחשות בגשר נחל הינשוף.txt",
+      "original_sha256": "c4d4a91c4292061659d85adb99a090ed0e49e30d958702252f14722dfef16141",
+      "corrected_sha256": "ebfefe76941b0d96467df90506aae026493ee00f3db6d24a1de476f3485571ee",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אמילי ברוט - מאיפה יוצא הפיפי שלך.txt",
+      "original_sha256": "56b5c85e81feaee99d73da81d63c3471b909e44d5c1e9cb0de319886c3b19862",
+      "corrected_sha256": "a47e5fedbddd6b57bf389e2384a6a8b1fed0cc97e242eabb54f337332d9db241",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אמינה סבגי אוזדמר - איסטנבול שלי.txt",
+      "original_sha256": "89a8ce28e74061f30d71d0e08de79f1f6882c15859219f3023a7fce741d9fca5",
+      "corrected_sha256": "4ad65b24ca10cddf88e19c93ed622df3b44a6ef144cd1d444a9e65c666f36091",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנג'לה קרטר - הגבירה מבית האהבה.txt",
+      "original_sha256": "cf4704911848668112bd90cd91938109e5e0a9dc64ec2dd28a7e8f3ec9a72dca",
+      "corrected_sha256": "55ceeaaad94939fea1359994c9e3f1f01c52c7de6452db1eeab8c80edcf59c41",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנדז'י סטשיוק - סבתא והרוחות.txt",
+      "original_sha256": "c031a425c10d313e78705194bcd3b683cdb03bf3b7d6844cce46f51d912dfbe6",
+      "corrected_sha256": "44be7fbc9e0a99b85a01ba138f498a7ff2f86ca1c6af8aa39e20e38fc241c6b9",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנדריאה יפטנוביץ' - הצורך להיות בן.txt",
+      "original_sha256": "cf594b6a509f41253daf45a58bfeef27f3c71f51b09328f114dd3d73a9986e36",
+      "corrected_sha256": "d29d5e2b9a5dc6a08abba0d882699d3166a27e316226673505d47fcfe64dbce5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנה ליכטיקמן - חדרים.txt",
+      "original_sha256": "6ee549f50ecc7d465ea6249481886ccc743e2f2b72cd49ac011819ddaad97dba",
+      "corrected_sha256": "7b084a7bf14783270f0e2b6da37def660bfb13a4b5d4a5c671175ec554cef25a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנה סטרובינץ - הנצח של יאשה.txt",
+      "original_sha256": "2c6bb75665320b180357a9d702ac73f7c522618144667f5f066ef9ff179bf6ad",
+      "corrected_sha256": "f73a47198b503ea237e06d5e8176795460395dc18f296868adedaf7be0216e5e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנט גרשנר - פרנצלאואר ברג, לילה.txt",
+      "original_sha256": "f832887bee4f30c2b8d5fa2ae1e5637b10e8fd4b776329ec8bc1c7d95e4142bd",
+      "corrected_sha256": "6a857ff06d2659b938b2405fe73d147c1ea900c073d7d56ebb5729599207fd22",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנטולי קוזנצוב - הניצב.txt",
+      "original_sha256": "9ec8c8cb8880b5f5b6cedb4dc5e33ffe41b26ffce464218318d3173a268a1265",
+      "corrected_sha256": "7fff45525228a114f26d39b856b65e14c85739dce42cd497bc63e404b39ba7ad",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנטון צ'כוב - דרמה.txt",
+      "original_sha256": "30b27d81059dbf9add99607e9b8991813417da5438bad93f6142fbaaee2bef91",
+      "corrected_sha256": "8b86a8a783e2226f04e878aac40126782f8fea3e632263c23a6c04ac2d6eb9f3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנטון צ'כוב - יגון.txt",
+      "original_sha256": "adb575a59a1acdcbf30acfccd69401617f994d20e4f19871e383c4d810e100eb",
+      "corrected_sha256": "f214dbb6fe66bfea2c06d6a78b3138c8150279603d55404c9e92ed84292e2555",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנטון צ'כוב - מתה לישון.txt",
+      "original_sha256": "d44e870019ccf08edb3da94b5d8a473295b1f328d1b46b14a421bcec0209796a",
+      "corrected_sha256": "f8674bd2af54ffcdcc2d868273049a878fac749ad90ad0c5b61faeea95870b5e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנטוניה באום - הילד.txt",
+      "original_sha256": "e1d3bbef53309c4e123054c0787318d8e01fd0171218ea9c8a6231d91a1697ba",
+      "corrected_sha256": "f7250c0a0dda16f429e1e48600b99fe6a4f256aa8aca169c08919f2c5bff8ab1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנטוניו אורטוניו - הגן היפני.txt",
+      "original_sha256": "db3599487ece0f03b25cecf478fe7274240bbeb3e55889bd1591934c49e75630",
+      "corrected_sha256": "40b01ed42982518e372513c8aff69341b3a929f04e83788dd1a8a93892966488",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנטוניו טאבוקי - הרכבות הנוסעות למדראס.txt",
+      "original_sha256": "614461eeb806870c61b2ef87e45342e3799d8f3c8d637f0263b59537a9e93f4e",
+      "corrected_sha256": "573878bf87a11bb32250b812ff079d6404791eecdc0b87ac980e8e0c82af86c7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אנתוני מארה - בניטו פיקונה.txt",
+      "original_sha256": "a190f0e9e8623cc4d1127ae1aee897452ddad3695b4076e069710a027878ec8b",
+      "corrected_sha256": "b5db0ecae7e130db5b9e4b7ea035a88718ca9deb2a6761bd3ea90886f84d2cf5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אסתי ג. חיים - קיץ.txt",
+      "original_sha256": "4b1da4bed947a4f85caa1b05c157dc8c5a5362b83b91d5fde9cd7f9d0c7a5a08",
+      "corrected_sha256": "2f18bd75b3cac1696d6de299e1071f6d7bce1583a091b59a7cd3924ea0b041cc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אסתי ג. חיים - רקדנית שחורה בלהקת יחיד.txt",
+      "original_sha256": "4dff4c99dccd911ab21c69b47fa8d0c9bc0d724e26bd6585c60535b0cd523fe1",
+      "corrected_sha256": "cd3eca47c55f5977d00606c0ae48d47f24d917c90ad1960410f86b19bf1d0845",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אפריל ביטון - זוהרה.txt",
+      "original_sha256": "d60b1604426745ec487769187d937746e00965916aaccacf0ab857ac2b396364",
+      "corrected_sha256": "6744480eb5257d431c7b469975d62d3d9a0e304dbc16f72e56e48a476514395a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אקוטגאווה ריונוסוקה - סנין.txt",
+      "original_sha256": "220d1fda30258d14b60a72c3730e23d17d02f54b0037671724f0396c7d3d29ac",
+      "corrected_sha256": "ce0a2321c565eafdcca62fed10efba713bd5014d25a0dbeeefa6ccd2e331b3b2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אקוטגאווה ריונוסוקה - ראשומון.txt",
+      "original_sha256": "d94c4a0c96c5d14846eb6de9d057f7f2f4b6ec548f8eb6ec5393cc36302192f8",
+      "corrected_sha256": "365a9e1f8f1856483e79e5b0b22e37e92c03c2033fdf2361f5372e759f3c0f54",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ארווינד אדיגה - צומת באר המים הקרירים.txt",
+      "original_sha256": "7294ebee7b6ffece213fef09ebdc3b2e6c28f9982fbf9f50d46397cb8b4589e5",
+      "corrected_sha256": "b1581d0f0510af67fb3b60bb586dda024ad6320d690a1655475c5fb353424cd1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אריאל מגנוס - מילא את חובתו.txt",
+      "original_sha256": "dda80bc37357a489d7c79fb2d871e3f71e863db54e32d0e72f2c8ef3349bccc2",
+      "corrected_sha256": "8b3bcafef792905a0b9fe8614b3e5d34347a135590fbfa82020e46430bd1bf21",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ארנה קזין - פיקניק.txt",
+      "original_sha256": "cb30489c282e47934b48a84136b781ea268352ea18d7c6778c7798d541a891d0",
+      "corrected_sha256": "aa0f7f6fd1a16dcd3248c99299c67e7cc954c07b2d180dafd71e81ffcff86624",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ארנו שמידט - המתופף של הצאר.txt",
+      "original_sha256": "9dca77603efada82211561185a757e938b2ab6d70919924393fe08a26a49a9b3",
+      "corrected_sha256": "6ccc2d643c018a1d2ad2fdba57fdeed4f02313d23faf81fe6d8e331149e2f4ae",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ארתור שניצלר - מותו של רווק.txt",
+      "original_sha256": "478a589fee53f9069037444b519cb9ec94d0467be2a6fef499e5e24e0be644b3",
+      "corrected_sha256": "d6f9f7a02b1993a884577443e6b58f1ce2691d7ec1335fb97728d1e25a66c4b0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אשכול נבו - זבובים.txt",
+      "original_sha256": "42f2d86ee44d2070f314334da84d236fa35493c387fc229a4f9421e6ce9979e7",
+      "corrected_sha256": "d0f19f885cd0cac33cd769ba4ca542e24b7f4dc782d81ec3251c51ed27fd7aa4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/אתגר קרת - תקלה בקצה הגלקסיה.txt",
+      "original_sha256": "791e66b034ab3d5d43de6b343628be5c4675de8f6bf85bfe44f06a70498765a8",
+      "corrected_sha256": "2f76d90be00729f592b511f8fd38dcd9ae0b5b0ce7efb57ee366e117499eec98",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בועז יזרעאלי - אלישע.txt",
+      "original_sha256": "d227cc3f5c3c0f2c7c2f3156f2f33b452a89f571a22cca7311964ae835a942e9",
+      "corrected_sha256": "dff7748b108f0b33fb0d9ce79e0245275e5812dfed4b69c7ee1f4b7534297be0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בועז יזרעאלי - הקוף.txt",
+      "original_sha256": "72377a0e50e04c1e2ebee2ede64f70f066ea2cdc0da05ce3c80bbe4c15a70077",
+      "corrected_sha256": "ba626dcab3e2258cbcdaf65813e2bf2c1967bcaf92e295292a4467d2ee9a73d4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בלה שייר - ABC.txt",
+      "original_sha256": "65b61a7351275a38c758aa6c36218421fb11b2ab27506aeba91711fba33105d1",
+      "corrected_sha256": "ee60fa34257c2b46589e37f6f51295475b2143c78e4c6daf55677c3dc76a188a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בלה שייר - פעמיים.txt",
+      "original_sha256": "70d97375642c2b6fa6e847aa793acfdfdc47c0a422879c7622de1df31c246c7d",
+      "corrected_sha256": "772653bddd9b82f4ac01dc19045a9c54f6f01ce22976628e1da712ad5a9f4f22",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בנימין תמוז - התופרת.txt",
+      "original_sha256": "77f46127976c00176731a085787d3fbc1624b1a870bbd9192d129ea974c677ce",
+      "corrected_sha256": "5df248aae6852c91d6e62c63f34d5a85ac41f240f56d94ee7395ff9f19d0df65",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בף - אריות.txt",
+      "original_sha256": "c9294c0371263f371c1a1e0bf0dc2948cb4bffd81d159121030be1455537f5e8",
+      "corrected_sha256": "3d2ab02755788036407d0606b982bc80184b7d4ee834962adf6b57fd93de7264",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ברברה הוניגמן - קבר כפול.txt",
+      "original_sha256": "b2b219e49346e812debeaf098e3726096d61bf268445192f221ade8b817c9245",
+      "corrected_sha256": "0af11cb255cd3fe4716ef6c4d3e40864946571e3604a3f5eceb21b5088dcf5e5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ברונו שולץ - אוגוסט.txt",
+      "original_sha256": "2f3c26e7e62f0279fb8ffeef24107ca69d3336135f5d554388d06e393d6dff0a",
+      "corrected_sha256": "3c799804357061d3dbb7f5438233c1a8b7e6677ade17f00c22b714d114162db5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בריאן ליאונג - שש דרכים לקפוץ מגשר.txt",
+      "original_sha256": "2d12f268ec65368124418bbed5e827953b03bd6318117e4d762bb5a73ddf452b",
+      "corrected_sha256": "e7e0c95d64fd3aefbc457407951f227717a69481988a7767c170a31e0c9e52f5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/בריס די-ג'יי פנקייק - פעם אחר פעם.txt",
+      "original_sha256": "b0b45e22f952a6c51135eca78be70f607ab0f524d6d7a467ed8143893379908e",
+      "corrected_sha256": "877b198088e418ae17adf9e257d8cd9f9021f426f9139a8bdf502ed9d126bd09",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ברם סטוקר - האורח של דרקולה.txt",
+      "original_sha256": "79fdd9e82ffd6aa71811831f08b5f8d486c5d06d24f5ba2ce61c200321668a41",
+      "corrected_sha256": "5ffb04550d96dae03469df5d9fa0b2d9a1aec7197bb033ae18ef0eac978d94bc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ובאנה ריברו - יום לא מושלם.txt",
+      "original_sha256": "35f57aa8c12f6d831350706ba6fb4cc3d00895a576eaae29980d7d29cb132bef",
+      "corrected_sha256": "cbd164e43efff587bb2db985a1451ca1e19d05a9cecf4566ee4f662fe931b661",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ובאני בוקאצ'ו - הבז של פדריגו.txt",
+      "original_sha256": "5f3195d44cfef0a77ce1a4e4d28e7b9f8bf4bb0ba1896f8f21de0c0c486b5c09",
+      "corrected_sha256": "f82250fa81d6bef62c60d1cec276889b3572c991b87e4eda45f1fe8271762985",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ובאני בוקאצ'ו - הלב של רוסיליונה.txt",
+      "original_sha256": "cdc90ac4c83e178d4bf532129ef9f4dd81854f4417d3315b49ad4744e0a11378",
+      "corrected_sha256": "68ffb783d94073ee2e041c3782fba1c3295e63646e1b832180a3fbc32fb87cff",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ובאני כרמלו ורגה - אבירות כפרית.txt",
+      "original_sha256": "7a9b3769f710c5aeb801e18dd7d54b662ab524fcc7ea52fd6b4f7ab0fd9f9af3",
+      "corrected_sha256": "f2e4c0bf4b3818f9c6d6826ae0fd54c4ef73509dea709e396d6f31a64e1cd80f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ובאני כרמלו ורגה - רוסו מלפלו.txt",
+      "original_sha256": "cef913b83a7dc58dd2580d18cdbcc31c8382299fde9f5639a845ef61bae1ed81",
+      "corrected_sha256": "ac579f3bdab774bf2271a8ef5582d8588cf485ef4d36483e90ed18439a71a098",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ובראן חליל ג'ובראן - מאדאם רוז האני.txt",
+      "original_sha256": "70a2f5b1f286e03a27819e818db9bb15805fb2b4754046b134bdb4dbca862773",
+      "corrected_sha256": "bd52b3f7e90fd3e6761c21699bc97daeb90b00452e8a8e60b50ba25030f6b3d5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'וזף קונרד - אנרכיסט.txt",
+      "original_sha256": "561dda0ca951311fb09c6c03ad5d0a825420dcfb00d225f5003d30d59dc31b13",
+      "corrected_sha256": "b2052c3861830bd0098639811fa117dfd00c8350a5c97c55782471437c52908d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ון בילבאו - עגל הלגו.txt",
+      "original_sha256": "525dc42ea28da79550739ad3a40c5713234a28facb6da8c1a632cfe46fcd6f9e",
+      "corrected_sha256": "4c44106f320777f52c8aaf2de6abbce3b558dde5991eeaa7122f3e23bf768d89",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ונתן לתם - טבעוני בהתהוות.txt",
+      "original_sha256": "5379ac74e3dfb16bd297cd6fcf92c268c205ade7084d59a251b3f60ae45ab55d",
+      "corrected_sha256": "e6e57bae9482bea1e830ec9a7d5843e1f2a046359a9f921a1bfb08378a36c19a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ונתן סוויפט - הצעה צנועה.txt",
+      "original_sha256": "7bede94586c09b1e15af8a1dbfe6dc34b288bceed4b3b83730a8f253163823bb",
+      "corrected_sha256": "e58d9bd829ad8647f4c7e849f515634f8912624fa2167d555cbb4e26df2af7bc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'יימס בולדווין - מצב קודם.txt",
+      "original_sha256": "c9bdc2c7c71943e283c374182b94f7e46184dede385464d6234f0439701181b6",
+      "corrected_sha256": "b5dee52e36186000e2a913c4107b87bcc4850c40ded82a0dd587f55e406637a4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'יימס ג'ויס - אוולין.txt",
+      "original_sha256": "f238a1c169e3fd6e09553c1facc4025cddc21b2a9d23cdb3dd439158e1470c74",
+      "corrected_sha256": "fb19c3326419fe559855d55be152e58956ce88cd98cf26072729253e3734303e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'יימס ג'ויס - ערבי.txt",
+      "original_sha256": "8c13eacc008e195923a1787c88384ea751c1645ab60251849b7d17e6b842edd5",
+      "corrected_sha256": "c37cfbfdee5fc66cc2d6e375eab15fbbc4d39373c39f8ca600624195828166b4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'יין רוג'רס - אדום תופס את העין.txt",
+      "original_sha256": "a05b7870fb5c88a07e34168120ef96e4f60a69435e0d3cf2dc94f32318fe14ae",
+      "corrected_sha256": "8ce7b81fe2b64284895a2b7936e9bbe9955a06ce6b5d80134b69a6f79eb24123",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'מייקה קינקייד - ביוגרפיה של שמלה.txt",
+      "original_sha256": "7bfcd43fc3c439d36a3597dc3533c9d1735ac93cbe3e0a35dad9d81a639481e0",
+      "corrected_sha256": "d9f699e73e1121dd61d40ef740a7e4adc122a08c91e0ff331604263421a59cb1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ניפר איגן - עיר הברקת.txt",
+      "original_sha256": "ff7574bbcfef5bf29facd9128c42b41a78f567e2a4b0ed91c2731796306a9411",
+      "corrected_sha256": "3d08cb69699806d76ffc7496098cfccda5f6179f9b643f945263585488682a55",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'סי גרינגראס - דעיכתה של האלקה הגדולה.txt",
+      "original_sha256": "e8e6774d5483cc5c80625db1b2d9745e8b2105dd621932b57501a79f59a0baef",
+      "corrected_sha256": "7044aceb993febc91776fcb07d21cd3d7c4d6430efe0713460ad01c7ff33c064",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג'ק לונדון - להבעיר מדורה.txt",
+      "original_sha256": "075ded1260e4481687db06c8ad88ad6b03e72316a8de1c5f078186714bfeb083",
+      "corrected_sha256": "c2c30b835361967dd532af434d55a60133411568de609b7a532bf5a6d7c7f521",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג. ק. צ'סטרטון - האיש הלא נראה.txt",
+      "original_sha256": "0d6fdba187ba5e0f9b80b2f29a12c2875545c67cce3a0c08c62d0ca5c4db3e26",
+      "corrected_sha256": "236c3bf0c944875a2b433315b47d2fddf88610cbcf06d5a33286bd2377cf159b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/גדי טאוב - קפה.txt",
+      "original_sha256": "b7db6b2e0b7af94d695c81b7af7f19ce11f3a1b47dd50e8e2976ed14a12d0f0b",
+      "corrected_sha256": "9c549588a77eb8de73d9d00ed877c42243a9663f655de79e7110cbe0c40c1aea",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/גואדלופה נטל - פטריות.txt",
+      "original_sha256": "6a3b64479f90863cc2211f74a4fe5ce5dd7201b2cb2a7f999a1e8ceaf375167c",
+      "corrected_sha256": "3c321e22be3752474926810b21fae86b67dd55f3ab0d56415bf6771803f46c6e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/גוונית' ג'ונס - היקום של הדברים.txt",
+      "original_sha256": "c7ad227036c4ff96e3890c002306236e736ba7e7d87dd7dea6b1fc2c4a304f87",
+      "corrected_sha256": "d8df2d54332d2d3b0b06b8258cb9a4b2f27538e945cd2d556abd97552146970b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/גוסטב פלובר - לב תמים.txt",
+      "original_sha256": "9a88b49ec8cff273bef1ae5b94d8e8e6210674a18d3389db94ba1fb2ced6eb2b",
+      "corrected_sha256": "409ab4f380072c30fd408b578a25cff08c6cf158316e6e4555beba02994b989a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/גוסטב פלובר - תשוקה ומוסריות.txt",
+      "original_sha256": "07833c507cfd0915fac36679eb7bc279955a3386a19c0dbbffb953fafbd7b31f",
+      "corrected_sha256": "fc14216370798ba44bfb66baad4e9aeff0c5e6e1d50d6c7ebe3f1c58c31d02b4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/גי דה מופסן - המחרוזת.txt",
+      "original_sha256": "b532ac16c850889955745fc8bdeee4306b854bf9e74ec2a62e6d408e90900a9e",
+      "corrected_sha256": "2485adc0cef8146e4a359dc4d1c4af6f16e8cb0c0790d1f0ac0501595f95fb03",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/גי דה מופסן - זוג רעים.txt",
+      "original_sha256": "b93075034ca151114965217db3020e45560bda7a3e9542ed6d8621f48eef58df",
+      "corrected_sha256": "9a4fd7777baba2972a4f4cd9456eb214a3d46df2b92657b58d50b22be95efae8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג׳וזפה ברטו - הבחורה נוסעת לקלבריה.txt",
+      "original_sha256": "1d17d8da5c10e97b18e28416c6019158631da064c309b779921d49cfbaa4f8fb",
+      "corrected_sha256": "71b12427ee0186753d6e318dc894cbc83014fe028c566140b8f69ca7952c99af",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ג׳וליה פרמנטו - שלושה גברים באמריקה.txt",
+      "original_sha256": "029da0f6507ccec169a1ab4482106c72525bdae7b2dc1bf3e716c6d8864fd452",
+      "corrected_sha256": "a6674559ef456ffc0c3e3a2ab3b4ab990dad7605a8e8e4d806ead78cfd6c8d55",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דה לורנס - אלוף סוס-העץ.txt",
+      "original_sha256": "a7d895530b9b21182aa5ebc1fcc7d4c8ef46e15a288d649d8a969a580c9f334e",
+      "corrected_sha256": "e2c01837147be766e5848ac373145ad037939bfc2239931f0b21e6501d9f32a5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דה לורנס - ניחוח כריזנטמות.txt",
+      "original_sha256": "320a2c0be6f77119f5af3a4a07e1bd053572586868ded56aa40c868319b610fd",
+      "corrected_sha256": "9204ca0a09479281f8820272027d3de8a9fcc165235b87bfe1d29b8073ae5f30",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דוד ברגלסון - יורדים.txt",
+      "original_sha256": "59f9ce4c43893d83b2386bb0d5e2a5c6f982da56a76cd8e2c930d3e096511346",
+      "corrected_sha256": "bb3d8cf7827c74946220544673d748b1ce9c096ef781c8c0ca2ef4a5f599deb8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דורון כהן - היום המאושר בחייך.txt",
+      "original_sha256": "6aadf01811242de2b4defe56b14527b0e05312f675245e65e424341436e28e7b",
+      "corrected_sha256": "6b0913eac459592b02cb6e210cba57f3dad31e378d6bc39c6b6a1514ae6d28e2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דוריאן שטיינהוף - אם אתה חייב.txt",
+      "original_sha256": "2452899d2e808ab56a3dec22580fa690fbf52d156744c36c34a9eb856bff82a6",
+      "corrected_sha256": "501acaa348b3f5da120785ce6571903ae3c744544e1d6a4adfacfd82663cba73",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דורית פלג - דיונה.txt",
+      "original_sha256": "3c63c1b883a0e8b5f90944a14f94162b3e26fc0fdb6e791aa8c7d04a13dfdca8",
+      "corrected_sha256": "f343d08eed3c96bcce822ec656304ed6484f20060ebb2250719e1159a75adf4c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דורית קלנר - חופשת מולדת.txt",
+      "original_sha256": "83310a5d69b971dc2cdb9dcfff3a3e091ee08a826e9f2d280c2a565ab444cdb8",
+      "corrected_sha256": "74a211e6e75b05e6bb587ad94f67adc1641414f3ef2c60c89840c6005561fb7c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דורית רביניאן - ירידת מים.txt",
+      "original_sha256": "638fa10331e6fbcd6038fc8dfd8dde0e38683eef738b01950c44d409fc4fc03e",
+      "corrected_sha256": "add0acaf784586ae09a8742f2129a8007bb5f59c76cbf52492a6cc37b73ef832",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דורתה נורס - גן החורף.txt",
+      "original_sha256": "e9fbf6abffa57bfe4dda2a8e36b8dddfe76aefbe52bfafdb2b7b480439c87e4c",
+      "corrected_sha256": "bf77d9747160e8b5a837447a980571e4736edfad1b1dbb31f0d8ea5cf8da8a0c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דיאן גודמן - אברקדברה.txt",
+      "original_sha256": "b534b1a1b0eb166807c269be0f1fadac2549f3fc1f2c2efa6297b9472c797432",
+      "corrected_sha256": "15b8664e4cc621b21326e3d9c32ecca65a1de15eddb04e1c6ba2beb92f61ed64",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דיוויד מינס - איש הברק.txt",
+      "original_sha256": "12b9b1c43715052fa8c9a1ce834f216ce4f32a274043a9f4984e2f1ee12164c8",
+      "corrected_sha256": "84e1eec698b872c36eb8f311c7591bf0ba77531126160def26047ff27571809d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דיוויד קואמן - ללכת.txt",
+      "original_sha256": "9ed2e4db6cab0aafbc58d2a6e4a8ddbfddbf6a454838cafa88a07e741f250867",
+      "corrected_sha256": "7b9c88b1a51ebea60097cb406869f088ad3a5f04c2f999c9e5f8e1ea10a4afac",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דיוויד קונסטנטין - מקלט.txt",
+      "original_sha256": "ccadccc9cb36fd7184c6452773db9d5815566a525d315ff345b299c41fb76fd9",
+      "corrected_sha256": "80449be2da4c01746c3f80e9fde3a6e6e984703f1323c4a9b46a89f9070530b6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דייגו וקיו - איש הטבק.txt",
+      "original_sha256": "a8e9925b8b33b9b8a64e0dbb680030bfc07607ff452e6076b68efb14c7d3c5a9",
+      "corrected_sha256": "3037a73acf7f3d8d6d74fa12a7f8a85ad60828d6e87c634e242e7beea2d6f023",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דינה רובינה - המתאבד.txt",
+      "original_sha256": "fcf7c5f89f7348dce126e85e8cd71020781eead1feaa42f650045ea855e91ae1",
+      "corrected_sha256": "d73d00173d8b862c29d6bf859167f36e313e4b6ef7768bbfc9024283581cbd68",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דן הרמה ואן ווס - ריאיון עם רוצח.txt",
+      "original_sha256": "672ab29b498ec5fce5058b0f9666489824dfa65428c7cd544246dd696cbae3ce",
+      "corrected_sha256": "566303672e0dae9a71f65765a10dc975bacfad8f55bb506ee30e02ff9581a733",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דניאל מייסון - מותו של האגרופן.txt",
+      "original_sha256": "ade0b971a28ed0a0c273b3ed8d9b9937d39728216952a2e03fd7be2596f5e5d1",
+      "corrected_sha256": "7885cb5fe129941d24f3a4ba1e4e8cd6d76f4dd280acf9ae29976a8c485a80cb",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דנילו קיש - כבוד אחרון.txt",
+      "original_sha256": "73db351739915bd2b4e9012be1ecf418e3a9ae616eadf69545f2686d5fc717b7",
+      "corrected_sha256": "d68875e7f7a8c7a810d33ffcd18fe12ae19b21bbb3508771fdfaaa4ae725592c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דניס ג'ונסון - שניים.txt",
+      "original_sha256": "ac2f555afd994d2797295945706da9ec53ca39a31dc0ae9eef853b3694d46bc7",
+      "corrected_sha256": "12db5ae486fe67756eb9df7557bbb07780dff5ea58ecce023045ea61fb6cb623",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דרור בורשטיין - טיטניום.txt",
+      "original_sha256": "72880351da402cf26c51d8e5f2b58fb3f6bd7e3de4d226dfb050bf22a241c871",
+      "corrected_sha256": "79ee42bcb47f5202b36b2b374fb9bf46f9c3ebe7564288adc77b4f495d07b0e7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/דרור כהן - המספיד.txt",
+      "original_sha256": "cd88de8b14773906d6b47c991298dbc046061a1a9e5ba08ea50a17332a0450a1",
+      "corrected_sha256": "5a96dbf951f6c39d26815025a3b44fa068cd0d46e4083eeb1c59d62beb5c5d0b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/האנס כריסטיאן אנדרסן - מוכרת הגפרורים הקטנה.txt",
+      "original_sha256": "5250268f6a262c72f5f20a72a41947c2a5b55a6176c09e3a1ac44cc10277035b",
+      "corrected_sha256": "6806a956b1e16ecc7b47bca97856e18965684e22b73751ef6c62d1592755d147",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הוגו פון הופמנסטל - חווייתו של המרשל בסומפייר.txt",
+      "original_sha256": "05078c36a7cbafa581632a8550840afb57ce9a1b5bbfcd1054f1d41860d15f01",
+      "corrected_sha256": "527f10d3db0d8ec09ea178f325af5d5f8c1aefd53ee876e48948aea8501fa8ae",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הוראסיו קירוגה - דבש בר.txt",
+      "original_sha256": "3c2b3e73f88e46b2cb6ae06092e6e93b0d8bc46cf0fb117bde4632d91900ffbc",
+      "corrected_sha256": "361757e950de85f22b684df54c1bca34102cac9772f6af5ea2ad6c02179955a5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הוראסיו קירוגה - הבן.txt",
+      "original_sha256": "eaa980103c9646b728cd846149d9574a1fb638e78521e5433159cf7b1e90fe6a",
+      "corrected_sha256": "fd255ea6d41ad572d2766bee261380da673eed59761662a771269637652c3948",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הוראסיו קירוגה - התרנגולת השחוטה.txt",
+      "original_sha256": "db17ce7d6167ac59e418330a6be8c3f022febaf98abda07ea527c976149fb88f",
+      "corrected_sha256": "0f963e63b7a4b8621d95aa27aa9906b2ce7daf605fb9ad499bca1e2d661044fc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הוראסיו קירוגה - כרית הנוצות.txt",
+      "original_sha256": "16de7de599f09972fdbe57ff3c7e7a6b310529de24440ac903a42a5dae06f9fb",
+      "corrected_sha256": "9623a380682afda77089a1db7ae1afb0152bddb9b7bd88652e03c9a3fa64e292",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הילרי מנטל - ההתנקשות במרגרט תאצ'ר.txt",
+      "original_sha256": "7dd6e162a059862debf57ba41692ec031e337351e3860f973d068148df1f2b32",
+      "corrected_sha256": "d2f2e7c666b8286a1ad591a1da71422b28949312f163472a5fc4ba980fedecf3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הנרי ג'יימס - הדבר האמיתי.txt",
+      "original_sha256": "d2450186306e0189cca403e13970087ec80f471cde828cc9fbc776f8a5549f43",
+      "corrected_sha256": "fe653ca33b8c4780a3b22112a369516dc465c4f6de27a6c7419817237906e1e2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הנרי ג'יימס - עץ הדעת.txt",
+      "original_sha256": "79199d9dc93046fbbb8551fa9f5738ca7be2a7650f321f0a2cce626283bbd9a1",
+      "corrected_sha256": "e7fb1469cda79c8bea5281322176c750840bcc195536444194a8d7828263069c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/הרטמוט לנגה - סונטת ולדשטיין.txt",
+      "original_sha256": "fca4ab66cd1be10efd044ce66b970e675360bba4e21e643bb6def714cd23cf11",
+      "corrected_sha256": "018f23452fb3c07f706c350d80a1b29f40d36add6ffd1c50217d77fe701b10bb",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/וו ג'ייקובס - כף הקוף.txt",
+      "original_sha256": "8be8784dc38e78bec707c1608936132db9bb6cb296023a152fbd090620dcabc6",
+      "corrected_sha256": "4984020806900389a96e88101d38185c1c176eeb38884d743dc5407571ad04dd",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/וו מינג-יי - הקוסם שעל הגשר.txt",
+      "original_sha256": "d09d7cb2633bc29883d785eb4eac566cffd2a3165479439ab15411a3024f4bb0",
+      "corrected_sha256": "7775a010a310c42034581afe4c1c79bfea6d814156cf08fa2cde5d81be9cb98c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ויקטור פלווין - מוצא המינים.txt",
+      "original_sha256": "8173a8dfd0320ee1cce7680a76876c6fbe9768bbb08dfddacbf8f17c756d2af9",
+      "corrected_sha256": "2efb50824dc392143f062aed185500b8826362bc228b830e84187f76e7ac1593",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/וירג'יניה וולף - הסימן על הקיר.txt",
+      "original_sha256": "3ba3fc8906ebbb9a59e2dfd673d8ed24b0057c9cc5374f0dd9365ed06fe52034",
+      "corrected_sha256": "159509944550bf65ac9a0e5dbc1d3aea429ba195c30176e05ab0f1eb6b0950fc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ולדימיר סורוקין - הפקעת הוורודה.txt",
+      "original_sha256": "9bce06b0a6955395a77513c5a947fd363aa2b9dc6fd462e08215a83208f43b83",
+      "corrected_sha256": "ff4b2528e8f4f560d17187f4385ce156af0895b8b136b189aa3faca5934f3805",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ולריה קוראה פיס - בית מחוץ לעיר.txt",
+      "original_sha256": "e6407e1d1b333f909395cdc8a62d41de6a85cc6097e5cbd823f6a4a095cbaca9",
+      "corrected_sha256": "1484c5576e842f96ef5e8e951030ff6590fde97ea785d250396a4637980a6f58",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ורד זינגר - חלל נגטיבי.txt",
+      "original_sha256": "4723721b7ff9822331428bbc4ffc8dc125af0958b4c049b39ad67e27f8dbad7a",
+      "corrected_sha256": "9102488ab43a3c2a9134132ed815c305458a1a092a508e430ac65ffe1aa47f97",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ורד זינגר - עד החג הבא זה יעבור.txt",
+      "original_sha256": "4e337dc9bbc1bbd538796ebde0f3b6f00e09b38f63cbc19e0317fdee477876b2",
+      "corrected_sha256": "f3d6ab279f5dd07c4af4953cadc94982a8266956180dbd0d64e729f1ee5af935",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ורד זינגר - רק שחור, בגללכם.txt",
+      "original_sha256": "63fc411e77af8bc3f4447d195f641a476436745776079293e1d3d418b6db031e",
+      "corrected_sha256": "6b52ce19635db84554b39db96d04af6db22db37b032b36f5a1b86f9f656904b6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ורה ג'קוני - הישרדות.txt",
+      "original_sha256": "376abaefcb6705b9f1a94b6330f78e7c8cc4239e8d3489b3fd28baac771f2384",
+      "corrected_sha256": "659ae13cecac8944118362074ff83c43395f21e9a1c63feef636f884146c5ad2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ורה ג'קוני - מים קפואים.txt",
+      "original_sha256": "4325af0089cf0d80917f656e84321f3a4bf7ac9ee4f2240395ac7633932ac829",
+      "corrected_sha256": "7a26718da6800ceecf314c4a209a007c8fd5f2e8bb727b52383e794384d5af44",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ורוניק ביזו - אשתו של ז'ורז'.txt",
+      "original_sha256": "b90e3a8c03484d2a922dcecc093c1c43d87a2b25183cda19f1918dc54f08c43a",
+      "corrected_sha256": "52b681e5dcb0b438a84bf7a045db3038b891a566d3f5e9b42c1f4e6ab74d18f5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ורלאם שלמוב - חלב ממותק.txt",
+      "original_sha256": "fe448f582114a1fb21176b91671271b6007a8df0078ea2a476114cf2a5251779",
+      "corrected_sha256": "f4d4407c61a1c0cb371fb386936985c512eb0e3285f972a496d423745e86c2c2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ז'אומה קברה - חלומו של גוטפריד היינריך.txt",
+      "original_sha256": "51fdc87469376b05ff55632970e4b904151958a638f324ab3bf0e53b4bda0ff2",
+      "corrected_sha256": "86a3d47d454581da0b11bd77149e40095a2772ed77332a7594c945fdc0bb7fa3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ז'אן דוסת - חופן עפר.txt",
+      "original_sha256": "6d593c98b5e45812fda7948db5cf473168109dfde0e9cac3537b388c82ee0529",
+      "corrected_sha256": "adc2e5b43c94b18a57962c85f55b448883891265029c8c9bf8eaeec76e7bd9b8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ז'ורדי נופקה - טבעת אירוסין.txt",
+      "original_sha256": "29e9b1a9ec9aaf4770e6db6b8332de1b83a30fe8a04fe995eac5c49dbdea73d5",
+      "corrected_sha256": "cd98b3e47518bee0296d61161e3230ff555c6943a80d7aa0dc2f0177ccc4ff0d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/זארה קאן - סיאנס עם השטאזי.txt",
+      "original_sha256": "2d5a5ffda8b41fb5f4f71c046a3d5d4357a1d427fe4bbacbe18b48b7b521750d",
+      "corrected_sha256": "b396221ae0d391e7aa1dddb4eb44e82ef5fad591caeccba9c153a399eb156466",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/זיאד ח'דאש - כרים הרומנטי, רוחץ המתים.txt",
+      "original_sha256": "c11385e3f687d52d9fe771e33a1bea75755ded42af3e9929592ce6e34cd606d2",
+      "corrected_sha256": "fd03c9268f4fc222088176caccfb1cdb2de0a5ac2e67daad10d02cace3c37ac8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/זכריא תאמר - השוטר והסוס.txt",
+      "original_sha256": "3e5dab65c6e425631c2ea95defd06902d409c39a5795c93ac3cd32b793457adc",
+      "corrected_sha256": "40ff72ca1fc7434b80653b07a58d7ffa6e2ca15af37115a50d7bbec59e2ba491",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חביב אל-סא'אח - אני וחיים.txt",
+      "original_sha256": "07d1ce1b4c45a102a8a6fc0c0caaff6289427b1acd1db680f1fa6c44ac54e981",
+      "corrected_sha256": "7d63251b7502e38f41448a53ceb8cb61eb7055dcecb95bdc8c1d3e1a0530f293",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חג'י ג'אבר - קצף שחור.txt",
+      "original_sha256": "c177ffe1513c8c39c1f0cee649bf237f3b034e881f4b9d9d359bd1dd35a9ea8e",
+      "corrected_sha256": "3aa8f5eb026b53aad40c9a2a817ccc0fd30fa54b5f0d4605650fa1eb9824fb52",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חואן ויורו - איש אמונה.txt",
+      "original_sha256": "970da1ec46eca39355102eb27b311628d53bdce10de9fe1c946a1f626a0e5f12",
+      "corrected_sha256": "ff485f425ef52059bc4c2b07cc3e03f5d83e28ea68609d2c50322baa91b6a220",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חואן פבלו רונקונה - מותו של הקנגרו.txt",
+      "original_sha256": "d103fe7d3dfbf8fe922883ceb18ef330b364ed9f4c931362fb522f61eb7caa6a",
+      "corrected_sha256": "9829233de25a076b67b2db01908161938f9e552fea77503095176e7820d53cf2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חואן קרדנס - לאורך המשעול.txt",
+      "original_sha256": "e6b0cf8cb61922d0e0af0e003d5969710e346b4dad3cb71f0230180878885a9d",
+      "corrected_sha256": "b6ed8e7668d9fbba741f38cd334bf6982d3cd14d80a297718e5daed1eb1569dd",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חואן קרלוס אונטי - ברוך הבא, בוב.txt",
+      "original_sha256": "b272c1b461708118b74e94ed22acb8dce01bfd8d1bba4f75afaa8dca6d7be015",
+      "corrected_sha256": "6406a5578b7a6db63fa8ce6172ac51cc3ec7d75bba2429b1552e4f623076b730",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חוסה מיגל טומסנה - בנים.txt",
+      "original_sha256": "2d7b2bd1fa437564bdaaba8e4054c7b2643356586df2bb0c96b5231f34dfd04c",
+      "corrected_sha256": "cc8c57c179f0c7541a0c2b1c032753d183431b01ecdf1182c6269fd03f757356",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חוסה מיגל טומסנה - האבק בבית של המינגווי.txt",
+      "original_sha256": "13fdfc9f5316ace82dc9ff7017be7d9d080947c00e114f263066df64df7c2189",
+      "corrected_sha256": "634bd2baad82ed21ead2b5dbefd843e4b63b8ed6f59f05ac05ac8050129535e3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חורחה איבגואנגויטיה - האישה שלא.txt",
+      "original_sha256": "b2a79b754ba0d37c7be5b6e80f28d668f2cf8f341282df7704287ac04600ec79",
+      "corrected_sha256": "8ba5a83f6aeb580b73f7663eda8e1b8f6d1bf8c2f55d1af134403d74b1b7e678",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חורחה וולפי - מאסטוזו.txt",
+      "original_sha256": "020b25d2f3fc4b49eaaaba4f1dd76b424e38ec144bb830967f269800f567a422",
+      "corrected_sha256": "a2d948af2984d4e08111884597e75ce87020b775b10c4231c4ac68a54dd1df89",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חורחה פ' ארננדס - ידידות אמת.txt",
+      "original_sha256": "0ada9fd514103d063d29210ce2e8ced8da9d2b603f821a590d006d7d8fca4c7e",
+      "corrected_sha256": "8665ced5da037146e38e99dd1a8c437dadbfdd97bb10045b64194a7640ec16dd",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חיה משב - סוד הדברים.txt",
+      "original_sha256": "cc6c842999da0d4d0731938003063bc04e9215afb208423d5477ee5f74131214",
+      "corrected_sha256": "acc2c126746b292d7bb9d077909be814349c5c119064f58d1885b035d6e23d8d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חיה משב - תאגיד הברווזים.txt",
+      "original_sha256": "190328e2f2aa64fbe7840ea00343c2b3e422057aab2e444b7cefda09c03315ca",
+      "corrected_sha256": "59e221149bce390553968e768af168c3531da1aa9ab8f615205c78991b7af2a7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/חסן בלאסם - המציאות והתיעוד.txt",
+      "original_sha256": "a55947c24da3a3357f054f994f7feb851e71c98822d6fff3acbc8d2c651d30ee",
+      "corrected_sha256": "86844c2fa3b878f4a0f3d0ddfbeefca98eebfbb3ec718bbfafe190b5f64f1b5a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/טאשה קארלוקה - ואז נינה סימון שרה.txt",
+      "original_sha256": "da5c679b743d5b4edc3d6632029dac4a10d3bccb9b051fc55a6d4fbe01e8d69f",
+      "corrected_sha256": "529cd9ef38785920365d25c80d88ba9ac02b5a854de347aec785f9a82d136fc8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/טאשה קארלוקה - עוף לארוחת בוקר.txt",
+      "original_sha256": "e7f18f39defdae98383d29dafe404e01d44c1d04ef57c3f627c3a6f0bf32ce71",
+      "corrected_sha256": "fc51c9b41c907e3e38f6a7ea8d301abda0b2397aaff9ee3780fc55766e88cfb0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/טוביאס וולף - כדור בראש.txt",
+      "original_sha256": "a9c7c86919368e7f832821bfbaa906b24696be4be36aef5c548ebae93619b193",
+      "corrected_sha256": "d67feeec4564bb282d89a137ea8010caa26ded908a7655bc9306983cb63876e9",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/טילי אולסן - אני עומדת כאן ומגהצת.txt",
+      "original_sha256": "3a21da4bd3de9eb51e336e245514447c468922c78d3517a1a700740004663f4b",
+      "corrected_sha256": "c9c68c8aee526ecc56462791055c718adc999047099354da239ca83789628006",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/טל ניצן - חדר 211 ; חורחה לואיס בורחס.txt",
+      "original_sha256": "78426dd6b480efe35666c7bb799cbdd062e92b247b3e327dee253cecebdb0e3a",
+      "corrected_sha256": "5d92565e4ae72dddb53ab3b82cb59b534bec975a002d3c02e3491451d86fb4e6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/טל ניצן - קלרה מתעוררת.txt",
+      "original_sha256": "ad1815877bf24fb4e6fff2b5e40036781346d3b786501423ab354729900cedf9",
+      "corrected_sha256": "a08eddc63b5f114e36e6bd2a186a552b0b1fa8a201b2574d4bda31309b2976b1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/טרה פביאנובה - איך הלכתי לבית הספר.txt",
+      "original_sha256": "203ce9429d98dc014e549e92f7d231e84888d962e14a480d4aefb7ae36291ce3",
+      "corrected_sha256": "5cfba59ded360995d87989e4e343c0c4226385d348a3871c4371d03a73978f00",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יאן סנלה - פני חלב.txt",
+      "original_sha256": "5f240653cb12f68c1766b98d5dd54338732a24d0fde8b384f5fbcbc165eae82a",
+      "corrected_sha256": "5f4fe16a7cc7b0f691f85923aa533d373910bea39c69ab7b157cf1fe6239a774",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יארוסלב האשק - תמונת הקיסר פראנץ יוזף הראשון.txt",
+      "original_sha256": "3fc26d1a7cbf0f5ea0bba2fe1a775b7c3f3a9fbee0fbe130240a217ca0760ddb",
+      "corrected_sha256": "70594d40bd162220d620e596a65c7b485aed1b12d0b337811f722b39a483c2d0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יבגני שוורץ - צמד אחים.txt",
+      "original_sha256": "a4c6f895c9f4a730be2f347971f36063d6de57260719aba408f8d2066f56973e",
+      "corrected_sha256": "01dc0821f37bbc2753555ce7e476c7059ae5932ee0f33f55accdddd712b4e528",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יהודית הנדל - תפוחים בדבש.txt",
+      "original_sha256": "c9def0c7412dcf25073bf0a8eb03341fb430ed6cabb84e350771aefc45a952c1",
+      "corrected_sha256": "d09383bcb26960d8b609b5c2f300e1a22fc3184e9bd12105e918228bd3c54749",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יואב בן-ארי - הזמזום.txt",
+      "original_sha256": "7bcf781a8705771b78310ce7103428a3528bd69ddf7b7474e932b61c9fb249a6",
+      "corrected_sha256": "79c136e6f449fee9b4da678ba7c6d2792c634036040e9dc3270f9f15e7000cda",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יואב כץ - שדיים.txt",
+      "original_sha256": "f15c4a2c178b4717690c939a161a8cc7a7fb8940435f2888be218cd94dc9158a",
+      "corrected_sha256": "4644221593b124e8468e1f821e63c9859485841d93f3903b26291e5a82b8593f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יואב רוזן - קופי ופייסט.txt",
+      "original_sha256": "4474c984dd82209c6e4e9fdebf2c49ddbea2b6d6b0b6a27a95bc0b8ed26e66ad",
+      "corrected_sha256": "bec196dbd7272b76061b1dd640011c1533ad46962a90354d4f2414738e5bf4d4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יואב שפיר בירן - הצחוק האחרון.txt",
+      "original_sha256": "e5b1329d412b39698b1f346fd28030e474ae6b5a03e1468fe21468f38bf75480",
+      "corrected_sha256": "965f36801bcb7ea5b5147f3cd93748e4f0bbcf1c1afd9922edb45709e965e4f9",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יובל פלוטקין - רוורס.txt",
+      "original_sha256": "1b56937684499b255a454f89e99b2d1a55fee95223acd7f3d81693b358c605e6",
+      "corrected_sha256": "085faa8eb39366e9afbe6ecdd54567a7451b86d85fe52059219cd3045a5651c7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יובל פלוטקין - שפת גופה שלא בפניו.txt",
+      "original_sha256": "7f2beb0e223fdee4f6f0e21840d5683410bb941062081232a980c28ba9f4522c",
+      "corrected_sha256": "d3931e6d7b93e82127f76a46f38d5a9e42ab94a0108737fbb9ce4458302959bd",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יונתן ברג - מה אתה היית עושה.txt",
+      "original_sha256": "5d548850fdc39f321b1bcc265b1e90c6bd337d200618a59655a30813505f1f86",
+      "corrected_sha256": "577202a234f0d0a8451015947ecbb34c9afe95b10d93b20111b026ef3babec59",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יונתן דה שליט - לילה, הר הזיתים.txt",
+      "original_sha256": "073312cf6bb0d3e3e00bbd84cf2f0de470d8687a965fe782fb38a76a7ef9250d",
+      "corrected_sha256": "d0c423296ac75e798d0f6f30b9283aec7ddddeffd30ad58cb6ad82d9d3249fa0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יונתן פיין - שפת תהום.txt",
+      "original_sha256": "a153ecfcf54af601b3b9eed810b0cfe038d4c1f27a1764fc61228eb0e007fd63",
+      "corrected_sha256": "b3b710eb0388e3432f52a725dbf0c92847d63f6fe0175051b69cb2120cb3aef0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יונתן רז פורטוגלי - רשימות מן הגנזך העירוני.txt",
+      "original_sha256": "da6612fff0ebdba54572bf77ec90c82573bdf38a5330fe53310cd09ae73ea748",
+      "corrected_sha256": "f4c820c113af98d8948e66f7e0eed206cb6b49ecc828a85ee444021fea079b34",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יוסי וקסמן - ארוחת הבוקר בדשא.txt",
+      "original_sha256": "268cb40eadb9ccd1a7f6a192eb20e2a4bfb9e6de16389211aa94dbbebc102ee3",
+      "corrected_sha256": "48c331a5bfd9865278887f3d4244990390f76f16348f167a4140cab6de34336a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יוסי וקסמן - גבריאלה (מתוך ליבשן).txt",
+      "original_sha256": "1787e3bec15adf21a220ef891a8fcc40783ffd591920380c0f838dcc36411b3c",
+      "corrected_sha256": "e547ad0503318b0ee704988252cbe676680a5f9dd9b3bc23ad93acef6f9715fe",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יוסל בירשטיין - המכתב.txt",
+      "original_sha256": "411e3d1e5792184a64bc491c6b395691115fbb8241590e1e3db20bed9812c4ec",
+      "corrected_sha256": "2c77ccf688ff3b9ccbd77ab8f598b0357d5b6bc337e7235d3b3ab4a2d4f9583c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יוסף שוורצמן - ביום אפור אחד.txt",
+      "original_sha256": "65dacebe91301ac706961122d075f76fc190795d397c956c4015a16cdf09e8d1",
+      "corrected_sha256": "c1c1d1f977a3547ca5c257014821d0adbea791a806080202a477d5eda0094b6a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יותם אמיתי - התקווה.txt",
+      "original_sha256": "cdbf469ce806c84f7a1075c637d69ee8380959057c9ee518cbeed673831da62b",
+      "corrected_sha256": "52b96b29a0b74107aa62e43f9c44ac0e0ac025848531f83e245699bacc9b5efe",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יותם ראובני - אחד העם 90.txt",
+      "original_sha256": "2f4a2c3f1d3cac1aaa0d4c980943954282d7e8a5453032158ebd7fc36b018bf8",
+      "corrected_sha256": "4206a3dd5c2130a1451dcbf77ca0749e27e38b8102d629bacc6d59f30bbd80c3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יחזקאל רחמים - איך נזכור את כולם.txt",
+      "original_sha256": "d87abe99c8c2d5d0b3d1adf6965edff78f8fe5729bc2f42b56a12ef52fd145bd",
+      "corrected_sha256": "17c954d1a115a681137bc1509a370dc73c20e4da18c707266ac604a7e514d48b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יעל ישראל - הגן.txt",
+      "original_sha256": "ae6c6d24bb4918497b51dd105f2c8453bf9199b02fbae23c82df5557bda20be0",
+      "corrected_sha256": "e3dbd287174841adc266f1597b1267a1d1ead0601cfb53322ffdcef153e030b6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יעל משעלי - כי היום יפנה.txt",
+      "original_sha256": "e99b98e1cd923087365d43687049f714a614023532b2cb011922bbcdf7aa63da",
+      "corrected_sha256": "f65a8ff57588d9bb40aa68bf7a448cd6ec4103a9af2548ad8dc6531626329675",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יערה שחורי - החברה שלה מתגרשת.txt",
+      "original_sha256": "1fad60bf051dee0594b631b1f683fe3e2e1204ae7881f1a906d4fbba1dd86293",
+      "corrected_sha256": "8ee1cd29d2e730cb494480d19b7ba5eed11f26f2cd13dc3ab48f74201db0e8ba",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יפתח אלוני - מכות עכשיו – דבר.txt",
+      "original_sha256": "c29dbb865d55786553b723fad18136d2e4b199b995739d49e194dda01ebb7e42",
+      "corrected_sha256": "13a7eca490d8c9db1b8b674816fe5f0dccaed849db8ef2328e754c30b1933dc8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יפתח אלוני - מכות עכשיו – דם.txt",
+      "original_sha256": "4c5944e6aa5429ab6d0605da40e0b6c4c13457993e84305e344df8657be91efd",
+      "corrected_sha256": "806cfc9f70d7e548aade7fa1d099442c0eaf9806b086cdd3d0d7c52dbfd98f73",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יפתח אלוני - מכות עכשיו – חושך.txt",
+      "original_sha256": "7b0ace833cd12f006319cc006586972c7700b1d325146f233b99f67be317e6e9",
+      "corrected_sha256": "0f63f2cb3cd858022efeeb2d377664418523b20c9cd0d32ffbf97af77ef37fc1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יפתח אלוני - מכות עכשיו – כינים.txt",
+      "original_sha256": "646f1a1e65e72da2c3cc83edc18820d4799af6c1888b58f0e95fb6fb2085f6d5",
+      "corrected_sha256": "321f5fd12698d1c9ed9c42efc3be805cf72f3944b4d78ee4e018aa85ef1d7e14",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יפתח אלוני - מכות עכשיו – מכת בכורות.txt",
+      "original_sha256": "e2c6ae51eb3b88956fe1b58620b9ef6ebc94782a5b25bc84e16db83ac72a0fbf",
+      "corrected_sha256": "17bd4858e752caca88d3166b0857594e3ed5c3ac4d4ab4343e59d2bbf4baeef7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יפתח אלוני - תותבות.txt",
+      "original_sha256": "54f4b3da5f3d64046e1e0d74c9c9af394ad8e379471aff376c9c43ebfc99bad5",
+      "corrected_sha256": "f7570ab1a8726cf8b2933f638445cf951fe0e7946a8d8d1697be492bd03fdb64",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יצחק אוורבוך-אורפז - טליתא קומי.txt",
+      "original_sha256": "affe555e6cde578b51c41f100ff1dc85f7dafb1051f3bc6e2b13a13641b2eea2",
+      "corrected_sha256": "651ee468b814de65db4e6e9eebc22ef9d17e00cf40f735214cddbf3f761fb817",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יצחק לאור - מנינגיטיס.txt",
+      "original_sha256": "c6524b1b5f02ad0e02cea7d2d90a20d026ee5348460e7214bac0507e71809247",
+      "corrected_sha256": "70f8cb4efd62a8e6b312916e31a9cc0463540297b8fd8d22b29c28d38515c75a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/יריב ספיר - מגני שמש.txt",
+      "original_sha256": "feaebcd7922cfdd72d81508cfde405ce96c74dd0244074bd525447081fe954d6",
+      "corrected_sha256": "2c8c87f3768dfaa955554a116a23e82ab785261c1c0ff7214c0ace92f446a757",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ישעיהו קורן - ברזני.txt",
+      "original_sha256": "b0ab9af6331aa23cd9fcc3a74349c2226ff013bf9fc7ad941892dbbabb972e38",
+      "corrected_sha256": "352f2569578e9d383c4f11240652e9ca89479534acdce4e2b7640e45c3ff5d93",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/כמאל ריאחי - המרד.txt",
+      "original_sha256": "5a02433955331a0006abf8e494f2ae5d5d4146a3fefa1c8c8dd80c9aba6e2f23",
+      "corrected_sha256": "f8371af8182fb9d709ba7d41a6b07a9b7dc7d6fbdf462047f1e435f85a9cf274",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/כנרת רובינשטיין - האחות.txt",
+      "original_sha256": "9a4c247b0b815385f4c7f7629accf6b09574aaac8c2ba556631af3646a743011",
+      "corrected_sha256": "ce10471004b2139aa2d1751d0a67ec4f458af6633b3e40d6a1af452b3619e097",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/כנרת רוזנבלום - דמי מפתח.txt",
+      "original_sha256": "df3a4c97141618c3d906adcac67386b144e30bee61f8f315e38853db347ea27d",
+      "corrected_sha256": "ba8d746b4817a740a257b24c28bdbebef56061e47b9cd4d1c05677684ae55dc3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לאיה חופרסה - אמא נגד האדמה.txt",
+      "original_sha256": "c56039123ce9150c14e3b335e95433c4ce192f384550d5c89d9553b048e8aa36",
+      "corrected_sha256": "b4c27df24fd008ba573dc94fa345594c268fc9766c1db2e90f0572fe73d13300",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לארס סובי כריסטנסן - קנאת ספרים.txt",
+      "original_sha256": "67996a555b8dce71821bbd400748c7fde44f4e017408c0270be2f48659051ba3",
+      "corrected_sha256": "a2b0db10f79b05e4c93b8e3cde21a0391f81a185426792330e5a10799e6ad85d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לב טולסטוי - לאחר הנשף.txt",
+      "original_sha256": "7276ab9d2582db9ddbfedb338148ecf6bdc52ba25451d5314fe02f02b9215898",
+      "corrected_sha256": "e6c917df7a7c473195eb74f9df21e74a558652f38ba49a3cfb0481160dd90706",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לביא תדהר - האוסמה האחרון.txt",
+      "original_sha256": "356f6192e45944aea51120de0f2cfcc0b4d2ee651dccde11b1777ec54cf50500",
+      "corrected_sha256": "6041206d3bee9d954b83b3b6fc8ccba8cd1faa3bf635d42fb49cd8c88e4bdb0a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לו מנפרדו - אנטומיה של נשמה.txt",
+      "original_sha256": "7025f244a289d49aaf6a2cdfcaeb50a6518bff308e01d336ef2b39e2b0a9e4cd",
+      "corrected_sha256": "58f1496a7e95cc3893285ff2aca2231419e689899ae9c1ac6cf21f011d5d2634",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לואיג'י פירנדלו - אתה צוחק.txt",
+      "original_sha256": "7590b3d2945b77d5f886849d9114eb60c54b6cb7af3bd044fdc8a8aef38c6504",
+      "corrected_sha256": "c01ba4790efcbe758483155609dbaa1cbb15dc20251649e94458121f472e9473",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לואיס נגרון - הגן.txt",
+      "original_sha256": "d684955ebef9144dacbc7fc8b4f9b5de66e32beb83f983aed0d66d03e0ae2299",
+      "corrected_sha256": "0fbcfe38c2835d16ebe7592d145b73ad5605da6d5f612dc1d68951fbdda9d276",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לוניס בן עלי - כיצד לזרוק סופר אל חור שחור.txt",
+      "original_sha256": "dcd1709f8d917c9f088e5f1ca80b6752dc30af6aa65d0c8ec1d8c1af47dd80e1",
+      "corrected_sha256": "33c9bed5e5f4612e9084d6c77dc2b5ab90d07de0b3871687cde25eae5130d7fd",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לוסי מוד מונטגומרי - אמילי בת מולד הירח.txt",
+      "original_sha256": "9bd7b8368265944065f96b7adf0696a62e20119eef75167fd21c5cfaa4d4d4dc",
+      "corrected_sha256": "039609ab29eaea5641c990fefdaa39dcbc951eca9ca3017a8697641f4f19df75",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לוסיאנו למברטי - השיר ששרנו יום יום.txt",
+      "original_sha256": "003aeee2b1b18f4591de7036b894ca27e01a909ab154457377bef223044357c3",
+      "corrected_sha256": "f6d63e7758864d5c5fd323302d93ce2998aeeab4d233071595d82886977c2bd1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לוסיה פואנסו - קוהיבה.txt",
+      "original_sha256": "e44f392e6fd4e19e1eea69d8935aca23486356a3782f6e73a42cde1819feb2e9",
+      "corrected_sha256": "eaf6a3c596d1c0fe4ce8ef55cc279a5c40383496d810e05a22d7c513a315a10b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לורד ביירון - מקטע של רומן.txt",
+      "original_sha256": "6db07636cd5fef79dc19d94a809abe3945b2ee33b2ad44e8483de0b93d2fc44c",
+      "corrected_sha256": "515e0f4ef0d45d819fcea32569c6d4133492bf342723bbc6531d603becbc425d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לורה ג'ין מקיי - קמבודיה האמיתית.txt",
+      "original_sha256": "63c1aa6853b534cc7adcee84b9bcd61f5afba67713aa2be8d14b3584b7c0b064",
+      "corrected_sha256": "88187e6e3c775561978a5a852c8bcc7a2f8c5d61ec7c6b5eee478a29abf8012d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לזלי ננקה ארימה - גלורי.txt",
+      "original_sha256": "87c8839659c3854a653be0c34fa05d99c48153c2de2b75539604525815440304",
+      "corrected_sha256": "5daf8cf8b89214a5e3c67dd10fe478f1d6a964458ecdc4bd8e8db4c490dbdfd5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לטיפה לבסיר - החיפושית.txt",
+      "original_sha256": "38f39906ec9aade246d24844b18dc7b061eeefc4098290c6ebb1fa5f328cf252",
+      "corrected_sha256": "5a0efcd7524f54bad69e8199e29641d6554aef10785a53f1859a654621bb2969",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ליאוניד אנדרייב - אלעזר.txt",
+      "original_sha256": "5f9cddf303401bb924c85607ef5d59ad7fb7a06f90b4cf831df6fe15d10f9c7f",
+      "corrected_sha256": "778b6a659a2463e5d6460585f3c8f41eebb285aee31477653ef8a104b2a52c0a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ליאת אלקיים - דבש.txt",
+      "original_sha256": "b26ff346a0a24252aa238c3c6bd30843a781650a15584d88b7d1d0097613fda1",
+      "corrected_sha256": "94e244ee0b1e72c92d5ebeccdc360a83e3f98e6258a5f6dc5c5d5ba716b134c3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לידיה דיוויס - טלוויזיה.txt",
+      "original_sha256": "1f98f535faf41e3259c516af33e7ecd85764a430a6a84f738981a766d0c4c0aa",
+      "corrected_sha256": "05fe404a1a317375ea37b21a2815b374a2992824cd5d61c10a76eac039c6d311",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ליליאנה לרה - אקדחי כסף.txt",
+      "original_sha256": "2528cd135b5fc95d1858ef75a8b2c451472c7b8979cf7c33a98798b877af21cb",
+      "corrected_sha256": "9128dc966df86be6e78666eb952900171754009ea9ca9fc4691c763deace3638",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/לסלו דארבשי - עצות לבעלי כלבים.txt",
+      "original_sha256": "1f2f29c4a7c9d3627b9a283dbe823810695e26e5a32e44fa9a45733212784952",
+      "corrected_sha256": "c81e68c4bcfb9519d4f9edd9d192064d39168f53c3ca076e0096ff014d027bdf",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מאג'לה בודואן - הסרט האדום.txt",
+      "original_sha256": "8fc4ab24e73dc1b073802a37998412cc03ea1427003a01feb87c077bd3a32135",
+      "corrected_sha256": "f7e02e9485c6f60621cca2ed1c3a4509db2310798d12b5259e603ce40636306d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מאיה גז - פומיקי.txt",
+      "original_sha256": "648493c01ca90a7829914d29d0f12696f26d6042eb0dc38efafcb823630eca62",
+      "corrected_sha256": "fb09cd505c03dc663f91745ba2ad683822d5dcdfafff592fc775b996d70b0222",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מארק טוויין - יומנה של חוה.txt",
+      "original_sha256": "00a3fcf6f1898133012c2c8aca0d3cd7149c08ac05e86364e77ebd61a4054f92",
+      "corrected_sha256": "34fa492c3d94c7d39e4f49edcef8937fccadb93d3d0d1ae85ae0db6d9b67fe45",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מהא ג'וויני - הערבי האחרון.txt",
+      "original_sha256": "9cab6e1446eacf4b206055a6abd18e4db1f139f955becfa5bff5f7cad511c0b4",
+      "corrected_sha256": "0486e7eb2f437805417a8f0c0828299c4b1300dde6b36d1550efa014bf872c58",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מהא חסן - המספרות.txt",
+      "original_sha256": "860305305d4f63cb2f4123ca93710ae36aa895996a55eec8e4fedbd29c301b1f",
+      "corrected_sha256": "7109e0ef41b7a8090ed52230848374af18efaca95353df224d61f29203fd931f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מוחמד אל-אספר - סיפורו של גרב.txt",
+      "original_sha256": "7d2da70d631987b3b36b3d59803ced08b45da896a841ebce1ac07d892ecf2873",
+      "corrected_sha256": "0fa498a131408f63d87f4870cf1b948eee2c8af873ebf2b7545f58e0f1cc0737",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מוחמד סעיד חג'יוג' - הגיבור בעל אלף הפרצופים.txt",
+      "original_sha256": "af7eb808e26368d0daaa47b30360b07d0cc630bd9905f88b3fee0741dd78724c",
+      "corrected_sha256": "5833085c70bb8690d0d5cf37144b5d52187c8094d9ca5cab0a668f1078b9b94c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מונירו רוואניפור - משוגעת.txt",
+      "original_sha256": "81b0bb355d3caa7d4b2dc12f6aac8eaf9f2cc719e81cdce9a0b22ec890a41ba7",
+      "corrected_sha256": "b8d583c309d098537c1f82f41c849203705b9465ce88892de2d9ae6929a56b2c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מורין פ. מקיו - רכבת לינקולן.txt",
+      "original_sha256": "19a06c72eaba5bcee0e9e7fbd4712922abd8ad2e7b5280294f7599ccc32c7563",
+      "corrected_sha256": "01ccd3d9221d4a9c13238d01a1305f1b84bdf2f167b46beeace79c4d5a80b8af",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מוריס ברינג - מיומנו של שרלוק הולמס.txt",
+      "original_sha256": "405d651322cd2c2f2bd5b1442c769f3e8d92dc677e28008f3d29d61dd2f60bad",
+      "corrected_sha256": "0056a82e08632b59e8bb25d6675523d6c30312a834c4d43860256233601569f7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מורתדא גזאר - מסגד דיי־ביי־דיי.txt",
+      "original_sha256": "9ffe8b959b6c4da7b0213c6c908dcf8943526c3ef0ee7be057a137e3dcb307fd",
+      "corrected_sha256": "09bc583ae1624692989388d69990d43d61fc628aaf0f352c98fd95b516305712",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מחמוד שוקיר - המושב של רונאלדו.txt",
+      "original_sha256": "1a861b4d684d9976ed70869d62fe0ba79d44112d9184e29c8a3080fb020f0faf",
+      "corrected_sha256": "2fa954c52218a6c148f3ec8fea362e8c101006f5c9a8f58600a413dc68d1185b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מיגל דה סרוונטס - כח הדם.txt",
+      "original_sha256": "c7317fd866afa23747a987626158b402b90c6a60f24c599d55b10c867dd0015e",
+      "corrected_sha256": "c48869e797f19c7df1f70740fcbdbbbf1dc4da0c43083bd5c1ff499fa7d8a57a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מיגל סראנו לאראס - אוקסיטוצין.txt",
+      "original_sha256": "f8a7661a74eecf6e2c90fffa9860fa18503b0cb5ad48dcfee49f67cb9efb950b",
+      "corrected_sha256": "8ce7be0aeb291367eb3b31078cb81d316c038df88f05ac7f47d06e1f65b3a4b4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מייקל קנינגהם - ברבור פרא.txt",
+      "original_sha256": "727070d9c9ae35996772e21aec149759eb112f416edcb698b7755d35660699a1",
+      "corrected_sha256": "17c043db6c05644b7a38fa5776ed2c2126bc0d175caea97f213d384f181e42a2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מיכאיל בולגקוב - בוהמה.txt",
+      "original_sha256": "417b6f1f5eca686bf0be3a525593c6e6e8b1fdf41b52fc96b47159e2ae6ec43f",
+      "corrected_sha256": "0e8479c7be46c02f74a9bfe58a73b6e08f71e103ac8df798d685018b7dcc3f32",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מיכאיל בולגקוב - סופת שלגים.txt",
+      "original_sha256": "c9884533b50c644ff5fdd3a3b1cac4d50695045e476eed9cc5f54abdf0bada6f",
+      "corrected_sha256": "d8a8858e101f333d57445a59c7fd168590b76cef8929bdd1528c55345efe6f8f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מיכאל זושצ'נקו - דלות או ערדל.txt",
+      "original_sha256": "2ffd175b4981bc552d6c1a7d03bc8a09b4844f8ab9e3be471c8ab961ecc125e4",
+      "corrected_sha256": "92ca320f228cc921b07a8679c897866cd8b20e5a69e3659e0a2eff41fb10e610",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מיכאל לנץ - מות האם.txt",
+      "original_sha256": "99d6767d8239070ca5e73caeec14f54f0cd2c1420f7eccc16c67cee445ca3631",
+      "corrected_sha256": "b50c79a53cbebb428b9eb6ab6887291791c57ac5757a635084f119e12013463e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מירה מגן - שמישהו יסגור את השער.txt",
+      "original_sha256": "64216e99ace8f68d9c60423bc009e6fbc9cc011e9758a12594956d03844b5ddd",
+      "corrected_sha256": "da589b3ae097d3c2748295823b85c8a31064e86eec9fbd7ab19a0c30b2d2b0ac",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מירי שחם - הקבר של אריס סאן.txt",
+      "original_sha256": "bbf8bdf503b49c77d9b10010bdb3c15c97aa9d1e1e06f9535b44d920c65f42db",
+      "corrected_sha256": "54f53d072e9aef3c29574a64092f0250db3411fc5b315cc96c1a151c19ac5fb1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מנג'ו קפור - שוקולד.txt",
+      "original_sha256": "866529c3cbdbf454a7ccbbc0dbbae3796a813fd5233cb2e6b03d556937e7e23b",
+      "corrected_sha256": "25287ede2127ee5865be0df1c3fb1c386783159522fb95d3e1a5bd0028764fc9",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מנדלי מוכר ספרים - לקורות סוס נושא ספרים.txt",
+      "original_sha256": "b449ce1928e7349426fd568dc2fd3adffdacc7c1a57e6e0fa3fb62e2126e75e4",
+      "corrected_sha256": "3e19dd6e9ee328363e98949ff4f4a0d29d47837356921674e8ea5504109b70d2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מנסור אלסווים - ג'אבר סביל.txt",
+      "original_sha256": "7d8c0ac8cb20a0c4da98ab480e9028852ead1c6926f3e7b8aad31a8ec4b633f2",
+      "corrected_sha256": "a9adc77a56d16d7a0ca61deea4140605b16e2441aef44b61836eface011fd3d8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מעין גולדמן - התלמיד.txt",
+      "original_sha256": "cb62f734d236591271ef18001b4feecfc00fa5fcd0302583298c8d0fe1494d21",
+      "corrected_sha256": "605bdf249b9496b6b8bccfbd3251f6e2c5d49b34dbb0e18f055ee68895bc4303",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מקסים לוסקוטוף - קץ הימים.txt",
+      "original_sha256": "4a2a792cddfab64483ffdceae2e1b3c5232e603411c0244be1bfe6df8f184c86",
+      "corrected_sha256": "c23958028e9347f61e2aca91844fb5164f76d9a426abbb9455634eff4735e862",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מרגריטה איוב - שבילים אפשריים.txt",
+      "original_sha256": "feb5fe3ea8532a6e702c4a91ec51b086dd5a9665996058f1ad916824f71cae4b",
+      "corrected_sha256": "f63859dd12305956ab9c9e3b13cc5d60f59853891c6343e68cd9c4d5b80495a0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מרגריטה לאוס - בית נופש.txt",
+      "original_sha256": "055a12ebee0efc2e513416ea82c02faf64e53fa6696514e95810eb1f6e0513fb",
+      "corrected_sha256": "a76391c36985811efdce1e38385bc2412fd0f5e899ede339dbfa1225cc47a12a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מרטין קלוגר - הגנבים היפים.txt",
+      "original_sha256": "2481e1156e3709709e76240818fabcd3e251a78f8cb9a55df47ab476bf0915e9",
+      "corrected_sha256": "d28d03f1373a566d309493b6a7808963b141f450314217417a2df1b88500e164",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מריאנה אנריקס - המלאכית הקטנה יוצאת מקברה.txt",
+      "original_sha256": "d876be62b54b71a208a91b183614c8717d7189caff6dd1c675323296896fc1c6",
+      "corrected_sha256": "5e243965cc05113e93ee73b6a5c557fac21858c4afd3f63656793ea668355db7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מריה מרטוצ'ה - לוטאן יושבת.txt",
+      "original_sha256": "c02e3163c0aed1a6b83e3ff330c4505568959bedd07cbf4e70e479c4c923ea0c",
+      "corrected_sha256": "236042fc94995768a44db33de36e7bcba7f1a3b68c09973a6de86ab5efff9c5f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מרים סיון - דירות א'.txt",
+      "original_sha256": "a31e43af32e68a6a16a21ea0c31e225bb3eb41bc8614067085b234db4b96c4e9",
+      "corrected_sha256": "c96b0f2f3603e321300c8d6b17f51ad35db9299c9a12c016db3b6d19b587a08b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מרינה גרוסלרנר - הכישרון לאושר.txt",
+      "original_sha256": "33e6ea62033a4d036cb0563e0a6c4351445c989ce533e4019a6c07728b272e46",
+      "corrected_sha256": "ec0b4a86c17ca5ed788a3c6fb3f9eef735a92a88d961844ea64eccbb787e6233",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מרינה פרסאגואה - האיים.txt",
+      "original_sha256": "cc0071121731f976706eb4ef670f3969d5fc8d857ae74c9d2b0aecc5dbf94c65",
+      "corrected_sha256": "4a58ba90f0b251231605d29ab6735163bddb0fcbca6ec9e2d39610158e19fb9b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מרסל אמה - חוצה הקירות.txt",
+      "original_sha256": "c615c0fdb2fc27e26250a051f72e19c32fb59c3a6efc4169b9a041d94df97238",
+      "corrected_sha256": "02d0290bcfd80768e527185b0dfd0fc99fb53941ef904f6c6252c694b02b3729",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/משאדו די אסיס - המניע הנסתר.txt",
+      "original_sha256": "aca2dbee1c5f05c1621abd7781e7e5a8912433b5cf8537aed3b025d4108af4df",
+      "corrected_sha256": "2d703acd8948d803a09bca2b0148188ba8718ff5f64f04b9914dca63bb9b6d4a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מתי שמואלוף - זכרונות מחיפה.txt",
+      "original_sha256": "c9aa82f1d05bf2b8579d8fd7811336363b3e563904e3dd333c171907e5f7e658",
+      "corrected_sha256": "57de72876f7b55dc420cf81812e27b5545f1becd3f47cfc3589c5e2a4fe59ddf",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מתיאס ברנדט - בשום מקום אחר.txt",
+      "original_sha256": "4534af6e2f6d99f036f26809f8abd92ccf07213527374a93681fbb69dd3cd864",
+      "corrected_sha256": "ceb5460aab8ee1f096cb4c2a3879649f5afa894236ab352ef6d507013270a11b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מתיאס קנדיירה - מה קורה, מותק.txt",
+      "original_sha256": "7950a51e45382a4e47f9db1c1ae542d5ddd7ae24f89ff7242e59217047f88192",
+      "corrected_sha256": "ae2dfb1645c9b6a6467d0443385dc40a30534f2c631ce58524572363f755bc09",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מתיאס קפלי - אתה רק מדמם.txt",
+      "original_sha256": "3df03dc7f88193b64bd50ea1c8c995ce25b97251e91344a1f431f06bef9fe00c",
+      "corrected_sha256": "1149b2f39a6108ef9df133c40e0a851b51d208fe3d5a4b64995d0a354b6d2708",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/מתן חרמוני - טוביה פוגש את דטנר.txt",
+      "original_sha256": "5991c0aeee435105abb01427500d699f5444bf8b8da756ec847039820e5b634d",
+      "corrected_sha256": "0576cc952451f89482c8e9a9654a27bcfc911d64e74dc62db31560ab7c86d59a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/נאג'י ד'אהר - התייפחות לילית.txt",
+      "original_sha256": "83a800db7fa04905de8f5021c528447af723be9200996382452babdea492d747",
+      "corrected_sha256": "64d336be50d087408c8bcac27f1023b2b347c025b0ddf038dae7d9c760e81802",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/נביל עודה - אינתיפאדה.txt",
+      "original_sha256": "9727a45006271725be14f7fd1b4d10e05abdfc05958d06472277815e0d1cebac",
+      "corrected_sha256": "0173924bf2a680d3070ff92a4986f77c88a595f90d17109e57397cb6c8ba64a3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/נד באומן - אור וחלל.txt",
+      "original_sha256": "eafb29fa4d64d2bbad98df8c3b284996cf37ddc2d965968f96c50f8683a63a12",
+      "corrected_sha256": "9c390b1b0ccb23bc17de42b7737c978af10c19ef437c435596eddcc22ea0e812",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/נועה סוזנה מורג - רותחין.txt",
+      "original_sha256": "b7cd9052f3547fdd9766f43795660eb793df089d00f6e071ca9d53bc5a9893dc",
+      "corrected_sha256": "dce2df90cc9f6835469eaaa6ad53757693542b552754c3909ec8c0d599c43aa7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/נטעלי גבירץ - הכל כלול, קיטי.txt",
+      "original_sha256": "8eb71b76065c18046bd5f3f0082fcd685dbd3e397aee1b83c32e598e4f467ca2",
+      "corrected_sha256": "83adba569c52b2ea8184943ab8c4ebd8bed6ddff6c2fd9245f99d9a0d7fd6cea",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ניסן שור - הישראלי הנצחי.txt",
+      "original_sha256": "3b463fc21a357e9ff43c612c8884b6d7f9c384989a436b9981cc023b05789b19",
+      "corrected_sha256": "eb17bbe525dc5618620ffaa2cbdff69176a055d48f88d0a33ceae98f51b4293e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ניקולאי לסקוב - רוחה של גברת ז'אנליס.txt",
+      "original_sha256": "d51fa9fbf9933b3edbbd407901f235fddf367148ce643af2b32e88b9146d9c41",
+      "corrected_sha256": "1c1123c46874e1a0d61614954b4e56f2efd844c774daeb2dc71672553e012fc8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ניקולס מבראקיס - קאסוס.txt",
+      "original_sha256": "7fb0f0db18e3835f953eb50f5b3f52e9c596cf7594d368a1e19e53ccf8a8851c",
+      "corrected_sha256": "daf29d1ca9a381c6137fa991ebace6d9dbc7790c35cac6c5060e5c73b3d40c9a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ניר ברעם - בית הכרם. ירושלים, 1985.txt",
+      "original_sha256": "b1e44834eefa2d45586f669002dc7a075aa622581e662e0fde5108881aa2e4af",
+      "corrected_sha256": "c25389ccb49e2058a35ff122cedbbe0891079b26b95799d2a5b22f9ff2e338c4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ניר יהודאי - דחפים.txt",
+      "original_sha256": "48e0f53ded5b753ac3e993082aa7045dc8482c44d9d78fa86dbcf0812bc55f72",
+      "corrected_sha256": "38a814e280944d646d98d8d55472217cc6b59fd3cbab0322c52e7dbfb906a851",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/נתניאל הותורן - התמונות הנבואיות.txt",
+      "original_sha256": "c4bd3ba9d9f02d0b992b8ebe3ee46a991c4b96cf73f6c0bebe44679311de66c2",
+      "corrected_sha256": "02dfa660557ce0b0ad13b6246837a78a4aadc45bba8bf0b63e8d58f2dca28a1a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/נתניאל ריץ' - ממלכת צפון מזרח.txt",
+      "original_sha256": "10f3f62776cb5cafdf547b8d827c7988e124411ddaad0a1d29f7c50a00fafdb2",
+      "corrected_sha256": "37af8243bb7b60f9abbecca7927d7fc197c8653e670465e93cf87d26243cb864",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ס. יזהר - חרלמוב.txt",
+      "original_sha256": "588041826820b711acc7c2a5bb987a56c8493f22beeec1904613223449d4f811",
+      "corrected_sha256": "8df0bc234653ab08cf66299996841f46b3fac46c00bf8e9bdfec54968a5a68d6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סאקי - אסמה.txt",
+      "original_sha256": "f91eba9abca803293ca6ea7074248514abd5628c80e802bf6829010b73cba581",
+      "corrected_sha256": "7efefde96574bfbc62ca31aea3566b7599c1119b43e8de38e30b36ad2b9b4894",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סברינה חואנג - נערת חלומותיו.txt",
+      "original_sha256": "01d33f55060f6d5320e7387e35bdeef800d4b5a2f52f25a134c72ecb08dc20b5",
+      "corrected_sha256": "5f2caec8a21d1ff72d35abb7e16333ce900c863702356f86ffc10756221161e3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סטיבן שוורץ - לראות את מיילס.txt",
+      "original_sha256": "7a99a952aba445855390ba6160a109c92968d95ee4cc2459462e189c7e61a271",
+      "corrected_sha256": "962f914de3e6c26cfd85bac54181df69bf570c645d66cd1b3553869060eeb55a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סיגיזמונד קרז'יז'נובסקי - מטרבועין.txt",
+      "original_sha256": "2f75452609216e63f66263b27137811b3695d0bce9253c2a24d734b863960fc7",
+      "corrected_sha256": "7cdb835a3e83210042bd3aca989ae9ce7269516ba3f4163a83aed6bc8746e751",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סילבינה אוקמפו - הקול.txt",
+      "original_sha256": "31ed4dc39c2cfc2f1980f7ae5c8ff0dff98b6b5d01dd929c1c7c615a0de53ce3",
+      "corrected_sha256": "00277dd780a6f3596839994b0ee780f376c1f31cba49f870087269c28131b51b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סלבה אלמדה - אשתו של מנהל העבודה.txt",
+      "original_sha256": "9ae2e7a5dda35adc3e3843dcbb6eaa9c6e223d3326b4403d1c0345aaa2eeab6e",
+      "corrected_sha256": "fb9c6604d2e97893f8e80cdc7a60b1fb4e08fbe3b8b6238cac0c4aaa17f1d664",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סלים אל-ביכ - תסריט.txt",
+      "original_sha256": "5f39d9a1991fa7f15db5957b17a9463c9422b81a9dcd6bac6a885567d23af49a",
+      "corrected_sha256": "c44e581ee4bc532fab02c05c6a2ad64ee7d7c4de27c00996f51a43edb6144fa2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סלמאן נאטור - מפתחות.txt",
+      "original_sha256": "4e714a7cd29a32a5be71df8dfb26a367fcdadada81f4ec86171286b3887f02ac",
+      "corrected_sha256": "9e71f1cf4d652cf6e58cacd696064ca9bdc98c623da0b30b84c50115faf5b920",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סמד בהרנגי - הדג השחור הקטן.txt",
+      "original_sha256": "572ef1cb18909dee67f3e0ea99b3f1ba9267eb8983ba425b9068a55c290fb50c",
+      "corrected_sha256": "4ddf9de22b4982be0fdcb16b40bad3a88de026fa81f751ad0c92c826bc96eb40",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סמי ברדוגו - קסנטיני, הילד האחרון של המאה.txt",
+      "original_sha256": "6cf7f56d2509b4e913df58e4bac48c6e95c9d0fa146911aa9161e53be32f8f27",
+      "corrected_sha256": "971bc7afc9cfe790dd9a482e09134f644b4b2c0da8dcd50a00e25ff8a7c3f341",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סמנתה שוובלין - סנטה קלאוס ישן בבית.txt",
+      "original_sha256": "e80cc14d45864cc47274eddd7c642b8e5601f8f9e8a604afa78cbc7e02a31e83",
+      "corrected_sha256": "14c7137c238bf230d21dc4b5854eab3d988825705629f286de15b05eb05b851b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ססר איירה - הכלב.txt",
+      "original_sha256": "66cf22f26b3a4b7c5d58ddb0aefcccfbd27a29e9cdd9accfe0b7476560ddb950",
+      "corrected_sha256": "b76510cd9de8a0dfbf3825dcaedbd0aad46717eea6afaa75ed1189f5a10878a2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/סשה סטנישיץ' - האשליה הגדולה.txt",
+      "original_sha256": "e7234aa89bde62bd163b6fcc828751bcf047e15f3e5582c90e1881013d89412b",
+      "corrected_sha256": "e4041fdab4d48900d865fa877cd18e475d058a160500debc964b4250c1da4093",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עבד אל רחמן מוניף - הדלת הפתוחה.txt",
+      "original_sha256": "310e8c80ac60ece124b705f0c57e3931e12ef28afd565f41be7db9c0cf6a13b2",
+      "corrected_sha256": "d823277dfa20b071bb14cd4e39fb4cbe3eae145f26c44f1b1777642da180152a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עבד אל-האדי אל-עיג'לה - Endgame.txt",
+      "original_sha256": "62bf0230b807ff9e4cbe793724733a939c2d007fa81890aa52063f1e29b1749d",
+      "corrected_sha256": "f2aaaa4cf32ecdd94cd0e5496322de312ad409d3e50499d786f3f53ad6a136ae",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עדי שורק - ארכיטקט בכיכר.txt",
+      "original_sha256": "07bdacf90e3ac5743771697ddce06ef92aef2f09f5ae817d1d8ed8afc1208099",
+      "corrected_sha256": "3b0919b0040c3b5b9847d53db3255089ad33a07138e3c908b7bf8742fe94f60b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עדנה שמש - והים איננו מלא.txt",
+      "original_sha256": "fce572d0a52bd33374453298b52ca743d5ec7cae9e8929b88d4bf1f303ccf8d5",
+      "corrected_sha256": "13ecec6c52dcdaf58c0728b2ae8b3948ca130d0339a53c3d22d8a2b0e8e6ec61",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עומר ויסמן - לא-אני.txt",
+      "original_sha256": "ef4bbcd0ff6a2b903218924212e4c4c041725afd70957746ef81bb38b4273c9d",
+      "corrected_sha256": "320ccafb20538e6751b628d366cb3d64adcae9f1c2f4a4fdb58965db25ea0f08",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עידו גפן - איך זוכרים מדבר.txt",
+      "original_sha256": "53f1f43cf0badf9bb0c26e125fd5406ce7ca8cdac39d9017164a121d080a0f24",
+      "corrected_sha256": "dfebbe27be4daf4c4e720159226c53357bcfab21042af8143fc02e1c2d4959b1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עלא חליחל - בעלי נהג אוטובוס.txt",
+      "original_sha256": "fa2440423e76197d8223dc610597969b6960ee546e0aacc742c3a2f4e7f2e64b",
+      "corrected_sha256": "2e09e25a5b7f534871e35962647f209036f8323b50347fb7526d5e1fb4e5541c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עלא חליחל - שערורייה.txt",
+      "original_sha256": "2be48b09ccce22b7e12045241cfa4d5ae750a841a7fe3acfaaf69c41dfcbcb87",
+      "corrected_sha256": "8095a3c902b0232fb8a232b9fdb64cf6a428c6b2914e7d8e182282249120df4b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עלית קרפ - נעליים.txt",
+      "original_sha256": "ddc2c7d63cac0c4cfc2ca3aa40e7373ebbf4be1b2099ffd4866120e865901531",
+      "corrected_sha256": "bd9332b8640a40289d7516b5230e4ede6b45ae4a83a18ec24377817fbda7e3db",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עלמה גניהר - אויבת סיפור האהבה.txt",
+      "original_sha256": "aefb216e86c7ee1f40410f6a9790332fb98768061c6f0507f65c9cb60f02747b",
+      "corrected_sha256": "09f9476848b6cd08aab6df4c1eb0452da731497cd755825c343eb9e131f5540d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עלמה גניהר - הנער שלא היה.txt",
+      "original_sha256": "83e9bf1fcb7f5b00b2e318705b223b60e4b43cb45cde528aec83ad52d3c31b26",
+      "corrected_sha256": "bb2b4eea895e2b511db543901fbedb05e1711110e44c655a0df97fcb57c27309",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/עמרי חורש - הטמנה.txt",
+      "original_sha256": "ec3f5afabff4c5869e12eefa02f4ad82a838402dd64bc3ec13ea7ef1b2da9ee9",
+      "corrected_sha256": "09671b921ba19a8c9419019eb896ce1afeeca54793f86d05ffb1b556113c3127",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ערן הורוביץ - פטל קדוש.txt",
+      "original_sha256": "c786909e61d5488ccd97423336105b354448dbc4740c0d47e159fa780236296b",
+      "corrected_sha256": "0ca9d3ba7b2365c8819614c244efad6a7db35ecdf2e1d7dcce6f941a27e28c53",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פ. סקוט פיצג'רלד - הדבר הנכון.txt",
+      "original_sha256": "669e34e00332b465b6f328ef648c763a157eef3783de4931a347a9313a6de71c",
+      "corrected_sha256": "10017c037d50effcead41c9c3dcec42f1334b32882fbea1f745a96278cca767f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פאביו מוראביטו - דלתות אסורות.txt",
+      "original_sha256": "51d80747008fbc29e0234badf8d57ed5487cf270abf35d5c8c0b081d0f41dbab",
+      "corrected_sha256": "c02514bca4739a3f5111d828e983ba3b08973b147cad4cf7adf4f36fe024fb9c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פאולו סקוט - Funny Valentine.txt",
+      "original_sha256": "d692fc7be5ea4b0e3e7627131a78f97005f412c6007346be9b2b878702de4858",
+      "corrected_sha256": "bc854fa2ba1fb28b766d862ebecad188079ca4ea1830b7b95e9a9e6ca5ef8c68",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פו סונג-לינג - הסוס שבתמונה.txt",
+      "original_sha256": "2625cb5e0bedb8101038104da9a651faf1cdb48d23af02652081177180da0baf",
+      "corrected_sha256": "4c5dc4e64cb8c481f445fb1f5d9280fd2cf2eea669670b55784ed5a556e1eb9f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פולקר צסטרופ - ערב ארוך מדי.txt",
+      "original_sha256": "1b6c5cdf448b9c055461c6b61740c1cb44dba505a860fb6a1f2fab47105d45a9",
+      "corrected_sha256": "0c2ccb18b90ba52ac81d014495c330588db240b97402aba1ab1a9214322693bf",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פטר שטאם - בני האלוהים.txt",
+      "original_sha256": "f0f53661ebc0528884f71ba4c2dda2826ac49056b11b90c1f3674c529134a272",
+      "corrected_sha256": "9cdcd428f1458c52cbbecacd4cec9d2724982e3ba258af0ad337368933afef7c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פיודור דוסטוייבסקי - חלומו של אדם מגוחך.txt",
+      "original_sha256": "0ea3d22c1d587013b114c5b6d38f375daf898efdc951c96f436dcb8893588269",
+      "corrected_sha256": "005a4643a23617eb645f5dc844da19cdcfa84df716f2a1afb6cf57bdefe8ef71",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פיודור דוסטוייבסקי - רומן בתשעה מכתבים.txt",
+      "original_sha256": "4e548d35d0b68e1a9647fbdabc5946eb44672ba4bfd6823e3eb60dad9dec7759",
+      "corrected_sha256": "5749eec759adb634765b46042ae61c708982b72d26ce1f32fb866b9bd47aa2d0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פייר י. מיילאק - בבר של ליוויה.txt",
+      "original_sha256": "c3ff40517beb9339c71794ba0d9bce25267bd4bdddafd4e74b41d443b804e838",
+      "corrected_sha256": "32448b7588c9061190ecebcb663aa27964c73f07065199706f3b5eb167e2d47c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פיל קליי - עשרה קילומטר דרומה.txt",
+      "original_sha256": "543097743b1b182d8efcef69270ebc17caebdae322aa5bf1d212b29e57993300",
+      "corrected_sha256": "90f63fbed82d037c6dbbbde4bb0ab3e89cecd1a475389f4c82f9eb2413369249",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פרג או׳קונורה - נורה של מרכוס הקטן.txt",
+      "original_sha256": "6259b5340a901ec1a1100277d494b76f36d625abaabc099292cfd0c2e3518335",
+      "corrected_sha256": "c4acedc917ad7ca866983ea6eb9de2c10b9d505f6b76bb57914b1b292a8cd0a3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פרננדה טריאס - המדד לאהבה שלי.txt",
+      "original_sha256": "2e7c8404b294c3d4761ede371ca2ce1ff719fb8793e0db89e0bc62d5e37bcd37",
+      "corrected_sha256": "14d0345e14f207f140ce31a0f4db38c42a460dc035894ec456a8bf6c0fb3a38c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פרנץ קפקא - גזר הדין.txt",
+      "original_sha256": "46cb0cdc39cae6b011e76bf304a4d73f87047c6b5312fe665aac8f5ee5413316",
+      "corrected_sha256": "5ae9446fb1cb31211f377dca13c3151b3c9ede44e0f99ff326fdbf5a0518241f",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פרנץ קפקא - הנוסע.txt",
+      "original_sha256": "d154fd75673313f954d82891d01e30db09e8dcf2d9bb7335d60545146c7084e8",
+      "corrected_sha256": "51c5b51dd2a76c305bde9e8cb0aba784d0cc2988f970d1b637d8e4e4d0d17e3a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/פרנץ קפקא - לפני החוק.txt",
+      "original_sha256": "30ddda1a7ee30c19b910c80427c8c0b22abb8305cf4d32ca427da4dcb487ecd2",
+      "corrected_sha256": "9d99175de9aab0a92c4f07b6d222256fa138b0ca7a3cfb0de0a6d827255eb307",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/צ'רלס דיקנס - כוון הרכבת.txt",
+      "original_sha256": "ab17e130caab42726f42683273a8b3e8dd3f6b0c7939c354fe06064cf20f1b3f",
+      "corrected_sha256": "6143e2af7cfdeaaaacc80d0e539f8da20381dacb0033a4c644a8f94320530dff",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/צביקה מאיר - דורות.txt",
+      "original_sha256": "a63556e0b4ffc29f7b99d59cb37f15acfb7a900624ee9fa91fb83aa20f11304d",
+      "corrected_sha256": "698d1cbf6b6de66663b29bcf4a11702ba8af5326b234b818728e5e47b0cd02d3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קוסטס קצולאריס - כלב מת בחצות.txt",
+      "original_sha256": "b1bbd42dd4996d861b72a7ee9b8498fa4f49c4c9db7bd653124ea8e31c507706",
+      "corrected_sha256": "6c3a5193e90b86bbd7a29d21ae283c48decdb5a5defe9370e45f1b1cd97b9012",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קל קוק - נימה.txt",
+      "original_sha256": "0ad5928fbd9fc3840d06f68640325c50f7ad5158b3a8f1a97a714346403b500f",
+      "corrected_sha256": "65c08f0c70cfee8c579b02889fa5fe07683bd433cb3a3a8a269755966075a9d2",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קלאודיה ארננדס - הזמנה.txt",
+      "original_sha256": "c377bb4ae2ef9737b3c96fc7bde04ce05205be42d1e2cac4c8a6b168ba272eab",
+      "corrected_sha256": "051071e2a0d5ad4845fe94bd0f3e7bb47c4283583839ea55515d49501a8dae9e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קלייר ויי ווטקינס - הדבר האחרון שאנחנו צריכים.txt",
+      "original_sha256": "a419de74f0444f4b4133820029aa26421d1c44d0bc525c0295d8d3d306da5993",
+      "corrected_sha256": "5befc3a75e3abd2ecf875d2027f8a773971740a046923f1e080f7d3992fb3056",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קלמנס י' זץ - הגופה.txt",
+      "original_sha256": "2aee40893beedc5d04f34b60036a1b324a742096380e4d2c1748a0ae5f02916b",
+      "corrected_sha256": "9c3363d99d9d2e27dd84a00532785de820c4672b35736375457e7b254a517380",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קלמנס מאייר - מחוץ לדלת.txt",
+      "original_sha256": "15c1b6e33c3f58f7e70d71cfe977c17cbf027042eed819e65f2f0285a8572654",
+      "corrected_sha256": "7777f7aad48f0708569a08faca15ef0362f4e5b071c8f8fad4533c4a2ed8788b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קנה קוזניט - נוכח האווזים.txt",
+      "original_sha256": "b4759947b87dd84bbe6f41d530815f2008ba7eb1d29ccd8afb589d15ad5b8433",
+      "corrected_sha256": "a0a4d01a51bef2601f49670cbd2c5130c56b99a59e02e3c7e154e3c750e6dde3",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קרולינה וגאס - אוזניים של דב.txt",
+      "original_sha256": "424810df7ba44b71b7dd9c88f8560088e7f7a763b4f49252c9086090e7288533",
+      "corrected_sha256": "423811ba76154d2c13476dc463744ea7181a3f6765d9edf70e654375c4b95590",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קריסטינה שילקה - זה אני.txt",
+      "original_sha256": "db7df145e6dbc12ea83f8de6bafdabcfea29d1718d1e786ab23e6d71513fcffe",
+      "corrected_sha256": "191c16eb6cc23d87cf211aa1e1e300d50094c787ef50e04a7a5cb550d81192b4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/קרלה סוארס - האספנית.txt",
+      "original_sha256": "7393cef6bfba377050a536cb3f67d958f1022e7d238e02718aa3336781001355",
+      "corrected_sha256": "4dba5e4de95ba45e5826dca0453eda56d5dcd8cbac9653fdc22642c88329dc29",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ראג'י בטחיש - חמישים שקל.txt",
+      "original_sha256": "80e2e3f309819a75ff41e56051cc95e865e543409213e9ba417e570edb1bce6f",
+      "corrected_sha256": "bfbdf74609bfd5abd6e3f11dc76d5c3ece2cfa27c3d7584fb51c91ede57a59bf",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ראדו פרסקיבסקו - 39'.txt",
+      "original_sha256": "0030f3b467e2bda8b9fbc356345b32b2e1f445a41c62c4be7ca740589e897a1a",
+      "corrected_sha256": "743ca5baaf9d64fa846d8a5133b404a651c760420a8e6aa34665a91abc9d7883",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רוברט לואי סטיבנסון - בעל ואשה.txt",
+      "original_sha256": "513449fcf1e6a7a90161d660f25e03298221157a9af28bbbf929a259f930fa09",
+      "corrected_sha256": "69e2f0cfcbd612e9a3811c76dfc8b614ca1d6a24c9da727901256a41b56e9b48",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רוברט מוסיל - הפורטוגזית.txt",
+      "original_sha256": "272309d813c1f9bebcf301ebfd91e8cbe98cbbafddae2949a878a336cd60cf22",
+      "corrected_sha256": "4d663d3f0e5e306cf851ab13f76e48c95972cea25c271cbf93efbf77fd356212",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רוברט מנאסה - הנאורות שלפני הנפילה.txt",
+      "original_sha256": "9b8ee7df2fa0af611704927275a0b3b4fadea172b3bf89e1f0688a12981987cd",
+      "corrected_sha256": "43804aa39abc17a0174895e1088f0c7bcd94bc442e8681a95a62289720d356d5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רוברטו בולניו - קלרה.txt",
+      "original_sha256": "688e736317de2ca6dbfb024d59258ce0bfd50efbdbff2620f57836fa2e8c27ab",
+      "corrected_sha256": "a1d8057b1c69a28695adf88cac08cc4b2306cc7fd1372b301d6d4f6681a5ea6b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רודיארד קיפלינג - מבעד לאש.txt",
+      "original_sha256": "73a9dc98bf72ffa36dc8f5e199d7c3b78b33ffd0c33523a4b61bd37cf986eed0",
+      "corrected_sha256": "d8fdbc2724d11ae74c8b2d580f6150c25db6b1e78b462d7b5acfabde7b609512",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רודריגו ריי רוסה - מים שקטים.txt",
+      "original_sha256": "fd1d01fa24941a6483ae289cbdc682c9783ce7c7869b18c10f2eb46ef96373a9",
+      "corrected_sha256": "94e8996691b27ca9a0bf35442f5377e5f89a72f64491c1c3eb96ce97e640bfba",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רווה שגיא - הילד.txt",
+      "original_sha256": "6e57b757d0e173bdd913eb7058acd3f8f29ac2adcf1f9757e6e6f386212101c0",
+      "corrected_sha256": "8b96a2663f9726c179c59a2d5fc25ce53b38a8dbf0c17d1b394ce83537b72908",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רונית ידעיה - קרם ברולה.txt",
+      "original_sha256": "d975f04751338d4212abf0050c36ea77f8ac6c5f1474e2e5c5c1855761f0d86b",
+      "corrected_sha256": "16afa3ba4da11b83f19e019269c990cb66f8d2817957245a12c5c95b0610f08c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רונית מטלון - ילדה בקפה.txt",
+      "original_sha256": "68eb5ffdf1638cf276110834a4a07c0e6dec586bce08c10cba3bba9f41d81803",
+      "corrected_sha256": "b3d466539eca39bb0df18f7c24ef7ee680d30e5fc070525578da5fe057e3ee17",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רועי חן - לב של אבן.txt",
+      "original_sha256": "d5963574e32270c3be5577411a27a428f2e01e860169663a2dd2735ebffe6c89",
+      "corrected_sha256": "dfd214fb689e0a25f65f625c23cd80d00a44f28c20893e0f7dfeb62416e16cd8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רות אלמוג - אחרי טו בשבט.txt",
+      "original_sha256": "777dba0c71f4a3fe6c2832753f63fc080ece6337524a3cd770777536175928a0",
+      "corrected_sha256": "0698c6e329d4c4b265e36d82f73935c11fdb09aa165729d75a0491f12b6e5292",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רות אלמוג - תיקון אמנותי.txt",
+      "original_sha256": "775cd416a5d4c99e13ed612408b8d7ddec8fd497422d836c1cfe17bcd8ad50d8",
+      "corrected_sha256": "9cb6a02a527e7fac88659a66b5919ade4a025b9532f4053251235a2eab0f5f02",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ריטה קוגן - ארץ סלע.txt",
+      "original_sha256": "65a70346eaffa7f7aced0684a1500d1d3a07bc102a7ba35e9382cec9133c122f",
+      "corrected_sha256": "970eb2dbad20e028768554708e1a9acc914a2eaf928389ce2922e8792792caa4",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ריי ברדבורי - מסע קטן.txt",
+      "original_sha256": "d9db380021ed2393169bdd7c96907593dab7629e0c3723a32b0a11cfa639c1ad",
+      "corrected_sha256": "32a43b03613d9bd6a2669b7ef882a7dd3b8edbd55dc3bc9afcc37f9f24d16216",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רינג לרדנר - חתונת הזהב.txt",
+      "original_sha256": "554912598f53bfc878450dce9a2fc2633ddf0196fb452cbc202de4a5bb21c809",
+      "corrected_sha256": "24caf9c6eb06b87a47e0e17b5b0477e52a16c36434463f4ff8e99b807843e23a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רינג לרדנר - תספורת.txt",
+      "original_sha256": "3d4924dbbae121deb4af6578e7ff41302b0ea545f4851182a38adf60269e6bff",
+      "corrected_sha256": "a8359bc606bb617b20705964d0f1c7453b165a72a05b42609f26a0e88e3d713c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ריצ'רד בראוטיגן - 1;3 1;3 1;3.txt",
+      "original_sha256": "abbdbcf04bec0739bd8a6185b86d17626ad56103afd93ba02375639902248ffa",
+      "corrected_sha256": "9461beb8db0f3272a89426cebfa1d309ee063de27a07d2f277a5e28923fe93fa",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/ריקי כהן - להחזיר את שלג.txt",
+      "original_sha256": "81b7699a04e4eb58f495191afedc8e8fe86a27bd9a4101b8d6ce1a58d74b36bc",
+      "corrected_sha256": "dba8cfd8cb3911a59435c3f1511c17522c1fb25d1a860e46b34fd6223dcf897d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רמונה אוסובל - דרך צלחה.txt",
+      "original_sha256": "58498812cabbc0aa2def4580df929d5407c67dd2c517d7976c94a2fa115b88f2",
+      "corrected_sha256": "f716954b50d9c3c5b7c4d3cca762f00ec0a305f97f8f0efb4c4b48cdc2fab8bc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/רע'ד אלסוהיל - ארנבי בגדאד.txt",
+      "original_sha256": "443611b0654b9087531a80735527a95325fd9d57a657a86148c82ff5a36a15ec",
+      "corrected_sha256": "1ab4dc23264ccce83ae4fd35b6e673c84fc055f1a493b59e8f7f6489d3fd0b6e",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שארמה שילדס - נמלוניה.txt",
+      "original_sha256": "dacd2ed8010f77999bc1e53af2409a020a3bb1be93f2f02720e9f584cf1efe33",
+      "corrected_sha256": "484763f7071bb8e724f7427956701df5911e9825fac6a2b851b625f8b9912f6a",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שה ג'ה-צון - בקולנוע פריז.txt",
+      "original_sha256": "9d3b583b1084d5c4400e41a78535e42d324ef650897ec3eab9c7910441f0bd09",
+      "corrected_sha256": "5a4adf2bb83977371a9f58b5aab7837c1514e132ab0aab47a9d2a22336289c20",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שהם סמיט - גואדלופה.txt",
+      "original_sha256": "bdf597206336aae160c7c4f6eead441b45583abc2ab8c4b492d5ddd0f603318a",
+      "corrected_sha256": "7d23c829393ed58c9adf66ea24bc87964d62372dff0ba7413de208b029b22c3c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שהם סמיט - יד כותבת.txt",
+      "original_sha256": "3b964fcf08082e1ef53768dcec589efbf234c3e82700faa88f1dfef7f8f18214",
+      "corrected_sha256": "3cada29cb082594c8250c00796b4614b28cb017ea905af4a45a25aafe0381b41",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שוכרי אלמבח'ות - בגינדה.txt",
+      "original_sha256": "a56beead9779676a6950ceba1b28f673ac32ef1b10f2cef82cd822fa82ef235b",
+      "corrected_sha256": "0c9792d102801a12a40c7083b145964c3543eadb46ba7cdb6f13dade029527bc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שי אזולאי - יעקב ולנשטיין.txt",
+      "original_sha256": "0ad70a76c65de6b0968743c8a2945abd459f8bec8de5c24efa7297e6fbaad799",
+      "corrected_sha256": "0f7f723dc4302e1c8b1a8658239bae5661b5354a9a4c97a9c3a76a993932ebdc",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שי אספריל - כבודו.txt",
+      "original_sha256": "fefaf18c5a1213005b12421c22b1f9d25a1ebedf7d96a5374da8853976b299bd",
+      "corrected_sha256": "9b3ea102aaec5363892d49d7c0e419767a3edf097e3c7b263df924caa0ad2c8c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שיח'ה חוסין חליוה - רע מחפש את עיניו.txt",
+      "original_sha256": "af0d61b2f08f2d2926f761aeca370b55c4c538405ed3cf9d656707352053ae2e",
+      "corrected_sha256": "c46fe1c898d7b5ed4c5db648f2820ae49fd55df7b81a0c5ad128035c1f1f4b1d",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שיר חייק - לדוידי.txt",
+      "original_sha256": "e80f5ec3015b2af528e0e4e490e9ca55f3f417cb32eacb12f84153c160930bdb",
+      "corrected_sha256": "52e80771698a362ae7bfe7c9caf851a7149133b90e404e5071d99ffb7790a996",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שירי שפירא - השאלה והחזרה.txt",
+      "original_sha256": "7616eba3246cb5732bf8bd58833e2b4897dd1f3c0c37ae837b460c73ac268efd",
+      "corrected_sha256": "dc86f4ea78edbe8df24ff635ae2e4a531b433031ea0d8d5ec884679c03d73de1",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שלומית פישר - ודודי חלף עבר.txt",
+      "original_sha256": "d306293395cf9866bd9d4c49c1a5b3c551e27d546262c5284662c2ad39c57a06",
+      "corrected_sha256": "3a479f6b64389b043202c05b87a66f9cf9c638c11a5b857e605f1a0fddb64285",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרה מסה - כמה מילימטרים בקושי.txt",
+      "original_sha256": "a20ba7c1c4976239a6a8e6375218567c80d97bdc61a8eab6c9ffff65b33a5084",
+      "corrected_sha256": "7961b67770ed33d1c28f963b54bacae98a81ed93250458bcd588feab6a591bef",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרה פבורן - דרך הטבע.txt",
+      "original_sha256": "1588947fea10814acbfa5baaf10477633e7c6d55bf4227ea1269ccca5be5fef1",
+      "corrected_sha256": "80f2e5e0879a350417c6a6c4d17ae7b11eda4d4613e849888b197abbbb85f513",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרווד אנדרסון - כוחו של אלוהים.txt",
+      "original_sha256": "3102a2a4df02bec3e534500a33234ca3a5f1e5814ed0db60e7274a1e80b69eb1",
+      "corrected_sha256": "ce89f4390151ea55d2c4b9d8cc8e5aef68ccfbceeb555c43095261402009bc7b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרון הורודי - קוצים.txt",
+      "original_sha256": "7698359df4c15fd3db6ecfc035cb0945346fe5e75dc1455ed3b88d14c55a7e69",
+      "corrected_sha256": "9d535f15785b55fca95d7d01e4479005e90b5c81e1b10089ceaf2381a2410c7b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרי שביט - פגישה צרפתית.txt",
+      "original_sha256": "d18c2bc20c77a30d4e62bd6431ca2f4f305ab789d69f7fc5c17180a164ba991e",
+      "corrected_sha256": "ff5f591f5653f020fa92f89ba59db5eb7c94ad05aca25f9fc0fc41cc3f8d43a5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרית יפרח - העלאה בדרגה.txt",
+      "original_sha256": "df9953ce169a9de1166fb255fb7a62d1eccda8e04b8cf5e768f0b90ec2158bf7",
+      "corrected_sha256": "ebddc5665c86abbb1291310cdecccc8d4063d403d52d8859b18b180a0b9bb3aa",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרית יפרח - וונדר וומן על הכביש המהיר.txt",
+      "original_sha256": "9efad7b5baf38d53911a5271d0c65fa4ee1303fe2ef2610bd4cb4b84653b1773",
+      "corrected_sha256": "7186d627e6518794cefb82ff42bcaa7d1795f4ad187d90a353b93b44115c3b87",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/שרלוט ברונטה - נפוליאון ורוח הרפאים.txt",
+      "original_sha256": "bf546238d784b786beabbc82a850f88693464bd9c11467a067271a9d07c5e9f3",
+      "corrected_sha256": "716f7637a9e7205ac1453dfcf739edbcc26c50ff1e68e17b20259d8ae21075a6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/תום בייקין-אוחיון - סורן קירקגור.txt",
+      "original_sha256": "d7cb1bd6c4069febcf4d78f87e093c8754c8101bf65bf91adef3ae15f14a595e",
+      "corrected_sha256": "74052769457b883c44da7f6f03aa02c1f010ebfee6fc7deced63a412c2fe3b39",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/תומר גרדי - יבול, מאת גרשון שופמן.txt",
+      "original_sha256": "06a63a47def78fc69d860b2f5833dd39ad5423657639f08f2473b96aa575cd93",
+      "corrected_sha256": "3d97bd2068a4a7cb736edb00e06b3c924e22902a0367acca8b5e42248f73bd29",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/תיאודורה ארמסטרונג - עכביש בצנצנת.txt",
+      "original_sha256": "2764239af7a35d4c650a5ea87eeb58912954bd5594efaec5b0e7c18ad7b84118",
+      "corrected_sha256": "e960b547d5ecc660fb85144252086c26b3dbeed881ad0d4ab79a1d82d31c7180",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/תיירי הורגלן - האיש במעיל הרוח הצהוב.txt",
+      "original_sha256": "a1db94f672cc12f90bb558e694d6921ef90b0832ab5e3df81df94856fe268ec0",
+      "corrected_sha256": "1f18b57057537d69d771b1b1d97acea0613f257e4739255ad70c8e77d30d6b91",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/תמר גלבץ - הפעם האחרונה.txt",
+      "original_sha256": "454a6ec7fdcbd127185554e1674fd707bd00f6f198b5dafd8ea4073d7887d855",
+      "corrected_sha256": "1cf64d707e4cc6f863be7100009072606fd2221a599afa14362b98635f3f2ed5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/תמר לויט - סיפור על חופשה עצובה.txt",
+      "original_sha256": "db6667d09cef0243fc0c630951d0322edbc943111f7945133af80dee701c3d26",
+      "corrected_sha256": "00795e773b59f20000aba1c16274eca7e0b7a7aefbba915f3541de5758c223e6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_Dicta/תמר מרין - מה אתה מסתכל על.txt",
+      "original_sha256": "5c316dfb8287d8ce36a1878b5a7edef9f84216dac1887ff7ad4d90db4f5f9142",
+      "corrected_sha256": "9833c23d6ed6acccbbbb8ec654dfdb34b0822db4ce0eb16e17a94eb3bd0a3dd5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/אדית נסביט - משחררי הממלכה.txt",
+      "original_sha256": "7ae0b2854e92cb9b87a3fc584f0109ffa13b8dac240cff701cf3ab1f646de4e3",
+      "corrected_sha256": "872c717b8336b9e0711b238eff3816fc5fca05a32df99d52f95dc345107a12e8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/אדית נסביט - ספר היצורים.txt",
+      "original_sha256": "8a42523273d529c33be0e586950cca643e093477157332cdfa661cca46a776d8",
+      "corrected_sha256": "f8fc3d3562c5e2a03a8e2e42dae3c3153167f8540514ef2a178a42ccf8358763",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/אדית נסביט - רקס פורטונטוס ושות'.txt",
+      "original_sha256": "ed25835e92b9683e71972907a4a1327a8a29a512c0e11fb43ef1242665e7fb07",
+      "corrected_sha256": "8c3b4f20fad8bf05beb3897ae4286bb31096a0e0106ee8f8d08d55ab6b04e5d0",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/אלכסנדר קופרין - הפיל.txt",
+      "original_sha256": "9815305dab1a584a27ef70683c1d09958411540eefdf8877ab72c346a781f61d",
+      "corrected_sha256": "aeccfc8128df6f124616214e1b4aa94b75cecb3d0e89974bd46547a2aa42d22b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/אנטון צ'כוב - הנערים.txt",
+      "original_sha256": "7f39e8ff9dec7db9675b21a9071e99451d5480ea952d3969edc43a9e66b12115",
+      "corrected_sha256": "596ad502ef2fe1b22fe7a835d865e63f62f8bbae316067bed072a4c60217ee9b",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/בנג'מין רוזנבאום - מולי והכובע האדום.txt",
+      "original_sha256": "d60e707e5db6626c5c9bca4567446efd0820a1fac59d34716f193ce7c55156cf",
+      "corrected_sha256": "d1b1bf16d07538bd7ce48616b5758512d50a1443e24443f1b7f943d9f94273a5",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/ג'ואל צ'נדלר הריס - המעשה בארנבים הקטנים.txt",
+      "original_sha256": "0925dfaec1bc40ead2ecae1729429bc7d7633d286951f722fbd355c195f48499",
+      "corrected_sha256": "a8fcd1e4a1fde44265d1e78258ed9653c4a2c41235d009e133ba3d2cc828845c",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/ג'וני גרול - סמרטותי לומדת לקח.txt",
+      "original_sha256": "c63f5e964410819a91a462c2bfc47874fca4c2d39bf3848c1d16b17419740769",
+      "corrected_sha256": "dcf34df3833ec9bdfaa44fb7161603746daf23ea6dbbba22763f7a8fb61cf8f7",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/מרי דה מורגן - נסיכת הצעצוע.txt",
+      "original_sha256": "3e0144eba20f2cd7a83d84ecc80bd5819b83e1c08ad19d42539be2a110c2fba6",
+      "corrected_sha256": "c7a79d560e5260e31ab9b1338c1075c5b9052c8af5119e55ac05d393f88e8ba6",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/נורית זרחי - להתראות באנטארקטיקה.txt",
+      "original_sha256": "e8605a502772171c5c822e490e248ef3c9ec028e636f4431958240195d91e586",
+      "corrected_sha256": "af5f91e73989ddd0024ff1f85491949c2c9b0f5555b94a13232a700fa7e2f0f8",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/ס. יזהר - עלילות חומית.txt",
+      "original_sha256": "7a8e20340942a21936fed46d0986b02f8c08432ce93c895f84071b62e3f170b4",
+      "corrected_sha256": "0594b6e05d6bd550f970ff4a000c8788be4a17a9fa5273f8070bd95c80885710",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/קורנל מקושינסקי - חוטחוטון.txt",
+      "original_sha256": "d7c526782653f18dbfdf2f1f30602447e1bb99b1b560baf96ebb12ebb8d2c140",
+      "corrected_sha256": "e40aa6b5f2ad1b0a6d705572464ef3972d04bc0dcb6757f3748605d3bf892bf9",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/רודיארד קיפלינג - החתול שהלך לבדו.txt",
+      "original_sha256": "dc720efb15ac312288ec2df667517588cb42e2245deed574ecfb1d14ae15fc8f",
+      "corrected_sha256": "68a6e0f6dd1d0ff9c096828bdb3c1a01f69aba680755f7ab62936eca964bd629",
+      "status": "applied"
+    },
+    {
+      "path": "shortstoryproject_predotted/תהל פרוש - ריצ'רד ניקסון, אמא שלי.txt",
+      "original_sha256": "168fee7fe26d0238904bb19965072da061c3b4cfee16c35867c494f443aceef6",
+      "corrected_sha256": "f5792e04b8054716f87ee12e9f96ac67b7c7de00ddebd0e587d735258ecc74e1",
+      "status": "applied"
+    },
+    {
+      "path": "test_modern/books/8.txt",
+      "original_sha256": "5dac377177ed08f0c193715ed2e1d219fa57b631b4790003baf4e6bff8a7b8cf",
+      "corrected_sha256": "09f69f69e5ad0bab71f706a33aaf322ff083d3a50a961f903ba04b16186e26b5",
+      "status": "applied"
+    },
+    {
+      "path": "test_modern/kol/1.txt",
+      "original_sha256": "bb4e3cc7c8c691482e31d6e7ef4d2614994fec4783f7607c40f1e9e85e376fa5",
+      "corrected_sha256": "3aa88eee440d3ce969270e3c704a314c5737f87bab9b26f752c9a3fcf6d6c63c",
+      "status": "applied"
+    },
+    {
+      "path": "test_modern/verdicts/1.txt",
+      "original_sha256": "b66a5c03a6594cef1884bd4433fb851c4534a07b10573f78547f83c248352390",
+      "corrected_sha256": "31bff5d9353414889a2ed55cd77228602aff5674d42ce8cabbf3ac792127f0a7",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/blogs/modern_blogs_5.txt",
+      "original_sha256": "49aa5bd64af275845f3aee42a7145edb52b086f1b2ac02624134c7c97c852c49",
+      "corrected_sha256": "5ed755bc6a29fceecc6086ae3c11fce349d253786d1feed2c3740a0322a44d2e",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/dont_panic/modern_dont_panic_NakdanResults95714045.txt",
+      "original_sha256": "382533c7b5ec124ecfccbc329aaa8c5c0f78f612e6501467145e8de0fe239d78",
+      "corrected_sha256": "e327cb3b5ce0211f604b7a964671870cd1dfb33472638f48768248b38e8976da",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/dont_panic/modern_dont_panic_NakdanResults96749037.txt",
+      "original_sha256": "807f0331cddc7b0aab1f903058c3152b1da91a4b60908687184fbf0eb5a1dfb9",
+      "corrected_sha256": "f9322ce858eef4f998bbd861c621a146c3fb1b3291064185b1adc4514230bfeb",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/news/modern_news_26.txt",
+      "original_sha256": "fec4e819baa1f5e786f0e29608d1f2ba414f1c9789fef8f6046fcd24d85d8527",
+      "corrected_sha256": "e7a348e958c048216532a66535ef9af91eae44987c82262d02025d6f9b57b40d",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/random_internet/modern_random_internet_21.txt",
+      "original_sha256": "edc67028b471df5a7e7485b8c8be198cc26614669f6b9726300393f0e6a6ecdb",
+      "corrected_sha256": "4e6ce7dc1c462bab84e0dc39c362a1ce19fb5ab854221899795f80640236f483",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/random_internet/modern_random_internet_36.txt",
+      "original_sha256": "38dccfb3fbb35b0a80d65ef5b743be7031fd23c07ef2a0de134852a0a79d7cd8",
+      "corrected_sha256": "bb4d4dcbf84f0d953c039624a0bb75285dbcbf4a623fce376d624ef65c9e0156",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/random_internet/modern_random_internet_42.txt",
+      "original_sha256": "8f072292a644e4f6cd21aa85ecc32b34ed0cafdb23ff689b14e84bfcb806824e",
+      "corrected_sha256": "7388266bde4905a068c588644a25e981ea0346842a39dd3b3f28b55db333e092",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/wiki/modern_wiki_4.txt",
+      "original_sha256": "6ea5eaa7f23fa458690cf84c8e95613408ff44d0efae406965a305bb59a0a4f9",
+      "corrected_sha256": "5c5076736a74ce81db1598a4bdd2ed76b72f40d8fea1cba69707951e14c2946c",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/yanshuf/modern_yanshuf_28.txt",
+      "original_sha256": "2eb9503756a2e05b65d26d068e3960a2c6b7902d72baa806ef12031387167299",
+      "corrected_sha256": "fa53e162eb23b98e5c8078336d11e548c80b3993465482a1ffebc7ba7ce0d252",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/yanshuf/modern_yanshuf_41.txt",
+      "original_sha256": "c4f01f3dd4745f7338a5afbcc6040afac49f02944458cb908079abdc88695f37",
+      "corrected_sha256": "54930563b800204e85f47ce9bcf0e9888f162888784d7084e7ac5888cef7a18f",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/yanshuf/modern_yanshuf_69.txt",
+      "original_sha256": "c51e63b87f6d6a26f2c3ff6141cca891c683685133725ef62be077d6dbf275ed",
+      "corrected_sha256": "571e807a8592691ddec6727c48a0d80320430f8412655173567b1427de451947",
+      "status": "applied"
+    },
+    {
+      "path": "validation/modern/yanshuf/modern_yanshuf_72.txt",
+      "original_sha256": "885f2f8bbb1177f0937bfd5c60204d86b13d28d3311b8447160c4c58e81cf1d3",
+      "corrected_sha256": "247e25b64a8a7b76768a32fcabb67a0a49a718480965d10b4abd1524661a1598",
+      "status": "applied"
+    }
+  ]
+}

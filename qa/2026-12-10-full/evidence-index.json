@@ -1,0 +1,233 @@
+{
+  "files": [
+    {
+      "file": "extra-variants-context-queue.json",
+      "archive": "evidence/extra-variants-context-queue.json.gz",
+      "sha256": "c0014c5a7d9abcba22ad418280e11db85dfa22571586e8fcd0eb1082c8686f8d",
+      "bytes": 548980
+    },
+    {
+      "file": "extra-variants-coverage.json",
+      "archive": "evidence/extra-variants-coverage.json.gz",
+      "sha256": "cccae042e31e25b38f9f0e1e8477534f5bc7c2079d709548b02ab8d3edf4f9e4",
+      "bytes": 1224718
+    },
+    {
+      "file": "extra-variants-proposals.json",
+      "archive": "evidence/extra-variants-proposals.json.gz",
+      "sha256": "197e0edb3ff83fabc104dc6990b344b1d942c9283ab9af3bde2d5fa7910332a8",
+      "bytes": 580533
+    },
+    {
+      "file": "extra-variants-root-review.json",
+      "archive": "evidence/extra-variants-root-review.json.gz",
+      "sha256": "6f1783e1458ce6d35f4b92cf4d8737416dbe3f47785c7a70c8edb58d317917ef",
+      "bytes": 20283
+    },
+    {
+      "file": "historical-proposals.json",
+      "archive": "evidence/historical-proposals.json.gz",
+      "sha256": "caae037572d95785feeb09677a0c57a792dcee5e5aa7b0413546655d41481e01",
+      "bytes": 1750554
+    },
+    {
+      "file": "historical-review.json",
+      "archive": "evidence/historical-review.json.gz",
+      "sha256": "7a26ec2d79ca5600a7ee658171e9f45a5f393d84ec64a5d6424894ef2ffae3f6",
+      "bytes": 2538753
+    },
+    {
+      "file": "historical-second-review.json",
+      "archive": "evidence/historical-second-review.json.gz",
+      "sha256": "11ab43b4d584fe3cd092225710c51c9527493e6b7e37366046ea58d1e60cfd4d",
+      "bytes": 61737
+    },
+    {
+      "file": "literary-decisions.json",
+      "archive": "evidence/literary-decisions.json.gz",
+      "sha256": "2db8f8c78a4f6f1f4c66622087ea4ea31482d222653c192061964ec307c98560",
+      "bytes": 27626
+    },
+    {
+      "file": "literary-proposals.json",
+      "archive": "evidence/literary-proposals.json.gz",
+      "sha256": "acc0fff16ef10adaae5535a92be85aa9759bec4d93866a2759b1a0cddc11c74d",
+      "bytes": 169166
+    },
+    {
+      "file": "literary-second-review.json",
+      "archive": "evidence/literary-second-review.json.gz",
+      "sha256": "eac1ce2f5ed666c6312f31b999499cc9887463d18c6b1a12e6dd5fc841e82436",
+      "bytes": 7419
+    },
+    {
+      "file": "missing-adjudicated-proposals.json",
+      "archive": "evidence/missing-adjudicated-proposals.json.gz",
+      "sha256": "27014f14f3e4624e5965a45e5c38b00698d4991d6fa3bbbb1a26510307bc80d5",
+      "bytes": 7840
+    },
+    {
+      "file": "missing-adjudicated-root-review.json",
+      "archive": "evidence/missing-adjudicated-root-review.json.gz",
+      "sha256": "ec5c4c5e8766b29c8ee3813441fda4298a90b9f4994a7268419b7f9527ab968a",
+      "bytes": 532
+    },
+    {
+      "file": "missing-normalizer-audit.json",
+      "archive": "evidence/missing-normalizer-audit.json.gz",
+      "sha256": "b662b4cbc4575978ee5b9c1e5e12b28b53fc3c7aa18286d94be4ff4359d305c1",
+      "bytes": 90493
+    },
+    {
+      "file": "missing-overrides-second-review-summary.json",
+      "archive": "evidence/missing-overrides-second-review-summary.json.gz",
+      "sha256": "b6b22f2533e3c86f7b2b6825dd7763ca9ad032946fa5e458e21dd5bcff050406",
+      "bytes": 2917
+    },
+    {
+      "file": "missing-overrides-second-review.json",
+      "archive": "evidence/missing-overrides-second-review.json.gz",
+      "sha256": "96962df3929758d4833ead646739944a51ac04ac8de5176d372a656d7db15737",
+      "bytes": 17942
+    },
+    {
+      "file": "missing-proposals.json",
+      "archive": "evidence/missing-proposals.json.gz",
+      "sha256": "5cfc53d1a60aba4aa44c0deaeb5e319adfb019717c8f31834e553bad918b7ab8",
+      "bytes": 20805504
+    },
+    {
+      "file": "missing-reviewed-summary.json",
+      "archive": "evidence/missing-reviewed-summary.json.gz",
+      "sha256": "23731760fbbf5d6d2951cc42674f3eae387778b004053d7b7aaf9c62a488bf99",
+      "bytes": 39577
+    },
+    {
+      "file": "missing-root-review.json",
+      "archive": "evidence/missing-root-review.json.gz",
+      "sha256": "6e3b241e92f9a88967893d882a000cc6edd0904459e21338ced9c32b88a4b325",
+      "bytes": 286949
+    },
+    {
+      "file": "missing-tail-root-review.json",
+      "archive": "evidence/missing-tail-root-review.json.gz",
+      "sha256": "92e0db9bb86033d2061aeec8ad97142b10271f83585087baae32e2af2d37b891",
+      "bytes": 2987
+    },
+    {
+      "file": "model-priority-proposals.json",
+      "archive": "evidence/model-priority-proposals.json.gz",
+      "sha256": "6f3dd95e5c736b4d3091c8f06865c48a3fbf8dab0e1564371a99dbd428cd5650",
+      "bytes": 18276
+    },
+    {
+      "file": "model-priority-second-review.json",
+      "archive": "evidence/model-priority-second-review.json.gz",
+      "sha256": "8806e9272df233a6c08cce7493066e685a098f1677058b76feaffd5adae95f75",
+      "bytes": 1491
+    },
+    {
+      "file": "modern-decisions.json",
+      "archive": "evidence/modern-decisions.json.gz",
+      "sha256": "2365320cb50bd3416ba7c729157151ce3afb9ddf9b373036814d338c8ddf1dcc",
+      "bytes": 12293
+    },
+    {
+      "file": "modern-proposals.json",
+      "archive": "evidence/modern-proposals.json.gz",
+      "sha256": "c4d5174b62ccf40c05684f6bc9f23fe9972334450be32cf07113f0681236b561",
+      "bytes": 87273
+    },
+    {
+      "file": "modern-second-review.json",
+      "archive": "evidence/modern-second-review.json.gz",
+      "sha256": "8b68a032049a5fd46a395d1a769b08fcc8e741a942ac7e7a5097a0169ebe7f79",
+      "bytes": 3458
+    },
+    {
+      "file": "selection.json",
+      "archive": "evidence/selection.json.gz",
+      "sha256": "b3a39e02447d027d6da7c0848fe7dbf41bf04a7b298344ec4f8c56582f84a77d",
+      "bytes": 2770
+    },
+    {
+      "file": "structural-proposals.json",
+      "archive": "evidence/structural-proposals.json.gz",
+      "sha256": "9f30e7e191ad8f65140d4f17ef2c831993bd8ef269f6ca791fb912c12eb971ee",
+      "bytes": 898492
+    },
+    {
+      "file": "structural-root-review.json",
+      "archive": "evidence/structural-root-review.json.gz",
+      "sha256": "02b447548cd4abfed97011ec692c465ed720f87c18cda27fadcc8ff703745b0a",
+      "bytes": 4703
+    },
+    {
+      "file": "vav-additional-proposals.json",
+      "archive": "evidence/vav-additional-proposals.json.gz",
+      "sha256": "4db1412fc4bd57f2db6a8185b11c17aff2944eb999cec080e07000fd946877a7",
+      "bytes": 502433
+    },
+    {
+      "file": "vav-additional-review.json",
+      "archive": "evidence/vav-additional-review.json.gz",
+      "sha256": "ff528a6c2622e7db52f3deea395da2826158a63d26999fb40183e0f5598e0a08",
+      "bytes": 258735
+    },
+    {
+      "file": "vav-additional-root-review.json",
+      "archive": "evidence/vav-additional-root-review.json.gz",
+      "sha256": "a9f2944dd77cce7ae1d42fcb02f63ae01a94c98ead815d8d23dba490b406cc73",
+      "bytes": 8270
+    },
+    {
+      "file": "vav-context-proposals.json",
+      "archive": "evidence/vav-context-proposals.json.gz",
+      "sha256": "1614cea8828120867672296ce7d34a354293d6d4ab9c7f03426146eb4b1e7141",
+      "bytes": 18745
+    },
+    {
+      "file": "vav-context-root-review.json",
+      "archive": "evidence/vav-context-root-review.json.gz",
+      "sha256": "cf9e6c00e820d16d16583f66f47baeb483603d5e74645bebc0fd3f0e1e49e49d",
+      "bytes": 637
+    },
+    {
+      "file": "vav-extra-groups.json",
+      "archive": "evidence/vav-extra-groups.json.gz",
+      "sha256": "f3cd425ba0ff23d8bfa3d0e02ad95e3d96b13516b26a323228b0a6c8542a4882",
+      "bytes": 51691
+    },
+    {
+      "file": "vav-extra-proposals.json",
+      "archive": "evidence/vav-extra-proposals.json.gz",
+      "sha256": "b195cc9e6d1af995c2bec00e42aca39d683b48fafdcd344451de0346ea586474",
+      "bytes": 29911
+    },
+    {
+      "file": "vav-extra-root-review.json",
+      "archive": "evidence/vav-extra-root-review.json.gz",
+      "sha256": "b48d894377af208f97dc488264ae63997c0cdcb32e00899b5ccfb339a9a2ef35",
+      "bytes": 885
+    },
+    {
+      "file": "vav-restoration-group-review.json",
+      "archive": "evidence/vav-restoration-group-review.json.gz",
+      "sha256": "6dd28043b8d4e1bab95ad4646114468159c4d6cf41d5b1824f0806529eaf43bd",
+      "bytes": 122670
+    },
+    {
+      "file": "vav-restoration-proposals.json",
+      "archive": "evidence/vav-restoration-proposals.json.gz",
+      "sha256": "14cbab9e61b259f88005b3d980a13ad61e3619a25829cf4db64bb1cf0101c051",
+      "bytes": 952648
+    },
+    {
+      "file": "vav-restoration-root-review.json",
+      "archive": "evidence/vav-restoration-root-review.json.gz",
+      "sha256": "5480a9a73a3a4b57ff538803dd83879324e9bd84cc8b045facdbd7b3334d0401",
+      "bytes": 13797
+    }
+  ],
+  "format": "gzip-compressed exact original UTF-8 artifact bytes"
+}

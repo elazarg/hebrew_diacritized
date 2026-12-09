@@ -1,0 +1,10 @@
+{
+  "coverage_documents": 2033,
+  "all_hashes_match": true,
+  "all_codepoint_slices_match": true,
+  "all_hebrew_letters_scored": 16680634,
+  "outliers": 222019,
+  "outlier_groups": 86169,
+  "variant_intersections": 14205,
+  "warning": "Model confidence is not correctness; historical register mismatch and training-data membership affect scores. Group examples are a bounded display only; outliers.jsonl retains every qualifying occurrence."
+}

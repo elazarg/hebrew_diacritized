@@ -1,0 +1,25 @@
+{
+  "artifacts": [
+    {
+      "file": "variants.jsonl",
+      "sha256": "c465445d86c7000179cb8ca035f0c1f487f9765d74babc838fd283621ea62c6f",
+      "bytes": 21820556
+    },
+    {
+      "file": "model-all/outliers.jsonl",
+      "sha256": "ef256a0f4b3474edc2700a324feb13987ed3c73bb07b1800aa7601d191e4d814",
+      "bytes": 284716336
+    },
+    {
+      "file": "model-groups.jsonl",
+      "sha256": "819d64ad2c9560ec8b900f9b3e03259b12718d8dad17187323c4d56f119364be",
+      "bytes": 96321722
+    },
+    {
+      "file": "model-variant-intersection.jsonl",
+      "sha256": "d232bbd54e96acc8d9cf27bb485551528fb641a983e402befc9f0605860442d9",
+      "bytes": 19158495
+    }
+  ],
+  "note": "Large prioritization queues remain in the local models/corpus-full cache; none authorizes a correction. Corpus baseline, scan code, frozen-model provenance and all accepted exact spans are retained."
+}

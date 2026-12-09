@@ -1,0 +1,228 @@
+{
+  "files": [
+    {
+      "file": "missing-teacher-v2-0-000.json",
+      "sha256": "c890ff61b5b4199007af3bf4c47403680ff7bbc676c8f384cb3d7b460a31ecf0",
+      "bytes": 848667
+    },
+    {
+      "file": "missing-teacher-v2-0-001.json",
+      "sha256": "4b369689dcbbd83667557756a54001e695671356e0d127c8c811393819b0b470",
+      "bytes": 877959
+    },
+    {
+      "file": "missing-teacher-v2-0-002.json",
+      "sha256": "bc1ce305106ba6d680ed01a005dd858e6ea5d5c3acbd66c9ca847865ae3da622",
+      "bytes": 869774
+    },
+    {
+      "file": "missing-teacher-v2-0-003.json",
+      "sha256": "8b8435f323e2e6df551fc961d1211af77707e6075fe2309d629b66952d22ab03",
+      "bytes": 876690
+    },
+    {
+      "file": "missing-teacher-v2-0-004.json",
+      "sha256": "2348cc4af73c68c6581e237f16474cc3daafde504f858256758be6674e911e53",
+      "bytes": 803585
+    },
+    {
+      "file": "missing-teacher-v2-0-005.json",
+      "sha256": "70114e1ff6c732f5268d9942fcba192989e497c6bc2cf7b3e50e66f6bf5dd482",
+      "bytes": 850898
+    },
+    {
+      "file": "missing-teacher-v2-0-006.json",
+      "sha256": "f6f469f7232b365d7da00d37a304ae059e88b62736515abf6a22b680d57345fc",
+      "bytes": 849256
+    },
+    {
+      "file": "missing-teacher-v2-0-007.json",
+      "sha256": "0117f587eb009fa470788796f8b0f035f700fc5dce05ad3ee8fa67f9c85ad0d4",
+      "bytes": 842841
+    },
+    {
+      "file": "missing-teacher-v2-0-008.json",
+      "sha256": "0d8696183503ff5c341014f3681483252ce5f0d51e35a17e87e8ff9a590dbd21",
+      "bytes": 830678
+    },
+    {
+      "file": "missing-teacher-v2-0-009.json",
+      "sha256": "e872764cb6361b543b004cbe04f61370b2ca4e72a9c9a9b02b077b51d8ccebc1",
+      "bytes": 920738
+    },
+    {
+      "file": "missing-teacher-v2-0-010.json",
+      "sha256": "0af462dc45598a2e957f961b5b5f9bf7abde25e39654d8b7f610e9299a590fd5",
+      "bytes": 11486
+    },
+    {
+      "file": "missing-teacher-v2-1-000.json",
+      "sha256": "dfdc355a76e4f2f67aab471964728c3e50d3aff9ddef06eff77e596332286575",
+      "bytes": 863973
+    },
+    {
+      "file": "missing-teacher-v2-1-001.json",
+      "sha256": "9598327ad0d34b0c3784abba455926e617d69cf336ef041caefdb575acd2dc94",
+      "bytes": 871827
+    },
+    {
+      "file": "missing-teacher-v2-1-002.json",
+      "sha256": "2edaf1b18253ad4907f94ee7c7b288ddd503eca98b6071ce40fe10706197c25a",
+      "bytes": 820569
+    },
+    {
+      "file": "missing-teacher-v2-1-003.json",
+      "sha256": "93df5364052774c58f1d327ecc55b7d08dc13ebad08a122ceb7527d1d055ec59",
+      "bytes": 882723
+    },
+    {
+      "file": "missing-teacher-v2-1-004.json",
+      "sha256": "a53e050aa5be7f0b3253009e66007875b6a80f82e8d1b5075938426202921430",
+      "bytes": 618424
+    },
+    {
+      "file": "missing-teacher-v2-1-005.json",
+      "sha256": "319b8d0648c943e0084973d6c7fd6f84da1adb5af3d879f20f2b20200f7f1058",
+      "bytes": 4502
+    },
+    {
+      "file": "missing-teacher-v2-1-006.json",
+      "sha256": "fb22990b18dd2f7650a3b6423e2432b330cbf08a1afba63764abf4684103c727",
+      "bytes": 125411
+    },
+    {
+      "file": "missing-teacher-v2-1-007.json",
+      "sha256": "49311887ee48ef0312e7182383647fb6e419ce727f7061290cff353c4570b710",
+      "bytes": 4445
+    },
+    {
+      "file": "missing-teacher-v2-1-008.json",
+      "sha256": "d409fd4846002fe79e6356ec5f2d49b280d5dcedaeab2a6fd28fcce4ae89fa05",
+      "bytes": 128010
+    },
+    {
+      "file": "missing-teacher-v2-1-009.json",
+      "sha256": "4705fe84cea5dc0867851b095ce744c604cf2fdd6e484917a86d22f11942f7d2",
+      "bytes": 4541
+    },
+    {
+      "file": "missing-teacher-v2-1-010.json",
+      "sha256": "05e75d74e0bed773f07ba2e403f46f7053c46a0d4972d52099eed5f145a6ea3f",
+      "bytes": 4313
+    },
+    {
+      "file": "missing-teacher-v2-2-000.json",
+      "sha256": "06aaef6eb7f7ac27164c4db12f4493a1e8811b119ce2c5f21ae333b0c3dd859a",
+      "bytes": 850512
+    },
+    {
+      "file": "missing-teacher-v2-2-001.json",
+      "sha256": "7be5946e2e34300c99a436339f443181369742112dec796bd9790d3f8064101e",
+      "bytes": 876699
+    },
+    {
+      "file": "missing-teacher-v2-2-002.json",
+      "sha256": "e324837aeb540916ac738ebf75c2e71a697f8b81ba589280e210260c63fa6fd5",
+      "bytes": 874599
+    },
+    {
+      "file": "missing-teacher-v2-2-003.json",
+      "sha256": "830c84f7021d78fdbecdf9d12dfd57fc391926bcec294319f23a944bbad1bc3d",
+      "bytes": 862123
+    },
+    {
+      "file": "missing-teacher-v2-2-004.json",
+      "sha256": "bab9a3773fe1fc314c608c062c3fdbb5ed6033209f0d6cd751c8667ef9087eff",
+      "bytes": 878818
+    },
+    {
+      "file": "missing-teacher-v2-2-005.json",
+      "sha256": "5a8c1a03fc0fec099f619e423bf1223e329527690e3780ba348d7201c30609fe",
+      "bytes": 861867
+    },
+    {
+      "file": "missing-teacher-v2-2-006.json",
+      "sha256": "dbd105510ea3c9be84e050ea5d03576cce40b83eef5438576dc5f81363f55133",
+      "bytes": 853835
+    },
+    {
+      "file": "missing-teacher-v2-2-007.json",
+      "sha256": "2624017c6f4d643872b7d1f0d1aa514495da2ec223ed38b97879f57c8d8af8fd",
+      "bytes": 841316
+    },
+    {
+      "file": "missing-teacher-v2-2-008.json",
+      "sha256": "a433bca8f81ebdc038d5a273b9da1685e30ca79eb97185a9587c748fbc2e4e30",
+      "bytes": 839667
+    },
+    {
+      "file": "missing-teacher-v2-2-009.json",
+      "sha256": "195b2267f0367c6f1982cfc31d63556f494f0a76a38ca3e2db0c819daa1fc784",
+      "bytes": 341069
+    },
+    {
+      "file": "missing-teacher-v2-2-010.json",
+      "sha256": "f62c9b6747aa398d81248350d4927fbe513155fd30edc420e95572db24e80b82",
+      "bytes": 131987
+    },
+    {
+      "file": "missing-teacher-v2-2-011.json",
+      "sha256": "84199e80e0460f9f4cdb389aa61145e96d00481f8b0a7278aea0bbdfc6629a2c",
+      "bytes": 130342
+    },
+    {
+      "file": "missing-teacher-v2-2-012.json",
+      "sha256": "cc3e0c84966fe238849bdf2fe7b4ed65860e60076691c6e03d190511685605b7",
+      "bytes": 4723
+    },
+    {
+      "file": "missing-teacher-v2-2-013.json",
+      "sha256": "02f8beacf83c774e0d1c8a3aab1cf624cefde59db93eb9ce57dbd5764c230e65",
+      "bytes": 4633
+    },
+    {
+      "file": "missing-teacher-v2-2-014.json",
+      "sha256": "19ba6c097bdc4a61f4e05e5bc1354f54c129357bc1deeff4a8b984dd932071fe",
+      "bytes": 123879
+    },
+    {
+      "file": "missing-teacher-v2-2-015.json",
+      "sha256": "0b0b1dccf185e67518b224a4fbdf7e1c00f65146729fb7980581e8862f5982db",
+      "bytes": 4435
+    },
+    {
+      "file": "missing-teacher-v2-3-000.json",
+      "sha256": "84756acd201bb7b785a7ac3f9bd74ee7c2f712dd988305e1bb97d519b88dfb2b",
+      "bytes": 890855
+    },
+    {
+      "file": "missing-teacher-v2-3-001.json",
+      "sha256": "84b932e9e11b1b4753fdf074bae7b1d2bd5ac137d17475ef98b4c1701e9e9571",
+      "bytes": 887177
+    },
+    {
+      "file": "missing-teacher-v2-3-002.json",
+      "sha256": "57a26e0ac3a944ea76997ff04cc9b150cee35ab29c42313927faa647ea38fd69",
+      "bytes": 883176
+    },
+    {
+      "file": "missing-teacher-v2-3-003.json",
+      "sha256": "96b63d7466a1b696a0fc3523d8941aa677d258c000d48a6c7fc4de764b73014f",
+      "bytes": 883379
+    },
+    {
+      "file": "missing-teacher-v2-3-004.json",
+      "sha256": "f5cfafa5cc295de0d5b57e0cd63449a0444c296b460d7dbd606e4019741d4268",
+      "bytes": 587480
+    },
+    {
+      "file": "missing-teacher-v2-3-005.json",
+      "sha256": "212106d850519258b993fc2e5faac029d50e63f6b6210e15c6f7e22c0d71a37e",
+      "bytes": 37230
+    }
+  ],
+  "archive": "teacher-responses.jsonl.gz",
+  "archive_sha256": "9e6035819784403eb165a3dc8ab8ddb4535626439bcf36919868a4163721b1e1",
+  "format": "gzip JSONL records with file and raw_utf8 preserving exact cached artifact bytes",
+  "note": "Public Dicta suggestions are candidate annotations, not gold. Contextual review and exact-letter guards determine accepted edits. Stored responses predate the vowel-normalization fix; reviewed overrides correct affected tokens."
+}
